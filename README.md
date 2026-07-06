@@ -11,14 +11,15 @@ The repository is designed for open-science review and reproducibility. It inclu
 - `src/consort_flow_diagram.py`: Standalone script to generate the CONSORT participant flow diagram.
 - `data/simulated/`: Simulated patient-evaluation and expert-consensus datasets. These are not real participant data.
 - `docs/data_dictionary.csv`: Data dictionary for the public simulated datasets and expected analysis variables.
-- `docs/blank_patient_questionnaire.md`: Blank patient or guardian questionnaire.
-- `docs/blank_expert_rating_form.md`: Blank expert safety and quality scoring form.
+- `docs/blank_patient_questionnaire.md`: Blank patient or guardian questionnaire reconstructed from the local questionnaire fields in the study data folder.
+- `docs/blank_expert_rating_form.md`: Blank expert safety and quality scoring form reconstructed from the local expert-rating fields in the study data folder.
 - `docs/prompt_model_workflow.md`: Prompt, model version, parameters, and processing workflow.
+- `docs/randomization_logic_from_ai_software.md`: Randomization logic extracted from the local AI allocation software. The software itself is not included.
 - `docs/software_versions.md`: Software and version information.
 
 ## Privacy and data availability
 
-This public repository does **not** contain real participant-level data, real ultrasound reports, API keys, IP addresses, user agents, locations, or hospital identifiers tied to individual records. The files in `data/simulated/` are synthetic and are provided only to test whether the analysis code runs.
+This public repository does **not** contain real participant-level data, real ultrasound reports, API keys, IP addresses, user agents, locations, hospital identifiers tied to individual records, or the local AI allocation software (`Ai报告分析.html`). The files in `data/simulated/` are synthetic and are provided only to test whether the analysis code runs.
 
 De-identified participant-level data and a data dictionary are available from the corresponding authors after publication upon reasonable request, subject to ethics approval, institutional data-sharing requirements, and applicable privacy protections.
 
