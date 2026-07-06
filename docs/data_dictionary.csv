@@ -1,6 +1,6 @@
 variable,type,description,values_or_range
 record_id,string,Synthetic row identifier.,Example: P0001
-report_code,string,Synthetic report code.,Five-digit string
+report_code,string,SIM-prefixed synthetic report identifier.,Example: SIM00001
 group,categorical,Assigned report format.,AI-simplified; Standard
 center,categorical,Generic centre label used for adjustment in public simulated data.,Centre A; Centre B; Centre C
 age,numeric,Participant age in years.,18-80 in simulated data

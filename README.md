@@ -33,6 +33,12 @@ Create an environment with Python 3.9 or later, then install dependencies:
 pip install -r requirements.txt
 ```
 
+For the exact environment used to verify this public package, install the lock file instead:
+
+```bash
+pip install -r requirements-lock.txt
+```
+
 Run the analysis on simulated data:
 
 ```bash
@@ -49,7 +55,7 @@ Expected outputs include `analysis_results.json`, `descriptive_summary.csv`, `ex
 
 ## Citation
 
-Please cite the archived Zenodo release once the DOI has been minted. A `CITATION.cff` file and `.zenodo.json` metadata file are included for automated citation and Zenodo ingestion.
+Please cite the archived Zenodo release for the final public package. A `CITATION.cff` file and `.zenodo.json` metadata file are included for automated citation and Zenodo ingestion.
 
 ## License
 

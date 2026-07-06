@@ -38,7 +38,7 @@ def generate(output_dir: Path, seed: int = 20260706, n_ai: int = 100, n_standard
 
     data = pd.DataFrame({
         "record_id": [f"P{i+1:04d}" for i in range(n)],
-        "report_code": [f"{10000+i:05d}" for i in range(n)],
+        "report_code": [f"SIM{i+1:05d}" for i in range(n)],
         "group": groups,
         "center": centers,
         "age": age,

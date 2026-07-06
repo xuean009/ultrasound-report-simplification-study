@@ -1,201 +1,201 @@
 record_id,report_code,group,center,age,sex,education,higher_education,head_neck,chest,upper_abdomen,gastrointestinal,urinary,gynecologic,cardiac,vascular,musculoskeletal,other_site,mental_demand,frustration,effort,clarity,readability,comprehensibility,helpfulness,informativeness,trust,reading_time_min
-P0001,10000,AI-simplified,Centre B,31,Female,Middle school or lower,0,0,1,0,0,0,0,0,0,0,1,4,4,4,5,5,5,5,5,6,2.3
-P0002,10001,AI-simplified,Centre B,29,Female,Middle school or lower,0,0,1,0,1,0,0,0,0,0,0,4,4,4,4,5,5,4,4,5,2.9
-P0003,10002,AI-simplified,Centre B,45,Male,Bachelor's degree,1,0,1,0,0,0,0,0,0,0,0,2,2,2,6,6,6,7,7,7,2.3
-P0004,10003,AI-simplified,Centre B,65,Female,Master's degree or higher,1,0,0,0,0,0,0,0,0,0,0,3,4,3,6,5,6,5,4,4,3.1
-P0005,10004,AI-simplified,Centre C,49,Female,Associate degree,1,0,0,1,0,0,0,1,0,0,0,5,4,4,6,6,6,6,5,6,2.7
-P0006,10005,AI-simplified,Centre B,36,Male,Associate degree,1,0,0,1,0,0,1,0,0,0,0,2,1,1,5,5,6,4,4,3,3.7
-P0007,10006,AI-simplified,Centre C,49,Male,High school or vocational school,0,0,0,0,0,1,0,0,0,0,0,3,3,3,5,5,5,5,5,6,2.6
-P0008,10007,AI-simplified,Centre A,50,Male,Bachelor's degree,1,1,0,1,0,1,1,0,0,0,0,4,4,4,6,5,5,2,2,2,0.8
-P0009,10008,AI-simplified,Centre A,54,Male,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,5,5,6,5,5,6,5,5,5,3.8
-P0010,10009,AI-simplified,Centre B,52,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,4,5,4,5,6,5,6,6,6,2.0
-P0011,10010,AI-simplified,Centre A,24,Male,Middle school or lower,0,1,0,1,0,0,0,0,0,0,0,3,3,3,3,4,3,4,3,3,2.1
-P0012,10011,AI-simplified,Centre B,26,Female,Associate degree,1,0,0,1,0,1,0,0,0,0,0,1,2,2,3,3,4,6,6,6,2.1
-P0013,10012,AI-simplified,Centre B,44,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,5,5,5,5,4,5,1.3
-P0014,10013,AI-simplified,Centre C,48,Female,High school or vocational school,0,0,1,0,0,0,0,0,0,0,0,4,3,3,6,6,6,4,5,4,1.0
-P0015,10014,AI-simplified,Centre C,25,Female,Middle school or lower,0,0,0,1,0,0,0,1,0,0,0,3,3,2,4,5,4,3,4,4,1.2
-P0016,10015,AI-simplified,Centre C,31,Male,Bachelor's degree,1,1,0,0,1,0,0,0,1,0,0,3,4,3,5,4,5,5,5,4,1.5
-P0017,10016,AI-simplified,Centre C,38,Male,Associate degree,1,1,1,0,0,0,0,0,0,0,0,3,4,3,5,5,4,4,4,4,4.0
-P0018,10017,AI-simplified,Centre C,18,Male,Bachelor's degree,1,1,0,0,0,1,0,0,0,0,0,3,3,3,6,6,6,4,5,5,0.8
-P0019,10018,AI-simplified,Centre B,61,Female,Middle school or lower,0,0,0,0,0,1,0,1,0,0,1,4,4,4,5,5,5,4,5,5,2.6
-P0020,10019,AI-simplified,Centre A,41,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,1,2,3,5,4,4,0.6
-P0021,10020,AI-simplified,Centre B,18,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,4,3,3,5,5,5,5,5,6,2.2
-P0022,10021,AI-simplified,Centre A,27,Female,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,5,5,5,4,5,5,5,5,5,2.5
-P0023,10022,AI-simplified,Centre B,52,Female,Associate degree,1,1,0,1,0,0,0,1,0,0,0,3,3,3,4,4,4,3,3,3,2.3
-P0024,10023,AI-simplified,Centre A,39,Male,Bachelor's degree,1,0,0,1,0,0,0,0,1,0,0,4,4,4,5,5,6,5,5,4,1.1
-P0025,10024,AI-simplified,Centre C,62,Female,Bachelor's degree,1,1,0,0,0,0,0,0,0,0,0,3,3,2,6,5,5,4,4,4,2.8
-P0026,10025,AI-simplified,Centre C,49,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,5,5,5,5,4,5,2.1
-P0027,10026,AI-simplified,Centre B,61,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,1,3,3,3,4,4,4,5,5,5,2.3
-P0028,10027,AI-simplified,Centre C,66,Female,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,5,4,5,6,6,5,3,4,4,1.9
-P0029,10028,AI-simplified,Centre A,35,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,3,4,3,3,6,6,6,3.9
-P0030,10029,AI-simplified,Centre A,18,Female,High school or vocational school,0,0,0,1,0,0,0,1,0,0,0,6,5,5,6,6,5,4,4,4,2.6
-P0031,10030,AI-simplified,Centre A,36,Female,Associate degree,1,0,0,0,0,1,0,0,0,0,0,5,4,5,4,4,4,4,5,4,3.6
-P0032,10031,AI-simplified,Centre C,43,Female,Associate degree,1,0,1,0,0,0,0,0,0,0,0,3,3,4,4,5,5,6,6,6,2.0
-P0033,10032,AI-simplified,Centre C,44,Male,Bachelor's degree,1,0,0,1,0,1,0,0,1,0,1,3,4,4,4,4,4,5,5,4,1.5
-P0034,10033,AI-simplified,Centre B,58,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,4,4,4,6,5,5,4,4,3,2.9
-P0035,10034,AI-simplified,Centre A,34,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,1,4,4,3,7,7,7,3,4,3,0.5
-P0036,10035,AI-simplified,Centre B,41,Female,Master's degree or higher,1,1,0,0,0,0,0,0,0,0,0,5,5,5,3,4,3,5,5,5,3.0
-P0037,10036,AI-simplified,Centre A,24,Female,Associate degree,1,1,1,0,0,1,0,0,0,1,0,5,5,5,5,5,5,3,4,4,1.9
-P0038,10037,AI-simplified,Centre A,18,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,3,4,4,5,5,5,5,6,5,1.2
-P0039,10038,AI-simplified,Centre B,50,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,1,1,2,2,5,6,6,4,4,5,3.8
-P0040,10039,AI-simplified,Centre A,80,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,5,6,5,5,5,3,3,3,1.7
-P0041,10040,AI-simplified,Centre C,29,Male,High school or vocational school,0,0,0,1,0,0,1,0,0,0,0,3,3,3,6,6,6,4,4,3,3.4
-P0042,10041,AI-simplified,Centre B,46,Female,Associate degree,1,0,0,0,0,0,1,0,0,0,1,4,4,5,4,4,4,5,5,6,2.0
-P0043,10042,AI-simplified,Centre C,41,Female,Middle school or lower,0,0,0,0,0,1,0,0,0,0,1,3,4,3,6,6,6,5,6,6,3.6
-P0044,10043,AI-simplified,Centre B,54,Male,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,3,3,3,4,5,4,5,4,4,2.9
-P0045,10044,AI-simplified,Centre C,39,Male,Middle school or lower,0,1,0,1,0,0,0,0,0,0,1,5,6,5,5,5,5,5,5,5,2.8
-P0046,10045,AI-simplified,Centre B,56,Female,High school or vocational school,0,0,0,1,0,0,1,0,0,0,0,2,2,3,5,5,4,5,5,5,3.2
-P0047,10046,AI-simplified,Centre A,27,Male,High school or vocational school,0,0,0,1,0,1,0,0,0,0,0,4,3,3,5,5,5,6,6,6,3.6
-P0048,10047,AI-simplified,Centre C,19,Female,Middle school or lower,0,0,0,1,0,0,0,0,1,0,0,4,4,4,4,4,5,5,5,5,1.7
-P0049,10048,AI-simplified,Centre C,69,Female,Middle school or lower,0,0,1,0,0,0,0,1,0,0,0,3,4,4,3,3,3,5,5,5,2.7
-P0050,10049,AI-simplified,Centre B,33,Female,Bachelor's degree,1,0,0,1,0,0,0,1,1,0,0,4,4,4,4,3,3,3,4,4,1.6
-P0051,10050,AI-simplified,Centre B,41,Male,Middle school or lower,0,1,0,0,0,1,1,0,0,0,0,1,1,1,5,5,5,3,4,3,2.8
-P0052,10051,AI-simplified,Centre B,48,Female,High school or vocational school,0,1,0,1,0,1,0,0,0,0,0,5,5,4,3,4,3,6,5,6,3.0
-P0053,10052,AI-simplified,Centre B,44,Male,Associate degree,1,0,0,0,0,0,1,0,0,0,0,4,4,4,6,6,6,6,5,6,1.9
-P0054,10053,AI-simplified,Centre B,57,Female,Bachelor's degree,1,1,0,1,0,0,0,0,0,0,0,5,5,5,5,4,4,4,4,3,2.1
-P0055,10054,AI-simplified,Centre A,52,Female,Bachelor's degree,1,0,0,0,0,0,0,1,0,0,0,4,4,3,7,7,6,7,6,6,1.2
-P0056,10055,AI-simplified,Centre C,45,Female,Middle school or lower,0,0,0,0,0,1,0,0,0,0,0,4,3,3,5,4,5,2,3,3,1.5
-P0057,10056,AI-simplified,Centre C,37,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,1,1,1,5,4,4,4,3,4,1.2
-P0058,10057,AI-simplified,Centre C,30,Female,Bachelor's degree,1,1,0,0,0,0,0,0,0,0,0,5,5,5,5,5,6,5,5,5,3.2
-P0059,10058,AI-simplified,Centre B,32,Male,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,3,3,3,7,6,6,5,5,4,3.4
-P0060,10059,AI-simplified,Centre A,80,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,5,4,4,3,3,4,4,5,4,4.0
-P0061,10060,AI-simplified,Centre C,53,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,5,6,5,3,4,4,4,4,5,3.7
-P0062,10061,AI-simplified,Centre B,53,Female,Middle school or lower,0,1,0,0,0,1,1,0,0,0,0,2,1,2,3,3,3,2,3,3,1.9
-P0063,10062,AI-simplified,Centre A,63,Male,Middle school or lower,0,0,0,0,0,0,0,1,0,0,0,5,5,5,6,5,5,4,4,4,1.8
-P0064,10063,AI-simplified,Centre B,56,Male,Middle school or lower,0,0,1,1,0,0,0,0,0,0,0,4,6,5,3,3,3,6,5,5,1.8
-P0065,10064,AI-simplified,Centre B,28,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,3,3,3,7,7,7,5,5,5,3.1
-P0066,10065,AI-simplified,Centre B,58,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,1,2,2,5,4,4,5,4,5,2.7
-P0067,10066,AI-simplified,Centre A,38,Female,Middle school or lower,0,1,0,1,0,0,0,0,0,0,0,3,3,3,6,5,5,4,5,5,0.9
-P0068,10067,AI-simplified,Centre C,43,Male,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,4,4,4,5,6,6,3,3,4,1.0
-P0069,10068,AI-simplified,Centre A,29,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,4,4,4,4,3,3,4,4,4,1.8
-P0070,10069,AI-simplified,Centre A,51,Male,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,4,3,4,5,4,5,5,5,6,4.1
-P0071,10070,AI-simplified,Centre C,45,Male,Middle school or lower,0,0,0,0,0,1,0,1,0,0,0,3,3,3,5,6,5,5,5,5,1.8
-P0072,10071,AI-simplified,Centre C,44,Female,Associate degree,1,0,0,1,0,0,1,0,0,0,0,4,3,3,4,5,5,6,6,6,2.0
-P0073,10072,AI-simplified,Centre A,34,Male,Middle school or lower,0,1,0,1,0,1,0,0,0,0,0,5,6,6,5,5,4,5,5,5,0.6
-P0074,10073,AI-simplified,Centre C,27,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,4,4,4,3,3,3,4,3,4,2.8
-P0075,10074,AI-simplified,Centre B,52,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,5,5,5,4,4,3,3.3
-P0076,10075,AI-simplified,Centre C,51,Female,Bachelor's degree,1,0,1,0,0,1,0,0,0,0,0,5,5,4,3,3,3,3,4,4,5.1
-P0077,10076,AI-simplified,Centre B,58,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,5,4,6,6,7,4,3,3,3.0
-P0078,10077,AI-simplified,Centre A,40,Male,Middle school or lower,0,0,0,1,0,0,1,0,0,0,0,4,3,3,6,4,5,6,7,6,1.3
-P0079,10078,AI-simplified,Centre A,34,Female,Middle school or lower,0,0,0,0,0,0,1,1,0,0,0,3,4,4,5,5,5,6,7,6,1.4
-P0080,10079,AI-simplified,Centre A,56,Male,Middle school or lower,0,1,0,0,0,0,0,0,1,0,0,3,3,3,5,5,5,5,5,6,4.3
-P0081,10080,AI-simplified,Centre C,56,Male,Middle school or lower,0,0,1,0,0,0,1,0,0,0,0,2,2,2,5,5,4,5,5,4,3.3
-P0082,10081,AI-simplified,Centre A,23,Female,Bachelor's degree,1,0,0,1,0,0,1,0,0,0,0,4,5,5,4,4,5,4,4,3,3.7
-P0083,10082,AI-simplified,Centre A,65,Male,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,4,5,4,5,5,5,2,2,3,2.5
-P0084,10083,AI-simplified,Centre C,56,Female,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,4,3,4,4,4,4,6,6,5,3.2
-P0085,10084,AI-simplified,Centre A,23,Male,Associate degree,1,0,0,0,0,0,1,0,0,1,0,2,2,2,5,5,5,5,4,4,1.1
-P0086,10085,AI-simplified,Centre B,29,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,3,3,4,4,4,4,5,5,5,2.2
-P0087,10086,AI-simplified,Centre C,40,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,4,4,5,4,4,5,5,5,3.7
-P0088,10087,AI-simplified,Centre B,50,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,5,4,5,5,6,5,5,5,5,1.1
-P0089,10088,AI-simplified,Centre C,40,Male,Associate degree,1,0,0,0,0,0,1,1,0,0,0,4,4,3,5,5,5,4,3,3,2.3
-P0090,10089,AI-simplified,Centre B,28,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,4,4,5,4,5,4,4,4,1.6
-P0091,10090,AI-simplified,Centre B,45,Female,Middle school or lower,0,0,1,1,0,0,1,0,0,0,0,2,3,3,4,4,4,5,6,5,2.3
-P0092,10091,AI-simplified,Centre A,48,Female,Bachelor's degree,1,0,0,0,0,0,0,0,1,0,0,4,4,4,6,6,6,6,5,6,4.4
-P0093,10092,AI-simplified,Centre C,44,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,3,3,3,6,6,7,5,4,5,4.1
-P0094,10093,AI-simplified,Centre B,38,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,3,3,3,6,5,5,5,5,5,2.9
-P0095,10094,AI-simplified,Centre C,67,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,3,3,3,5,5,5,6,6,6,2.5
-P0096,10095,AI-simplified,Centre B,70,Male,Associate degree,1,1,0,0,0,0,0,0,0,0,0,3,4,3,6,5,5,3,3,2,3.2
-P0097,10096,AI-simplified,Centre B,68,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,1,2,3,3,5,4,5,4,4,4,3.4
-P0098,10097,AI-simplified,Centre A,34,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,3,4,3,5,6,4,3,4,3,2.2
-P0099,10098,AI-simplified,Centre B,38,Male,Associate degree,1,0,0,0,0,0,1,0,0,0,0,5,4,4,4,4,5,5,5,5,2.7
-P0100,10099,AI-simplified,Centre B,33,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,4,5,5,5,5,5,5,4,1.2
-P0101,10100,Standard,Centre C,58,Male,Associate degree,1,0,0,0,0,0,1,0,0,0,0,3,3,4,6,6,6,5,4,4,2.2
-P0102,10101,Standard,Centre C,71,Female,Middle school or lower,0,0,0,1,0,0,0,0,1,0,0,5,5,4,4,3,2,5,4,4,2.4
-P0103,10102,Standard,Centre B,51,Female,Middle school or lower,0,1,0,1,0,1,0,0,0,0,0,3,3,3,4,4,4,3,4,4,1.9
-P0104,10103,Standard,Centre B,46,Female,Associate degree,1,1,0,0,0,1,0,0,0,0,1,4,5,4,5,5,6,4,4,4,2.7
-P0105,10104,Standard,Centre B,33,Female,High school or vocational school,0,0,0,1,0,1,0,0,0,0,0,3,4,4,5,5,6,4,3,3,0.7
-P0106,10105,Standard,Centre A,55,Female,Associate degree,1,0,0,1,0,0,1,0,0,0,0,4,4,5,6,5,5,4,4,4,2.3
-P0107,10106,Standard,Centre B,61,Male,Associate degree,1,0,0,1,0,1,1,0,1,0,0,4,3,4,5,5,5,7,6,6,1.2
-P0108,10107,Standard,Centre B,55,Female,High school or vocational school,0,1,1,0,0,0,0,1,0,0,0,4,5,4,4,4,4,3,3,3,3.0
-P0109,10108,Standard,Centre C,27,Male,Middle school or lower,0,0,0,0,0,1,0,0,0,0,0,3,3,3,5,5,6,5,6,5,2.6
-P0110,10109,Standard,Centre A,56,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,5,5,4,3,4,3,3,3,2.0
-P0111,10110,Standard,Centre C,65,Male,High school or vocational school,0,0,1,0,0,0,0,1,0,0,0,5,4,5,3,3,4,1,2,1,2.4
-P0112,10111,Standard,Centre A,58,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,5,5,5,3,3,3,2,2,3,1.9
-P0113,10112,Standard,Centre A,18,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,1,0,4,3,3,5,5,4,5,5,6,3.1
-P0114,10113,Standard,Centre B,62,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,5,5,5,7,6,6,5,5,4,2.4
-P0115,10114,Standard,Centre A,25,Female,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,4,4,4,4,4,5,4,4,5,2.5
-P0116,10115,Standard,Centre B,41,Male,Associate degree,1,0,0,0,0,1,1,1,0,0,0,3,4,3,5,5,5,4,5,4,4.0
-P0117,10116,Standard,Centre A,21,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,5,5,5,3,3,4,3,3,3,3.7
-P0118,10117,Standard,Centre A,41,Male,Bachelor's degree,1,1,0,0,0,0,0,0,0,0,0,1,1,1,4,5,5,5,4,4,1.5
-P0119,10118,Standard,Centre A,51,Male,Middle school or lower,0,0,1,0,0,0,0,0,0,0,0,2,2,2,6,5,6,6,5,5,2.0
-P0120,10119,Standard,Centre A,32,Male,Middle school or lower,0,0,1,0,0,0,1,0,0,0,0,3,3,3,5,6,6,4,4,5,1.9
-P0121,10120,Standard,Centre A,67,Male,Bachelor's degree,1,0,0,0,0,1,0,1,0,0,0,5,6,5,6,5,5,5,5,5,2.0
-P0122,10121,Standard,Centre B,53,Female,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,4,4,4,3,4,4,5,4,5,1.3
-P0123,10122,Standard,Centre C,49,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,3,4,5,5,5,3,3,3,2.6
-P0124,10123,Standard,Centre B,50,Female,Middle school or lower,0,0,1,1,0,0,0,0,0,0,0,4,4,4,3,3,2,5,5,6,3.0
-P0125,10124,Standard,Centre B,57,Female,High school or vocational school,0,1,0,0,0,1,1,0,0,0,0,3,3,3,5,4,5,4,4,4,1.7
-P0126,10125,Standard,Centre C,49,Female,Associate degree,1,0,1,1,0,0,1,0,0,0,0,4,4,4,4,4,4,4,4,4,1.6
-P0127,10126,Standard,Centre C,33,Female,Middle school or lower,0,0,1,1,0,1,0,0,0,0,0,6,6,5,4,4,3,3,3,3,1.9
-P0128,10127,Standard,Centre A,47,Female,Associate degree,1,0,1,1,0,0,0,1,0,0,0,5,5,4,4,4,4,3,3,3,0.5
-P0129,10128,Standard,Centre C,39,Male,Bachelor's degree,1,1,1,0,0,0,1,0,0,0,0,4,3,4,4,3,3,4,3,3,2.7
-P0130,10129,Standard,Centre A,47,Female,Bachelor's degree,1,0,1,0,0,1,1,0,0,0,0,4,4,4,4,4,3,6,5,5,2.2
-P0131,10130,Standard,Centre B,34,Female,Associate degree,1,1,1,0,0,0,0,0,0,0,0,4,4,5,5,4,5,5,5,6,2.7
-P0132,10131,Standard,Centre C,34,Female,Bachelor's degree,1,0,0,0,0,1,0,1,0,0,0,3,3,4,4,4,5,4,4,5,0.6
-P0133,10132,Standard,Centre C,39,Female,Bachelor's degree,1,0,0,0,0,0,1,0,0,0,0,2,2,2,3,4,3,3,2,3,3.0
-P0134,10133,Standard,Centre A,46,Female,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,5,5,5,4,4,4,6,6,6,2.0
-P0135,10134,Standard,Centre A,44,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,4,3,6,5,5,3,4,4,2.8
-P0136,10135,Standard,Centre B,59,Female,Middle school or lower,0,0,0,0,0,0,1,0,1,0,0,4,4,4,4,3,4,5,5,5,1.7
-P0137,10136,Standard,Centre A,25,Female,High school or vocational school,0,1,1,1,0,0,0,0,0,0,0,4,4,4,3,4,4,6,6,6,1.5
-P0138,10137,Standard,Centre B,51,Female,Associate degree,1,0,0,0,0,0,1,0,0,0,0,1,2,2,5,6,5,3,4,4,2.3
-P0139,10138,Standard,Centre B,71,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,6,5,3,3,3,3,4,3,3.0
-P0140,10139,Standard,Centre B,68,Female,Middle school or lower,0,1,1,0,0,1,0,0,0,0,0,4,3,3,4,5,5,3,4,3,3.6
-P0141,10140,Standard,Centre B,47,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,5,5,3,3,3,5,5,5,0.5
-P0142,10141,Standard,Centre B,71,Male,Associate degree,1,1,1,0,0,0,0,0,0,0,0,4,4,4,6,5,6,3,2,3,3.1
-P0143,10142,Standard,Centre C,70,Male,Associate degree,1,0,0,0,0,1,1,0,1,0,0,3,4,4,5,6,5,5,5,5,1.4
-P0144,10143,Standard,Centre C,43,Female,Associate degree,1,1,0,0,0,0,0,0,0,0,0,5,5,5,4,3,4,4,5,5,4.7
-P0145,10144,Standard,Centre C,48,Female,Middle school or lower,0,0,0,0,0,0,0,0,1,0,0,3,2,3,4,3,4,3,3,4,4.1
-P0146,10145,Standard,Centre A,44,Male,Associate degree,1,0,0,1,0,1,0,0,0,0,0,5,4,4,4,5,4,7,7,7,1.9
-P0147,10146,Standard,Centre A,41,Female,High school or vocational school,0,0,0,1,0,1,0,0,0,0,0,4,4,4,1,2,1,4,4,4,2.6
-P0148,10147,Standard,Centre B,30,Male,Associate degree,1,0,1,0,0,0,1,0,0,0,0,5,5,5,5,6,6,3,3,3,3.3
-P0149,10148,Standard,Centre C,58,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,2,3,3,3,3,3,5,4,5,2.8
-P0150,10149,Standard,Centre A,42,Female,Associate degree,1,0,0,0,1,0,0,0,0,0,0,5,5,5,3,4,3,6,6,6,2.5
-P0151,10150,Standard,Centre C,42,Female,Bachelor's degree,1,0,0,0,0,0,1,0,0,0,0,3,4,3,4,4,4,5,4,4,4.2
-P0152,10151,Standard,Centre A,64,Male,Bachelor's degree,1,0,1,1,0,0,1,0,0,0,1,6,5,6,4,5,4,5,5,5,1.6
-P0153,10152,Standard,Centre B,36,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,3,3,3,4,4,5,4,4,4,3.3
-P0154,10153,Standard,Centre B,53,Male,Middle school or lower,0,0,1,1,0,0,0,0,0,0,0,2,3,3,4,4,3,3,3,3,1.0
-P0155,10154,Standard,Centre B,41,Female,Middle school or lower,0,0,1,0,0,1,0,0,0,0,0,3,3,2,5,5,5,4,4,4,2.0
-P0156,10155,Standard,Centre A,50,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,4,4,5,4,5,5,5,6,2.0
-P0157,10156,Standard,Centre B,39,Female,High school or vocational school,0,1,0,1,0,0,0,1,0,0,0,3,3,3,3,3,2,4,4,5,0.8
-P0158,10157,Standard,Centre B,62,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,5,4,5,3,3,3,2.4
-P0159,10158,Standard,Centre C,48,Female,Master's degree or higher,1,0,0,0,0,0,0,0,0,0,0,3,3,3,5,5,4,4,3,3,2.0
-P0160,10159,Standard,Centre B,47,Male,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,5,6,5,4,5,5,4,4,4,3.4
-P0161,10160,Standard,Centre A,39,Female,Bachelor's degree,1,0,0,0,0,0,1,0,1,0,0,2,3,2,5,5,4,7,5,6,2.0
-P0162,10161,Standard,Centre B,70,Male,High school or vocational school,0,0,1,1,0,0,0,0,0,0,0,4,4,4,3,4,4,5,5,5,2.7
-P0163,10162,Standard,Centre C,54,Male,Middle school or lower,0,1,0,1,0,0,0,0,0,0,0,3,3,3,5,4,4,4,4,4,2.7
-P0164,10163,Standard,Centre A,31,Male,Middle school or lower,0,0,1,1,0,0,0,0,0,0,0,5,6,6,3,4,4,5,5,6,0.7
-P0165,10164,Standard,Centre C,50,Female,Bachelor's degree,1,1,0,1,0,0,0,0,0,0,0,3,3,4,5,6,6,2,2,2,0.5
-P0166,10165,Standard,Centre C,29,Female,Master's degree or higher,1,1,0,0,0,0,0,0,0,0,0,4,5,5,3,4,3,3,3,4,1.0
-P0167,10166,Standard,Centre B,60,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,5,4,3,3,2,6,5,6,3.3
-P0168,10167,Standard,Centre C,57,Male,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,5,5,5,4,4,4,5,5,5,3.3
-P0169,10168,Standard,Centre A,55,Male,Bachelor's degree,1,0,0,1,0,1,0,0,0,0,0,6,6,6,4,5,4,6,6,5,1.1
-P0170,10169,Standard,Centre C,63,Female,High school or vocational school,0,0,0,0,0,0,1,0,0,0,0,3,2,3,4,5,5,4,3,4,4.3
-P0171,10170,Standard,Centre A,29,Female,Associate degree,1,0,1,1,0,0,0,0,0,0,0,4,4,4,6,5,6,5,3,4,3.1
-P0172,10171,Standard,Centre A,56,Female,High school or vocational school,0,1,0,0,0,1,0,0,0,0,0,3,4,3,5,5,5,4,5,5,1.6
-P0173,10172,Standard,Centre B,35,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,4,4,4,4,4,5,5,5,5,2.5
-P0174,10173,Standard,Centre B,51,Female,Associate degree,1,1,0,1,0,0,0,0,0,0,0,5,5,4,3,4,3,4,4,3,2.7
-P0175,10174,Standard,Centre C,30,Male,Bachelor's degree,1,0,1,1,0,0,0,0,0,0,0,4,4,4,5,5,6,3,4,3,1.9
-P0176,10175,Standard,Centre B,41,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,4,4,5,4,4,4,5,5,3.1
-P0177,10176,Standard,Centre C,41,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,5,4,4,3,3,3,5,4,4,2.5
-P0178,10177,Standard,Centre C,45,Male,Middle school or lower,0,0,0,1,0,1,0,0,0,0,0,3,4,4,3,4,3,5,5,6,3.1
-P0179,10178,Standard,Centre B,28,Female,Associate degree,1,0,0,0,0,0,0,1,0,0,0,2,3,3,5,4,4,5,5,6,1.1
-P0180,10179,Standard,Centre C,18,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,6,6,6,4,4,4,4,4,4,3.9
-P0181,10180,Standard,Centre A,30,Male,Middle school or lower,0,0,0,0,0,1,1,0,0,0,0,4,4,4,3,3,3,4,4,6,3.2
-P0182,10181,Standard,Centre A,52,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,2,2,2,5,6,5,4,4,4,2.2
-P0183,10182,Standard,Centre C,44,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,1,4,4,4,4,4,5,4,3,2,0.8
-P0184,10183,Standard,Centre B,54,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,5,4,4,3,3,3,3,4,3.4
-P0185,10184,Standard,Centre B,18,Male,Associate degree,1,0,0,0,0,0,1,0,0,0,0,5,4,4,6,6,5,3,3,3,4.9
-P0186,10185,Standard,Centre B,49,Male,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,3,4,4,3,3,3,4,4,3,2.2
-P0187,10186,Standard,Centre A,37,Female,High school or vocational school,0,0,0,1,0,1,0,1,0,0,0,4,4,3,3,3,4,5,5,4,0.7
-P0188,10187,Standard,Centre C,72,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,4,5,4,6,7,7,1.6
-P0189,10188,Standard,Centre B,39,Male,Middle school or lower,0,0,0,0,0,0,0,1,1,0,0,3,3,3,4,3,3,2,3,3,1.8
-P0190,10189,Standard,Centre B,26,Female,Middle school or lower,0,0,0,0,0,0,0,1,0,0,0,4,4,4,2,3,2,4,5,5,3.3
-P0191,10190,Standard,Centre C,61,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,2,2,2,5,5,5,5,4,5,2.1
-P0192,10191,Standard,Centre B,42,Male,Middle school or lower,0,0,1,0,0,0,0,0,0,0,0,3,2,3,6,6,5,4,4,3,3.6
-P0193,10192,Standard,Centre C,57,Male,Associate degree,1,1,0,0,0,1,0,1,0,0,0,5,5,4,5,5,5,4,4,4,3.6
-P0194,10193,Standard,Centre A,22,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,6,6,5,3,3,3,4.1
-P0195,10194,Standard,Centre A,65,Female,Associate degree,1,0,1,1,0,0,0,0,1,0,0,5,6,5,4,4,4,5,6,5,2.0
-P0196,10195,Standard,Centre A,54,Female,Middle school or lower,0,0,1,1,0,0,0,1,0,0,0,6,6,5,5,5,5,4,4,4,3.4
-P0197,10196,Standard,Centre A,61,Female,Associate degree,1,1,1,1,0,0,0,0,0,0,0,3,3,2,6,7,5,4,4,4,1.9
-P0198,10197,Standard,Centre C,58,Male,High school or vocational school,0,0,0,1,0,0,1,0,0,0,0,4,4,4,3,3,3,4,5,5,3.2
-P0199,10198,Standard,Centre B,45,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,3,4,4,2,2,2,5,6,6,3.6
-P0200,10199,Standard,Centre C,43,Male,Associate degree,1,1,0,0,0,0,0,0,0,0,0,2,1,2,6,6,6,6,6,6,1.7
+P0001,SIM00001,AI-simplified,Centre B,31,Female,Middle school or lower,0,0,1,0,0,0,0,0,0,0,1,4,4,4,5,5,5,5,5,6,2.3
+P0002,SIM00002,AI-simplified,Centre B,29,Female,Middle school or lower,0,0,1,0,1,0,0,0,0,0,0,4,4,4,4,5,5,4,4,5,2.9
+P0003,SIM00003,AI-simplified,Centre B,45,Male,Bachelor's degree,1,0,1,0,0,0,0,0,0,0,0,2,2,2,6,6,6,7,7,7,2.3
+P0004,SIM00004,AI-simplified,Centre B,65,Female,Master's degree or higher,1,0,0,0,0,0,0,0,0,0,0,3,4,3,6,5,6,5,4,4,3.1
+P0005,SIM00005,AI-simplified,Centre C,49,Female,Associate degree,1,0,0,1,0,0,0,1,0,0,0,5,4,4,6,6,6,6,5,6,2.7
+P0006,SIM00006,AI-simplified,Centre B,36,Male,Associate degree,1,0,0,1,0,0,1,0,0,0,0,2,1,1,5,5,6,4,4,3,3.7
+P0007,SIM00007,AI-simplified,Centre C,49,Male,High school or vocational school,0,0,0,0,0,1,0,0,0,0,0,3,3,3,5,5,5,5,5,6,2.6
+P0008,SIM00008,AI-simplified,Centre A,50,Male,Bachelor's degree,1,1,0,1,0,1,1,0,0,0,0,4,4,4,6,5,5,2,2,2,0.8
+P0009,SIM00009,AI-simplified,Centre A,54,Male,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,5,5,6,5,5,6,5,5,5,3.8
+P0010,SIM00010,AI-simplified,Centre B,52,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,4,5,4,5,6,5,6,6,6,2.0
+P0011,SIM00011,AI-simplified,Centre A,24,Male,Middle school or lower,0,1,0,1,0,0,0,0,0,0,0,3,3,3,3,4,3,4,3,3,2.1
+P0012,SIM00012,AI-simplified,Centre B,26,Female,Associate degree,1,0,0,1,0,1,0,0,0,0,0,1,2,2,3,3,4,6,6,6,2.1
+P0013,SIM00013,AI-simplified,Centre B,44,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,5,5,5,5,4,5,1.3
+P0014,SIM00014,AI-simplified,Centre C,48,Female,High school or vocational school,0,0,1,0,0,0,0,0,0,0,0,4,3,3,6,6,6,4,5,4,1.0
+P0015,SIM00015,AI-simplified,Centre C,25,Female,Middle school or lower,0,0,0,1,0,0,0,1,0,0,0,3,3,2,4,5,4,3,4,4,1.2
+P0016,SIM00016,AI-simplified,Centre C,31,Male,Bachelor's degree,1,1,0,0,1,0,0,0,1,0,0,3,4,3,5,4,5,5,5,4,1.5
+P0017,SIM00017,AI-simplified,Centre C,38,Male,Associate degree,1,1,1,0,0,0,0,0,0,0,0,3,4,3,5,5,4,4,4,4,4.0
+P0018,SIM00018,AI-simplified,Centre C,18,Male,Bachelor's degree,1,1,0,0,0,1,0,0,0,0,0,3,3,3,6,6,6,4,5,5,0.8
+P0019,SIM00019,AI-simplified,Centre B,61,Female,Middle school or lower,0,0,0,0,0,1,0,1,0,0,1,4,4,4,5,5,5,4,5,5,2.6
+P0020,SIM00020,AI-simplified,Centre A,41,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,1,2,3,5,4,4,0.6
+P0021,SIM00021,AI-simplified,Centre B,18,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,4,3,3,5,5,5,5,5,6,2.2
+P0022,SIM00022,AI-simplified,Centre A,27,Female,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,5,5,5,4,5,5,5,5,5,2.5
+P0023,SIM00023,AI-simplified,Centre B,52,Female,Associate degree,1,1,0,1,0,0,0,1,0,0,0,3,3,3,4,4,4,3,3,3,2.3
+P0024,SIM00024,AI-simplified,Centre A,39,Male,Bachelor's degree,1,0,0,1,0,0,0,0,1,0,0,4,4,4,5,5,6,5,5,4,1.1
+P0025,SIM00025,AI-simplified,Centre C,62,Female,Bachelor's degree,1,1,0,0,0,0,0,0,0,0,0,3,3,2,6,5,5,4,4,4,2.8
+P0026,SIM00026,AI-simplified,Centre C,49,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,5,5,5,5,4,5,2.1
+P0027,SIM00027,AI-simplified,Centre B,61,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,1,3,3,3,4,4,4,5,5,5,2.3
+P0028,SIM00028,AI-simplified,Centre C,66,Female,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,5,4,5,6,6,5,3,4,4,1.9
+P0029,SIM00029,AI-simplified,Centre A,35,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,3,4,3,3,6,6,6,3.9
+P0030,SIM00030,AI-simplified,Centre A,18,Female,High school or vocational school,0,0,0,1,0,0,0,1,0,0,0,6,5,5,6,6,5,4,4,4,2.6
+P0031,SIM00031,AI-simplified,Centre A,36,Female,Associate degree,1,0,0,0,0,1,0,0,0,0,0,5,4,5,4,4,4,4,5,4,3.6
+P0032,SIM00032,AI-simplified,Centre C,43,Female,Associate degree,1,0,1,0,0,0,0,0,0,0,0,3,3,4,4,5,5,6,6,6,2.0
+P0033,SIM00033,AI-simplified,Centre C,44,Male,Bachelor's degree,1,0,0,1,0,1,0,0,1,0,1,3,4,4,4,4,4,5,5,4,1.5
+P0034,SIM00034,AI-simplified,Centre B,58,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,4,4,4,6,5,5,4,4,3,2.9
+P0035,SIM00035,AI-simplified,Centre A,34,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,1,4,4,3,7,7,7,3,4,3,0.5
+P0036,SIM00036,AI-simplified,Centre B,41,Female,Master's degree or higher,1,1,0,0,0,0,0,0,0,0,0,5,5,5,3,4,3,5,5,5,3.0
+P0037,SIM00037,AI-simplified,Centre A,24,Female,Associate degree,1,1,1,0,0,1,0,0,0,1,0,5,5,5,5,5,5,3,4,4,1.9
+P0038,SIM00038,AI-simplified,Centre A,18,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,3,4,4,5,5,5,5,6,5,1.2
+P0039,SIM00039,AI-simplified,Centre B,50,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,1,1,2,2,5,6,6,4,4,5,3.8
+P0040,SIM00040,AI-simplified,Centre A,80,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,5,6,5,5,5,3,3,3,1.7
+P0041,SIM00041,AI-simplified,Centre C,29,Male,High school or vocational school,0,0,0,1,0,0,1,0,0,0,0,3,3,3,6,6,6,4,4,3,3.4
+P0042,SIM00042,AI-simplified,Centre B,46,Female,Associate degree,1,0,0,0,0,0,1,0,0,0,1,4,4,5,4,4,4,5,5,6,2.0
+P0043,SIM00043,AI-simplified,Centre C,41,Female,Middle school or lower,0,0,0,0,0,1,0,0,0,0,1,3,4,3,6,6,6,5,6,6,3.6
+P0044,SIM00044,AI-simplified,Centre B,54,Male,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,3,3,3,4,5,4,5,4,4,2.9
+P0045,SIM00045,AI-simplified,Centre C,39,Male,Middle school or lower,0,1,0,1,0,0,0,0,0,0,1,5,6,5,5,5,5,5,5,5,2.8
+P0046,SIM00046,AI-simplified,Centre B,56,Female,High school or vocational school,0,0,0,1,0,0,1,0,0,0,0,2,2,3,5,5,4,5,5,5,3.2
+P0047,SIM00047,AI-simplified,Centre A,27,Male,High school or vocational school,0,0,0,1,0,1,0,0,0,0,0,4,3,3,5,5,5,6,6,6,3.6
+P0048,SIM00048,AI-simplified,Centre C,19,Female,Middle school or lower,0,0,0,1,0,0,0,0,1,0,0,4,4,4,4,4,5,5,5,5,1.7
+P0049,SIM00049,AI-simplified,Centre C,69,Female,Middle school or lower,0,0,1,0,0,0,0,1,0,0,0,3,4,4,3,3,3,5,5,5,2.7
+P0050,SIM00050,AI-simplified,Centre B,33,Female,Bachelor's degree,1,0,0,1,0,0,0,1,1,0,0,4,4,4,4,3,3,3,4,4,1.6
+P0051,SIM00051,AI-simplified,Centre B,41,Male,Middle school or lower,0,1,0,0,0,1,1,0,0,0,0,1,1,1,5,5,5,3,4,3,2.8
+P0052,SIM00052,AI-simplified,Centre B,48,Female,High school or vocational school,0,1,0,1,0,1,0,0,0,0,0,5,5,4,3,4,3,6,5,6,3.0
+P0053,SIM00053,AI-simplified,Centre B,44,Male,Associate degree,1,0,0,0,0,0,1,0,0,0,0,4,4,4,6,6,6,6,5,6,1.9
+P0054,SIM00054,AI-simplified,Centre B,57,Female,Bachelor's degree,1,1,0,1,0,0,0,0,0,0,0,5,5,5,5,4,4,4,4,3,2.1
+P0055,SIM00055,AI-simplified,Centre A,52,Female,Bachelor's degree,1,0,0,0,0,0,0,1,0,0,0,4,4,3,7,7,6,7,6,6,1.2
+P0056,SIM00056,AI-simplified,Centre C,45,Female,Middle school or lower,0,0,0,0,0,1,0,0,0,0,0,4,3,3,5,4,5,2,3,3,1.5
+P0057,SIM00057,AI-simplified,Centre C,37,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,1,1,1,5,4,4,4,3,4,1.2
+P0058,SIM00058,AI-simplified,Centre C,30,Female,Bachelor's degree,1,1,0,0,0,0,0,0,0,0,0,5,5,5,5,5,6,5,5,5,3.2
+P0059,SIM00059,AI-simplified,Centre B,32,Male,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,3,3,3,7,6,6,5,5,4,3.4
+P0060,SIM00060,AI-simplified,Centre A,80,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,5,4,4,3,3,4,4,5,4,4.0
+P0061,SIM00061,AI-simplified,Centre C,53,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,5,6,5,3,4,4,4,4,5,3.7
+P0062,SIM00062,AI-simplified,Centre B,53,Female,Middle school or lower,0,1,0,0,0,1,1,0,0,0,0,2,1,2,3,3,3,2,3,3,1.9
+P0063,SIM00063,AI-simplified,Centre A,63,Male,Middle school or lower,0,0,0,0,0,0,0,1,0,0,0,5,5,5,6,5,5,4,4,4,1.8
+P0064,SIM00064,AI-simplified,Centre B,56,Male,Middle school or lower,0,0,1,1,0,0,0,0,0,0,0,4,6,5,3,3,3,6,5,5,1.8
+P0065,SIM00065,AI-simplified,Centre B,28,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,3,3,3,7,7,7,5,5,5,3.1
+P0066,SIM00066,AI-simplified,Centre B,58,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,1,2,2,5,4,4,5,4,5,2.7
+P0067,SIM00067,AI-simplified,Centre A,38,Female,Middle school or lower,0,1,0,1,0,0,0,0,0,0,0,3,3,3,6,5,5,4,5,5,0.9
+P0068,SIM00068,AI-simplified,Centre C,43,Male,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,4,4,4,5,6,6,3,3,4,1.0
+P0069,SIM00069,AI-simplified,Centre A,29,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,4,4,4,4,3,3,4,4,4,1.8
+P0070,SIM00070,AI-simplified,Centre A,51,Male,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,4,3,4,5,4,5,5,5,6,4.1
+P0071,SIM00071,AI-simplified,Centre C,45,Male,Middle school or lower,0,0,0,0,0,1,0,1,0,0,0,3,3,3,5,6,5,5,5,5,1.8
+P0072,SIM00072,AI-simplified,Centre C,44,Female,Associate degree,1,0,0,1,0,0,1,0,0,0,0,4,3,3,4,5,5,6,6,6,2.0
+P0073,SIM00073,AI-simplified,Centre A,34,Male,Middle school or lower,0,1,0,1,0,1,0,0,0,0,0,5,6,6,5,5,4,5,5,5,0.6
+P0074,SIM00074,AI-simplified,Centre C,27,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,4,4,4,3,3,3,4,3,4,2.8
+P0075,SIM00075,AI-simplified,Centre B,52,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,5,5,5,4,4,3,3.3
+P0076,SIM00076,AI-simplified,Centre C,51,Female,Bachelor's degree,1,0,1,0,0,1,0,0,0,0,0,5,5,4,3,3,3,3,4,4,5.1
+P0077,SIM00077,AI-simplified,Centre B,58,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,5,4,6,6,7,4,3,3,3.0
+P0078,SIM00078,AI-simplified,Centre A,40,Male,Middle school or lower,0,0,0,1,0,0,1,0,0,0,0,4,3,3,6,4,5,6,7,6,1.3
+P0079,SIM00079,AI-simplified,Centre A,34,Female,Middle school or lower,0,0,0,0,0,0,1,1,0,0,0,3,4,4,5,5,5,6,7,6,1.4
+P0080,SIM00080,AI-simplified,Centre A,56,Male,Middle school or lower,0,1,0,0,0,0,0,0,1,0,0,3,3,3,5,5,5,5,5,6,4.3
+P0081,SIM00081,AI-simplified,Centre C,56,Male,Middle school or lower,0,0,1,0,0,0,1,0,0,0,0,2,2,2,5,5,4,5,5,4,3.3
+P0082,SIM00082,AI-simplified,Centre A,23,Female,Bachelor's degree,1,0,0,1,0,0,1,0,0,0,0,4,5,5,4,4,5,4,4,3,3.7
+P0083,SIM00083,AI-simplified,Centre A,65,Male,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,4,5,4,5,5,5,2,2,3,2.5
+P0084,SIM00084,AI-simplified,Centre C,56,Female,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,4,3,4,4,4,4,6,6,5,3.2
+P0085,SIM00085,AI-simplified,Centre A,23,Male,Associate degree,1,0,0,0,0,0,1,0,0,1,0,2,2,2,5,5,5,5,4,4,1.1
+P0086,SIM00086,AI-simplified,Centre B,29,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,3,3,4,4,4,4,5,5,5,2.2
+P0087,SIM00087,AI-simplified,Centre C,40,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,4,4,5,4,4,5,5,5,3.7
+P0088,SIM00088,AI-simplified,Centre B,50,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,5,4,5,5,6,5,5,5,5,1.1
+P0089,SIM00089,AI-simplified,Centre C,40,Male,Associate degree,1,0,0,0,0,0,1,1,0,0,0,4,4,3,5,5,5,4,3,3,2.3
+P0090,SIM00090,AI-simplified,Centre B,28,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,4,4,5,4,5,4,4,4,1.6
+P0091,SIM00091,AI-simplified,Centre B,45,Female,Middle school or lower,0,0,1,1,0,0,1,0,0,0,0,2,3,3,4,4,4,5,6,5,2.3
+P0092,SIM00092,AI-simplified,Centre A,48,Female,Bachelor's degree,1,0,0,0,0,0,0,0,1,0,0,4,4,4,6,6,6,6,5,6,4.4
+P0093,SIM00093,AI-simplified,Centre C,44,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,3,3,3,6,6,7,5,4,5,4.1
+P0094,SIM00094,AI-simplified,Centre B,38,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,3,3,3,6,5,5,5,5,5,2.9
+P0095,SIM00095,AI-simplified,Centre C,67,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,3,3,3,5,5,5,6,6,6,2.5
+P0096,SIM00096,AI-simplified,Centre B,70,Male,Associate degree,1,1,0,0,0,0,0,0,0,0,0,3,4,3,6,5,5,3,3,2,3.2
+P0097,SIM00097,AI-simplified,Centre B,68,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,1,2,3,3,5,4,5,4,4,4,3.4
+P0098,SIM00098,AI-simplified,Centre A,34,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,3,4,3,5,6,4,3,4,3,2.2
+P0099,SIM00099,AI-simplified,Centre B,38,Male,Associate degree,1,0,0,0,0,0,1,0,0,0,0,5,4,4,4,4,5,5,5,5,2.7
+P0100,SIM00100,AI-simplified,Centre B,33,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,4,5,5,5,5,5,5,4,1.2
+P0101,SIM00101,Standard,Centre C,58,Male,Associate degree,1,0,0,0,0,0,1,0,0,0,0,3,3,4,6,6,6,5,4,4,2.2
+P0102,SIM00102,Standard,Centre C,71,Female,Middle school or lower,0,0,0,1,0,0,0,0,1,0,0,5,5,4,4,3,2,5,4,4,2.4
+P0103,SIM00103,Standard,Centre B,51,Female,Middle school or lower,0,1,0,1,0,1,0,0,0,0,0,3,3,3,4,4,4,3,4,4,1.9
+P0104,SIM00104,Standard,Centre B,46,Female,Associate degree,1,1,0,0,0,1,0,0,0,0,1,4,5,4,5,5,6,4,4,4,2.7
+P0105,SIM00105,Standard,Centre B,33,Female,High school or vocational school,0,0,0,1,0,1,0,0,0,0,0,3,4,4,5,5,6,4,3,3,0.7
+P0106,SIM00106,Standard,Centre A,55,Female,Associate degree,1,0,0,1,0,0,1,0,0,0,0,4,4,5,6,5,5,4,4,4,2.3
+P0107,SIM00107,Standard,Centre B,61,Male,Associate degree,1,0,0,1,0,1,1,0,1,0,0,4,3,4,5,5,5,7,6,6,1.2
+P0108,SIM00108,Standard,Centre B,55,Female,High school or vocational school,0,1,1,0,0,0,0,1,0,0,0,4,5,4,4,4,4,3,3,3,3.0
+P0109,SIM00109,Standard,Centre C,27,Male,Middle school or lower,0,0,0,0,0,1,0,0,0,0,0,3,3,3,5,5,6,5,6,5,2.6
+P0110,SIM00110,Standard,Centre A,56,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,5,5,4,3,4,3,3,3,2.0
+P0111,SIM00111,Standard,Centre C,65,Male,High school or vocational school,0,0,1,0,0,0,0,1,0,0,0,5,4,5,3,3,4,1,2,1,2.4
+P0112,SIM00112,Standard,Centre A,58,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,5,5,5,3,3,3,2,2,3,1.9
+P0113,SIM00113,Standard,Centre A,18,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,1,0,4,3,3,5,5,4,5,5,6,3.1
+P0114,SIM00114,Standard,Centre B,62,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,5,5,5,7,6,6,5,5,4,2.4
+P0115,SIM00115,Standard,Centre A,25,Female,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,4,4,4,4,4,5,4,4,5,2.5
+P0116,SIM00116,Standard,Centre B,41,Male,Associate degree,1,0,0,0,0,1,1,1,0,0,0,3,4,3,5,5,5,4,5,4,4.0
+P0117,SIM00117,Standard,Centre A,21,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,5,5,5,3,3,4,3,3,3,3.7
+P0118,SIM00118,Standard,Centre A,41,Male,Bachelor's degree,1,1,0,0,0,0,0,0,0,0,0,1,1,1,4,5,5,5,4,4,1.5
+P0119,SIM00119,Standard,Centre A,51,Male,Middle school or lower,0,0,1,0,0,0,0,0,0,0,0,2,2,2,6,5,6,6,5,5,2.0
+P0120,SIM00120,Standard,Centre A,32,Male,Middle school or lower,0,0,1,0,0,0,1,0,0,0,0,3,3,3,5,6,6,4,4,5,1.9
+P0121,SIM00121,Standard,Centre A,67,Male,Bachelor's degree,1,0,0,0,0,1,0,1,0,0,0,5,6,5,6,5,5,5,5,5,2.0
+P0122,SIM00122,Standard,Centre B,53,Female,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,4,4,4,3,4,4,5,4,5,1.3
+P0123,SIM00123,Standard,Centre C,49,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,3,4,5,5,5,3,3,3,2.6
+P0124,SIM00124,Standard,Centre B,50,Female,Middle school or lower,0,0,1,1,0,0,0,0,0,0,0,4,4,4,3,3,2,5,5,6,3.0
+P0125,SIM00125,Standard,Centre B,57,Female,High school or vocational school,0,1,0,0,0,1,1,0,0,0,0,3,3,3,5,4,5,4,4,4,1.7
+P0126,SIM00126,Standard,Centre C,49,Female,Associate degree,1,0,1,1,0,0,1,0,0,0,0,4,4,4,4,4,4,4,4,4,1.6
+P0127,SIM00127,Standard,Centre C,33,Female,Middle school or lower,0,0,1,1,0,1,0,0,0,0,0,6,6,5,4,4,3,3,3,3,1.9
+P0128,SIM00128,Standard,Centre A,47,Female,Associate degree,1,0,1,1,0,0,0,1,0,0,0,5,5,4,4,4,4,3,3,3,0.5
+P0129,SIM00129,Standard,Centre C,39,Male,Bachelor's degree,1,1,1,0,0,0,1,0,0,0,0,4,3,4,4,3,3,4,3,3,2.7
+P0130,SIM00130,Standard,Centre A,47,Female,Bachelor's degree,1,0,1,0,0,1,1,0,0,0,0,4,4,4,4,4,3,6,5,5,2.2
+P0131,SIM00131,Standard,Centre B,34,Female,Associate degree,1,1,1,0,0,0,0,0,0,0,0,4,4,5,5,4,5,5,5,6,2.7
+P0132,SIM00132,Standard,Centre C,34,Female,Bachelor's degree,1,0,0,0,0,1,0,1,0,0,0,3,3,4,4,4,5,4,4,5,0.6
+P0133,SIM00133,Standard,Centre C,39,Female,Bachelor's degree,1,0,0,0,0,0,1,0,0,0,0,2,2,2,3,4,3,3,2,3,3.0
+P0134,SIM00134,Standard,Centre A,46,Female,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,5,5,5,4,4,4,6,6,6,2.0
+P0135,SIM00135,Standard,Centre A,44,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,4,3,6,5,5,3,4,4,2.8
+P0136,SIM00136,Standard,Centre B,59,Female,Middle school or lower,0,0,0,0,0,0,1,0,1,0,0,4,4,4,4,3,4,5,5,5,1.7
+P0137,SIM00137,Standard,Centre A,25,Female,High school or vocational school,0,1,1,1,0,0,0,0,0,0,0,4,4,4,3,4,4,6,6,6,1.5
+P0138,SIM00138,Standard,Centre B,51,Female,Associate degree,1,0,0,0,0,0,1,0,0,0,0,1,2,2,5,6,5,3,4,4,2.3
+P0139,SIM00139,Standard,Centre B,71,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,6,5,3,3,3,3,4,3,3.0
+P0140,SIM00140,Standard,Centre B,68,Female,Middle school or lower,0,1,1,0,0,1,0,0,0,0,0,4,3,3,4,5,5,3,4,3,3.6
+P0141,SIM00141,Standard,Centre B,47,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,5,5,3,3,3,5,5,5,0.5
+P0142,SIM00142,Standard,Centre B,71,Male,Associate degree,1,1,1,0,0,0,0,0,0,0,0,4,4,4,6,5,6,3,2,3,3.1
+P0143,SIM00143,Standard,Centre C,70,Male,Associate degree,1,0,0,0,0,1,1,0,1,0,0,3,4,4,5,6,5,5,5,5,1.4
+P0144,SIM00144,Standard,Centre C,43,Female,Associate degree,1,1,0,0,0,0,0,0,0,0,0,5,5,5,4,3,4,4,5,5,4.7
+P0145,SIM00145,Standard,Centre C,48,Female,Middle school or lower,0,0,0,0,0,0,0,0,1,0,0,3,2,3,4,3,4,3,3,4,4.1
+P0146,SIM00146,Standard,Centre A,44,Male,Associate degree,1,0,0,1,0,1,0,0,0,0,0,5,4,4,4,5,4,7,7,7,1.9
+P0147,SIM00147,Standard,Centre A,41,Female,High school or vocational school,0,0,0,1,0,1,0,0,0,0,0,4,4,4,1,2,1,4,4,4,2.6
+P0148,SIM00148,Standard,Centre B,30,Male,Associate degree,1,0,1,0,0,0,1,0,0,0,0,5,5,5,5,6,6,3,3,3,3.3
+P0149,SIM00149,Standard,Centre C,58,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,2,3,3,3,3,3,5,4,5,2.8
+P0150,SIM00150,Standard,Centre A,42,Female,Associate degree,1,0,0,0,1,0,0,0,0,0,0,5,5,5,3,4,3,6,6,6,2.5
+P0151,SIM00151,Standard,Centre C,42,Female,Bachelor's degree,1,0,0,0,0,0,1,0,0,0,0,3,4,3,4,4,4,5,4,4,4.2
+P0152,SIM00152,Standard,Centre A,64,Male,Bachelor's degree,1,0,1,1,0,0,1,0,0,0,1,6,5,6,4,5,4,5,5,5,1.6
+P0153,SIM00153,Standard,Centre B,36,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,3,3,3,4,4,5,4,4,4,3.3
+P0154,SIM00154,Standard,Centre B,53,Male,Middle school or lower,0,0,1,1,0,0,0,0,0,0,0,2,3,3,4,4,3,3,3,3,1.0
+P0155,SIM00155,Standard,Centre B,41,Female,Middle school or lower,0,0,1,0,0,1,0,0,0,0,0,3,3,2,5,5,5,4,4,4,2.0
+P0156,SIM00156,Standard,Centre A,50,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,4,4,5,4,5,5,5,6,2.0
+P0157,SIM00157,Standard,Centre B,39,Female,High school or vocational school,0,1,0,1,0,0,0,1,0,0,0,3,3,3,3,3,2,4,4,5,0.8
+P0158,SIM00158,Standard,Centre B,62,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,5,4,5,3,3,3,2.4
+P0159,SIM00159,Standard,Centre C,48,Female,Master's degree or higher,1,0,0,0,0,0,0,0,0,0,0,3,3,3,5,5,4,4,3,3,2.0
+P0160,SIM00160,Standard,Centre B,47,Male,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,5,6,5,4,5,5,4,4,4,3.4
+P0161,SIM00161,Standard,Centre A,39,Female,Bachelor's degree,1,0,0,0,0,0,1,0,1,0,0,2,3,2,5,5,4,7,5,6,2.0
+P0162,SIM00162,Standard,Centre B,70,Male,High school or vocational school,0,0,1,1,0,0,0,0,0,0,0,4,4,4,3,4,4,5,5,5,2.7
+P0163,SIM00163,Standard,Centre C,54,Male,Middle school or lower,0,1,0,1,0,0,0,0,0,0,0,3,3,3,5,4,4,4,4,4,2.7
+P0164,SIM00164,Standard,Centre A,31,Male,Middle school or lower,0,0,1,1,0,0,0,0,0,0,0,5,6,6,3,4,4,5,5,6,0.7
+P0165,SIM00165,Standard,Centre C,50,Female,Bachelor's degree,1,1,0,1,0,0,0,0,0,0,0,3,3,4,5,6,6,2,2,2,0.5
+P0166,SIM00166,Standard,Centre C,29,Female,Master's degree or higher,1,1,0,0,0,0,0,0,0,0,0,4,5,5,3,4,3,3,3,4,1.0
+P0167,SIM00167,Standard,Centre B,60,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,5,4,3,3,2,6,5,6,3.3
+P0168,SIM00168,Standard,Centre C,57,Male,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,5,5,5,4,4,4,5,5,5,3.3
+P0169,SIM00169,Standard,Centre A,55,Male,Bachelor's degree,1,0,0,1,0,1,0,0,0,0,0,6,6,6,4,5,4,6,6,5,1.1
+P0170,SIM00170,Standard,Centre C,63,Female,High school or vocational school,0,0,0,0,0,0,1,0,0,0,0,3,2,3,4,5,5,4,3,4,4.3
+P0171,SIM00171,Standard,Centre A,29,Female,Associate degree,1,0,1,1,0,0,0,0,0,0,0,4,4,4,6,5,6,5,3,4,3.1
+P0172,SIM00172,Standard,Centre A,56,Female,High school or vocational school,0,1,0,0,0,1,0,0,0,0,0,3,4,3,5,5,5,4,5,5,1.6
+P0173,SIM00173,Standard,Centre B,35,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,4,4,4,4,4,5,5,5,5,2.5
+P0174,SIM00174,Standard,Centre B,51,Female,Associate degree,1,1,0,1,0,0,0,0,0,0,0,5,5,4,3,4,3,4,4,3,2.7
+P0175,SIM00175,Standard,Centre C,30,Male,Bachelor's degree,1,0,1,1,0,0,0,0,0,0,0,4,4,4,5,5,6,3,4,3,1.9
+P0176,SIM00176,Standard,Centre B,41,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,4,4,5,4,4,4,5,5,3.1
+P0177,SIM00177,Standard,Centre C,41,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,5,4,4,3,3,3,5,4,4,2.5
+P0178,SIM00178,Standard,Centre C,45,Male,Middle school or lower,0,0,0,1,0,1,0,0,0,0,0,3,4,4,3,4,3,5,5,6,3.1
+P0179,SIM00179,Standard,Centre B,28,Female,Associate degree,1,0,0,0,0,0,0,1,0,0,0,2,3,3,5,4,4,5,5,6,1.1
+P0180,SIM00180,Standard,Centre C,18,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,6,6,6,4,4,4,4,4,4,3.9
+P0181,SIM00181,Standard,Centre A,30,Male,Middle school or lower,0,0,0,0,0,1,1,0,0,0,0,4,4,4,3,3,3,4,4,6,3.2
+P0182,SIM00182,Standard,Centre A,52,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,2,2,2,5,6,5,4,4,4,2.2
+P0183,SIM00183,Standard,Centre C,44,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,1,4,4,4,4,4,5,4,3,2,0.8
+P0184,SIM00184,Standard,Centre B,54,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,5,4,4,3,3,3,3,4,3.4
+P0185,SIM00185,Standard,Centre B,18,Male,Associate degree,1,0,0,0,0,0,1,0,0,0,0,5,4,4,6,6,5,3,3,3,4.9
+P0186,SIM00186,Standard,Centre B,49,Male,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,3,4,4,3,3,3,4,4,3,2.2
+P0187,SIM00187,Standard,Centre A,37,Female,High school or vocational school,0,0,0,1,0,1,0,1,0,0,0,4,4,3,3,3,4,5,5,4,0.7
+P0188,SIM00188,Standard,Centre C,72,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,4,5,4,6,7,7,1.6
+P0189,SIM00189,Standard,Centre B,39,Male,Middle school or lower,0,0,0,0,0,0,0,1,1,0,0,3,3,3,4,3,3,2,3,3,1.8
+P0190,SIM00190,Standard,Centre B,26,Female,Middle school or lower,0,0,0,0,0,0,0,1,0,0,0,4,4,4,2,3,2,4,5,5,3.3
+P0191,SIM00191,Standard,Centre C,61,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,2,2,2,5,5,5,5,4,5,2.1
+P0192,SIM00192,Standard,Centre B,42,Male,Middle school or lower,0,0,1,0,0,0,0,0,0,0,0,3,2,3,6,6,5,4,4,3,3.6
+P0193,SIM00193,Standard,Centre C,57,Male,Associate degree,1,1,0,0,0,1,0,1,0,0,0,5,5,4,5,5,5,4,4,4,3.6
+P0194,SIM00194,Standard,Centre A,22,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,6,6,5,3,3,3,4.1
+P0195,SIM00195,Standard,Centre A,65,Female,Associate degree,1,0,1,1,0,0,0,0,1,0,0,5,6,5,4,4,4,5,6,5,2.0
+P0196,SIM00196,Standard,Centre A,54,Female,Middle school or lower,0,0,1,1,0,0,0,1,0,0,0,6,6,5,5,5,5,4,4,4,3.4
+P0197,SIM00197,Standard,Centre A,61,Female,Associate degree,1,1,1,1,0,0,0,0,0,0,0,3,3,2,6,7,5,4,4,4,1.9
+P0198,SIM00198,Standard,Centre C,58,Male,High school or vocational school,0,0,0,1,0,0,1,0,0,0,0,4,4,4,3,3,3,4,5,5,3.2
+P0199,SIM00199,Standard,Centre B,45,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,3,4,4,2,2,2,5,6,6,3.6
+P0200,SIM00200,Standard,Centre C,43,Male,Associate degree,1,1,0,0,0,0,0,0,0,0,0,2,1,2,6,6,6,6,6,6,1.7

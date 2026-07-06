@@ -58,8 +58,8 @@ def adjusted_ols(data: pd.DataFrame, outcome: str) -> dict:
         "female": (data["sex"] == "Female").astype(float),
         "higher_education": data["higher_education"].astype(float),
     })
-    center_dummies = pd.get_dummies(data["center"], prefix="center", drop_first=True)
-    x = pd.concat([x, center_dummies], axis=1)
+    center_dummies = pd.get_dummies(data["center"], prefix="center", drop_first=True, dtype=float)
+    x = pd.concat([x, center_dummies], axis=1).astype(float)
     x = sm.add_constant(x, has_constant="add")
     model = sm.OLS(data[outcome].astype(float), x).fit(cov_type="HC3")
     return {
@@ -80,8 +80,8 @@ def ordinal_model(data: pd.DataFrame, outcome: str) -> dict:
         "female": (data["sex"] == "Female").astype(float),
         "higher_education": data["higher_education"].astype(float),
     })
-    center_dummies = pd.get_dummies(data["center"], prefix="center", drop_first=True)
-    x = pd.concat([x, center_dummies], axis=1)
+    center_dummies = pd.get_dummies(data["center"], prefix="center", drop_first=True, dtype=float)
+    x = pd.concat([x, center_dummies], axis=1).astype(float)
     try:
         model = OrderedModel(data[outcome].astype(int), x, distr="logit")
         result = model.fit(method="bfgs", disp=False)
