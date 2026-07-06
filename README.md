@@ -21,6 +21,8 @@ The repository is designed for open-science review and reproducibility. It inclu
 
 This public repository does **not** contain real participant-level data, real ultrasound reports, API keys, IP addresses, user agents, locations, hospital identifiers tied to individual records, or the local allocation interface. The files in `data/simulated/` are synthetic and are provided only to test whether the analysis code runs.
 
+The age values in the simulated dataset are arbitrary test values and do not represent the eligibility criteria, observed age range, or age distribution of the actual study population.
+
 De-identified participant-level data and a data dictionary are available from the corresponding authors after publication upon reasonable request, subject to ethics approval, institutional data-sharing requirements, and applicable privacy protections.
 
 ## Quick start

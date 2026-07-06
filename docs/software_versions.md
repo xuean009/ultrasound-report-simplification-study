@@ -2,23 +2,15 @@
 
 The public scripts are designed for Python 3.9 or later.
 
-Core Python packages listed in `requirements.txt`:
+Minimum Python package versions are defined in `requirements.txt` and are repeated here for consistency:
 
-- numpy
-- pandas
-- scipy
-- statsmodels
-- matplotlib
+- numpy>=1.23
+- pandas>=1.5
+- scipy>=1.9
+- statsmodels>=0.13
+- matplotlib>=3.6
 
-The public scripts avoid private file paths and use only the dependencies listed in `requirements.txt`. During public-package preparation, the scripts were run successfully with:
-
-- numpy 1.19.5
-- pandas 1.1.5
-- scipy 1.5.4
-- statsmodels 0.9.0
-- matplotlib 3.3.4
-
-To record your exact local environment:
+The public scripts avoid private file paths and use only the dependencies listed in `requirements.txt`. To record your exact local environment:
 
 ```bash
 python --version
