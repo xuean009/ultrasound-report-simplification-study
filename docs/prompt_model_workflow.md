@@ -3,11 +3,13 @@
 ## Model and API settings
 
 - Provider endpoint: DeepSeek API, `https://api.deepseek.com/chat/completions`
-- Model identifier used in the workflow: `deepseek-chat`
-- Manuscript model label: DeepSeek V3.2
-- Temperature: `0.7`
+- API call period: 15 June 2026 to 27 June 2026, matching the study evaluation period
+- API model identifier used in the workflow: `deepseek-chat`
+- Mode: non-thinking mode
 - Output language: Chinese
-- Output format: plain text, no Markdown
+- Output format requested in the prompt: plain text, no Markdown
+- Explicitly not used: `deepseek-reasoner`, thinking mode, tool calls, JSON output, streaming, fixed seed, retries, repeated generation, or output selection
+- Generation parameters: no sampling or output-control parameters were intentionally overridden. DeepSeek official defaults were used, including `temperature=1`, `top_p=1`, and `response_format=text`; other unset parameters followed provider default behavior.
 
 ## System prompt
 
@@ -27,7 +29,7 @@
 
 1. A routine ultrasound report was finalized through the usual clinical workflow.
 2. The report text was de-identified before API submission. Direct identifiers such as patient names, hospital identification numbers and telephone numbers were removed.
-3. The de-identified report text was submitted as the user message with the system prompt above.
+3. The de-identified report text was submitted as the user message with the system prompt above during 15 June 2026 to 27 June 2026.
 4. The generated simplified report was not shown directly to patients.
 5. Two ultrasound physicians at the corresponding centre independently reviewed the unmodified AI output against the source report.
 6. The reviewers formed a consensus assessment, corrected factual errors, omissions or unsupported additions, and approved the corrected patient-facing version.
