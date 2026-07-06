@@ -1,12 +1,10 @@
 # Blank patient or guardian questionnaire
 
-This blank instrument is reconstructed from the questionnaire fields in the local study data folder. It contains no participant responses.
+This document is a reconstructed representation of questionnaire fields used to describe the public analysis variables. It contains no participant responses and does not reproduce the original user interface.
 
 ## Administrative fields
 
 - Report code
-- Source site or source file, recorded internally
-- Allocation group, recorded internally
 - Age: "你的年龄是多少岁呢？"
 - Sex: "您的性别是？"
   - A. Male

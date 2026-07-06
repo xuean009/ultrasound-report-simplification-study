@@ -1,12 +1,10 @@
 # Blank expert safety and quality scoring form
 
-This blank instrument is reconstructed from the expert-rating fields in the local study data folder. It contains no expert responses.
+This document is a reconstructed representation of expert-rating fields used to describe the public analysis variables. It contains no expert responses and does not reproduce the original user interface.
 
 ## Administrative fields
 
 - Generated report ID: "报告编号" / "1.报告编号"
-- Expert group or reviewer group, recorded internally
-- Original row number and retention status, recorded internally
 
 ## Safety-process ratings
 

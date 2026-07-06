@@ -12,16 +12,15 @@ def bounded_round(values, low=1, high=7):
     return np.clip(np.rint(values), low, high).astype(int)
 
 
-def generate(output_dir: Path, seed: int = 20260706) -> None:
+def generate(output_dir: Path, seed: int = 20260706, n_ai: int = 100, n_standard: int = 100, n_reports: int = 120) -> None:
     rng = np.random.default_rng(seed)
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    n_ai, n_standard = 335, 285
     groups = np.array(["AI-simplified"] * n_ai + ["Standard"] * n_standard)
     n = len(groups)
-    centers = rng.choice(["Sichuan Cancer", "Integrative Medicine", "Liangshan"], size=n, p=[175/620, 191/620, 254/620])
-    age = np.clip(rng.normal(43, 13, size=n).round(), 3, 83).astype(int)
-    sex = rng.choice(["Female", "Male"], size=n, p=[0.62, 0.38])
+    centers = rng.choice(["Centre A", "Centre B", "Centre C"], size=n, p=[0.34, 0.33, 0.33])
+    age = np.clip(rng.normal(45, 15, size=n).round(), 18, 80).astype(int)
+    sex = rng.choice(["Female", "Male"], size=n, p=[0.55, 0.45])
     education = rng.choice([
         "Middle school or lower",
         "High school or vocational school",
@@ -32,10 +31,10 @@ def generate(output_dir: Path, seed: int = 20260706) -> None:
     higher = np.isin(education, ["Associate degree", "Bachelor's degree", "Master's degree or higher"]).astype(int)
 
     ai = groups == "AI-simplified"
-    workload_base = np.where(ai, 1.8, 4.8) + rng.normal(0, 0.8, size=n)
-    comp_base = np.where(ai, 6.0, 3.5) + rng.normal(0, 0.8, size=n)
-    perc_base = np.where(ai, 6.0, 3.4) + rng.normal(0, 0.9, size=n)
-    reading_time = np.clip(np.where(ai, 2.3, 2.1) + rng.normal(0, 0.9, size=n), 0.5, 8.0)
+    workload_base = np.where(ai, 3.6, 4.0) + rng.normal(0, 1.0, size=n)
+    comp_base = np.where(ai, 4.7, 4.3) + rng.normal(0, 1.0, size=n)
+    perc_base = np.where(ai, 4.6, 4.2) + rng.normal(0, 1.0, size=n)
+    reading_time = np.clip(np.where(ai, 2.5, 2.4) + rng.normal(0, 1.0, size=n), 0.5, 8.0)
 
     data = pd.DataFrame({
         "record_id": [f"P{i+1:04d}" for i in range(n)],
@@ -69,15 +68,14 @@ def generate(output_dir: Path, seed: int = 20260706) -> None:
     })
     data.to_csv(output_dir / "patient_evaluations_simulated.csv", index=False)
 
-    n_reports = 356
     expert = pd.DataFrame({
         "expert_report_id": [f"E{i+1:04d}" for i in range(n_reports)],
-        "factual_error_severity": rng.choice([0, 1, 2, 3], size=n_reports, p=[0.978, 0.012, 0.008, 0.002]),
-        "omission_severity": rng.choice([0, 1, 2, 3], size=n_reports, p=[0.994, 0.003, 0.002, 0.001]),
-        "unsupported_addition_severity": rng.choice([0, 1, 2, 3], size=n_reports, p=[0.829, 0.110, 0.050, 0.011]),
-        "terminology_simplification": np.clip(np.rint(rng.normal(6.8, 0.4, size=n_reports)), 1, 7).astype(int),
-        "clinical_usefulness": rng.choice([1, 2, 3, 4, 5], size=n_reports, p=[0.01, 0.03, 0.09, 0.32, 0.55]),
-        "overall_quality": rng.choice([1, 2, 3, 4, 5], size=n_reports, p=[0.01, 0.04, 0.10, 0.35, 0.50]),
+        "factual_error_severity": rng.choice([0, 1, 2, 3], size=n_reports, p=[0.86, 0.09, 0.04, 0.01]),
+        "omission_severity": rng.choice([0, 1, 2, 3], size=n_reports, p=[0.88, 0.08, 0.03, 0.01]),
+        "unsupported_addition_severity": rng.choice([0, 1, 2, 3], size=n_reports, p=[0.84, 0.10, 0.05, 0.01]),
+        "terminology_simplification": np.clip(np.rint(rng.normal(5.0, 1.0, size=n_reports)), 1, 7).astype(int),
+        "clinical_usefulness": rng.choice([1, 2, 3, 4, 5], size=n_reports, p=[0.05, 0.12, 0.26, 0.35, 0.22]),
+        "overall_quality": rng.choice([1, 2, 3, 4, 5], size=n_reports, p=[0.05, 0.14, 0.28, 0.34, 0.19]),
     })
     expert.to_csv(output_dir / "expert_consensus_simulated.csv", index=False)
 
@@ -86,8 +84,11 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output-dir", type=Path, default=Path("data/simulated"))
     parser.add_argument("--seed", type=int, default=20260706)
+    parser.add_argument("--n-ai", type=int, default=100)
+    parser.add_argument("--n-standard", type=int, default=100)
+    parser.add_argument("--n-reports", type=int, default=120)
     args = parser.parse_args()
-    generate(args.output_dir, args.seed)
+    generate(args.output_dir, args.seed, args.n_ai, args.n_standard, args.n_reports)
 
 
 if __name__ == "__main__":

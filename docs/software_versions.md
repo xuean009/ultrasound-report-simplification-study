@@ -2,16 +2,21 @@
 
 The public scripts are designed for Python 3.9 or later.
 
-Core Python packages:
+Core Python packages listed in `requirements.txt`:
 
 - numpy
 - pandas
 - scipy
 - statsmodels
 - matplotlib
-- openpyxl
 
-The original local analysis and figure-generation environment used Python, pandas, NumPy, SciPy, scikit-learn, matplotlib, Pillow and python-docx. Exact versions may differ across machines; the public scripts avoid private file paths and use only the dependencies listed in `requirements.txt`.
+The public scripts avoid private file paths and use only the dependencies listed in `requirements.txt`. During public-package preparation, the scripts were run successfully with:
+
+- numpy 1.19.5
+- pandas 1.1.5
+- scipy 1.5.4
+- statsmodels 0.9.0
+- matplotlib 3.3.4
 
 To record your exact local environment:
 

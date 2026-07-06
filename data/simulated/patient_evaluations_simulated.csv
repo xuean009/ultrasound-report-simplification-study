@@ -1,621 +1,201 @@
 record_id,report_code,group,center,age,sex,education,higher_education,head_neck,chest,upper_abdomen,gastrointestinal,urinary,gynecologic,cardiac,vascular,musculoskeletal,other_site,mental_demand,frustration,effort,clarity,readability,comprehensibility,helpfulness,informativeness,trust,reading_time_min
-P0001,10001,AI-simplified,Sichuan Cancer,41,Female,Middle school or lower,0,0,0,0,0,1,0,1,0,0,0,2,3,2,6,7,6,6,6,6,1.6
-P0002,10002,AI-simplified,Liangshan,54,Female,High school or vocational school,0,0,0,1,0,0,0,1,0,0,0,4,3,3,6,5,6,6,5,6,1.7
-P0003,10003,AI-simplified,Sichuan Cancer,38,Male,Master's degree or higher,1,1,0,0,0,0,0,0,0,0,0,2,1,2,4,5,4,4,5,4,1.5
-P0004,10004,AI-simplified,Sichuan Cancer,14,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,1,2,2,6,6,7,7,6,7,2.1
-P0005,10005,AI-simplified,Integrative Medicine,37,Male,High school or vocational school,0,0,0,0,0,1,0,0,0,0,0,2,2,2,7,7,7,5,5,5,2.9
-P0006,10006,AI-simplified,Sichuan Cancer,50,Male,Associate degree,1,1,1,1,0,0,1,0,0,0,0,1,2,2,7,7,6,5,6,7,2.1
-P0007,10007,AI-simplified,Liangshan,33,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,1,1,1,1,7,7,7,7,7,7,2.9
-P0008,10008,AI-simplified,Integrative Medicine,44,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,1,2,4,4,6,6,7,7,7,7,2.2
-P0009,10009,AI-simplified,Integrative Medicine,57,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,2,2,1,6,6,6,6,6,6,1.3
-P0010,10010,AI-simplified,Sichuan Cancer,58,Female,Associate degree,1,1,1,1,0,0,1,0,0,0,0,3,3,3,7,6,6,7,6,7,2.7
-P0011,10011,AI-simplified,Liangshan,59,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,3,2,2,7,7,7,7,7,7,2.5
-P0012,10012,AI-simplified,Integrative Medicine,39,Female,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,2,2,1,5,4,5,7,7,7,3.0
-P0013,10013,AI-simplified,Liangshan,38,Female,Bachelor's degree,1,0,1,0,0,1,0,1,0,0,0,1,1,1,7,7,7,6,5,4,1.4
-P0014,10014,AI-simplified,Sichuan Cancer,57,Female,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,2,2,2,4,4,3,7,6,7,2.1
-P0015,10015,AI-simplified,Sichuan Cancer,39,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,1,1,1,4,4,4,5,6,5,1.7
-P0016,10016,AI-simplified,Sichuan Cancer,27,Female,Bachelor's degree,1,0,1,0,0,1,0,0,0,0,0,1,2,2,6,6,5,7,7,7,2.1
-P0017,10017,AI-simplified,Integrative Medicine,61,Female,High school or vocational school,0,0,0,1,0,0,0,1,0,0,0,1,1,1,5,6,5,7,6,7,1.9
-P0018,10018,AI-simplified,Integrative Medicine,63,Female,Bachelor's degree,1,0,1,0,0,0,0,0,0,0,0,2,2,2,5,5,5,4,5,6,2.6
-P0019,10019,AI-simplified,Sichuan Cancer,58,Male,High school or vocational school,0,0,0,0,0,0,0,1,0,0,0,3,3,2,7,7,7,5,5,6,1.9
-P0020,10020,AI-simplified,Integrative Medicine,27,Female,High school or vocational school,0,0,0,1,0,0,1,0,0,0,0,1,1,1,6,6,6,5,7,6,2.4
-P0021,10021,AI-simplified,Liangshan,45,Female,Associate degree,1,1,0,1,0,0,0,0,0,0,0,2,1,1,5,6,5,6,6,6,1.9
-P0022,10022,AI-simplified,Liangshan,34,Male,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,1,2,2,6,6,6,6,6,6,1.9
-P0023,10023,AI-simplified,Sichuan Cancer,38,Female,Bachelor's degree,1,1,0,0,0,1,0,1,0,0,0,2,3,1,4,4,4,5,7,5,2.4
-P0024,10024,AI-simplified,Sichuan Cancer,58,Female,Middle school or lower,0,1,1,0,0,1,0,0,0,0,0,3,3,3,6,6,6,6,6,6,3.5
-P0025,10025,AI-simplified,Sichuan Cancer,19,Female,High school or vocational school,0,0,1,1,0,0,0,0,0,0,0,2,2,1,7,6,7,7,7,5,2.1
-P0026,10026,AI-simplified,Liangshan,53,Male,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,3,1,2,5,5,5,7,7,6,1.3
-P0027,10027,AI-simplified,Integrative Medicine,52,Female,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,1,1,1,4,4,5,7,7,7,2.4
-P0028,10028,AI-simplified,Sichuan Cancer,53,Male,Associate degree,1,0,1,0,0,0,0,0,0,1,0,1,1,1,6,6,6,7,6,7,2.8
-P0029,10029,AI-simplified,Liangshan,33,Male,High school or vocational school,0,0,0,0,0,0,1,0,0,0,0,2,3,3,7,6,6,5,6,5,0.7
-P0030,10030,AI-simplified,Sichuan Cancer,25,Female,Middle school or lower,0,1,0,0,0,0,0,1,0,0,0,3,2,2,7,7,7,6,6,6,2.1
-P0031,10031,AI-simplified,Integrative Medicine,20,Male,Middle school or lower,0,0,1,0,0,1,0,0,0,0,0,3,3,3,6,5,5,7,7,7,1.9
-P0032,10032,AI-simplified,Liangshan,36,Female,Bachelor's degree,1,0,1,0,0,0,0,0,0,0,0,2,2,2,5,5,5,6,5,5,1.7
-P0033,10033,AI-simplified,Integrative Medicine,52,Male,High school or vocational school,0,1,0,0,0,1,0,0,0,0,0,1,1,1,6,5,5,7,7,7,1.5
-P0034,10034,AI-simplified,Integrative Medicine,31,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,3,3,3,6,6,5,6,7,6,2.8
-P0035,10035,AI-simplified,Sichuan Cancer,45,Female,Middle school or lower,0,0,0,0,0,0,0,0,1,0,0,3,2,2,6,7,7,5,4,5,0.6
-P0036,10036,AI-simplified,Liangshan,41,Female,High school or vocational school,0,1,0,1,0,0,0,0,0,0,0,2,3,3,6,6,7,6,6,7,3.3
-P0037,10037,AI-simplified,Liangshan,48,Female,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,1,1,1,6,7,6,6,7,5,2.4
-P0038,10038,AI-simplified,Liangshan,53,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,2,3,2,5,5,6,6,7,6,2.0
-P0039,10039,AI-simplified,Sichuan Cancer,53,Male,Bachelor's degree,1,0,1,0,0,0,1,0,0,0,0,2,3,3,7,7,6,6,6,7,1.9
-P0040,10040,AI-simplified,Sichuan Cancer,29,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,2,3,3,6,6,6,6,6,6,2.3
-P0041,10041,AI-simplified,Integrative Medicine,25,Male,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,4,3,3,6,5,5,6,6,5,2.7
-P0042,10042,AI-simplified,Liangshan,77,Male,Middle school or lower,0,1,0,1,0,1,0,0,0,0,0,2,2,2,5,5,4,7,6,6,1.9
-P0043,10043,AI-simplified,Integrative Medicine,60,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,2,3,2,4,5,4,4,4,4,2.3
-P0044,10044,AI-simplified,Integrative Medicine,47,Female,High school or vocational school,0,1,0,0,0,0,1,0,1,0,0,1,1,1,7,6,7,7,7,7,0.5
-P0045,10045,AI-simplified,Sichuan Cancer,41,Female,Bachelor's degree,1,1,0,0,0,1,0,0,0,0,0,2,2,3,5,6,6,6,7,7,1.9
-P0046,10046,AI-simplified,Integrative Medicine,58,Female,Associate degree,1,0,1,0,0,0,0,0,0,0,0,1,2,2,7,6,6,7,7,7,3.0
-P0047,10047,AI-simplified,Liangshan,59,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,1,2,2,2,7,7,7,7,6,6,2.1
-P0048,10048,AI-simplified,Liangshan,28,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,3,4,3,7,6,7,5,6,5,3.1
-P0049,10049,AI-simplified,Liangshan,71,Female,Associate degree,1,1,0,0,0,0,1,0,0,0,0,3,3,2,6,6,6,7,7,7,3.8
-P0050,10050,AI-simplified,Liangshan,42,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,3,3,2,6,6,6,6,6,6,2.9
-P0051,10051,AI-simplified,Liangshan,66,Male,Associate degree,1,1,1,0,0,0,0,0,0,0,0,3,3,2,7,7,5,5,5,6,2.5
-P0052,10052,AI-simplified,Liangshan,26,Female,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,3,2,3,7,6,7,7,7,7,2.5
-P0053,10053,AI-simplified,Liangshan,37,Female,High school or vocational school,0,0,0,1,0,0,1,0,0,0,0,2,2,2,6,5,6,5,5,5,1.6
-P0054,10054,AI-simplified,Liangshan,51,Male,Bachelor's degree,1,0,1,0,0,0,0,0,0,0,0,3,2,2,5,5,6,5,4,5,2.1
-P0055,10055,AI-simplified,Integrative Medicine,34,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,1,1,1,5,5,4,5,5,6,0.8
-P0056,10056,AI-simplified,Liangshan,44,Male,Master's degree or higher,1,1,0,0,0,0,0,0,0,0,0,1,1,2,6,6,7,6,6,6,2.3
-P0057,10057,AI-simplified,Integrative Medicine,63,Male,Middle school or lower,0,0,1,0,0,1,0,0,0,0,0,1,1,1,7,7,6,6,7,6,2.2
-P0058,10058,AI-simplified,Sichuan Cancer,32,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,1,1,1,5,5,5,6,6,5,2.5
-P0059,10059,AI-simplified,Sichuan Cancer,43,Female,Middle school or lower,0,1,0,1,0,0,0,0,0,0,0,2,1,2,6,7,6,6,6,6,3.1
-P0060,10060,AI-simplified,Liangshan,57,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,3,2,3,6,6,6,6,6,6,2.4
-P0061,10061,AI-simplified,Sichuan Cancer,30,Female,High school or vocational school,0,0,1,0,0,0,0,0,0,0,0,1,2,2,5,6,5,6,6,7,1.2
-P0062,10062,AI-simplified,Sichuan Cancer,29,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,3,6,6,6,7,6,7,1.9
-P0063,10063,AI-simplified,Integrative Medicine,24,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,2,3,3,6,6,5,5,5,5,2.6
-P0064,10064,AI-simplified,Sichuan Cancer,44,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,2,3,7,6,6,5,5,5,4.2
-P0065,10065,AI-simplified,Sichuan Cancer,31,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,1,1,1,6,6,5,6,6,7,2.1
-P0066,10066,AI-simplified,Liangshan,38,Female,Bachelor's degree,1,0,1,1,0,0,0,0,0,0,0,2,3,2,5,5,5,5,7,7,4.2
-P0067,10067,AI-simplified,Integrative Medicine,59,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,2,2,2,5,6,6,6,5,5,2.5
-P0068,10068,AI-simplified,Liangshan,59,Male,Middle school or lower,0,0,1,0,0,0,1,0,0,0,0,1,1,1,6,5,6,6,6,6,1.5
-P0069,10069,AI-simplified,Integrative Medicine,32,Male,Associate degree,1,0,0,0,0,1,0,1,0,0,0,1,1,1,5,5,5,6,7,6,3.0
-P0070,10070,AI-simplified,Integrative Medicine,43,Female,Bachelor's degree,1,0,0,0,0,0,1,0,0,0,0,2,2,1,7,7,7,6,6,5,2.4
-P0071,10071,AI-simplified,Integrative Medicine,33,Male,Middle school or lower,0,0,1,0,0,0,0,0,0,0,0,2,2,2,7,6,6,5,5,5,2.0
-P0072,10072,AI-simplified,Sichuan Cancer,29,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,1,1,1,6,7,6,6,6,6,3.6
-P0073,10073,AI-simplified,Integrative Medicine,48,Female,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,2,2,3,6,6,5,6,6,7,2.6
-P0074,10074,AI-simplified,Sichuan Cancer,73,Female,Master's degree or higher,1,0,1,0,0,0,0,1,0,0,0,2,2,2,7,7,7,6,6,5,1.1
-P0075,10075,AI-simplified,Sichuan Cancer,28,Male,Middle school or lower,0,0,1,1,0,0,0,0,0,0,0,1,1,1,7,7,7,6,6,6,1.3
-P0076,10076,AI-simplified,Sichuan Cancer,53,Male,Associate degree,1,0,0,0,0,1,0,0,0,0,0,2,3,2,7,7,7,5,5,5,1.4
-P0077,10077,AI-simplified,Sichuan Cancer,34,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,1,1,1,6,6,6,6,6,6,2.6
-P0078,10078,AI-simplified,Sichuan Cancer,28,Female,High school or vocational school,0,0,1,0,0,1,0,0,0,0,0,2,1,1,5,5,4,6,5,6,2.3
-P0079,10079,AI-simplified,Sichuan Cancer,47,Female,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,2,2,3,4,3,3,7,7,7,2.4
-P0080,10080,AI-simplified,Integrative Medicine,37,Female,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,2,1,2,7,7,6,7,6,6,3.0
-P0081,10081,AI-simplified,Sichuan Cancer,63,Female,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,3,4,3,5,5,5,6,5,5,1.9
-P0082,10082,AI-simplified,Liangshan,60,Female,Bachelor's degree,1,1,0,0,0,0,0,0,0,0,0,1,1,1,5,4,4,5,4,5,2.0
-P0083,10083,AI-simplified,Sichuan Cancer,49,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,3,3,2,6,7,6,5,5,6,2.4
-P0084,10084,AI-simplified,Liangshan,37,Female,Middle school or lower,0,0,0,0,0,0,1,0,0,0,1,2,2,2,5,5,6,6,7,7,1.9
-P0085,10085,AI-simplified,Liangshan,39,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,2,2,3,6,5,6,6,5,5,2.8
-P0086,10086,AI-simplified,Integrative Medicine,39,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,1,2,1,7,7,7,6,5,5,2.8
-P0087,10087,AI-simplified,Integrative Medicine,32,Male,High school or vocational school,0,0,0,1,0,0,1,0,1,0,0,1,1,1,4,3,4,7,7,6,3.2
-P0088,10088,AI-simplified,Sichuan Cancer,30,Male,Middle school or lower,0,0,1,0,0,0,0,0,1,0,0,2,2,2,7,7,6,7,6,6,1.7
-P0089,10089,AI-simplified,Liangshan,36,Female,Bachelor's degree,1,0,1,0,0,0,0,1,0,0,0,1,1,1,7,7,7,5,5,5,2.3
-P0090,10090,AI-simplified,Sichuan Cancer,60,Male,High school or vocational school,0,0,1,0,0,0,0,0,0,0,0,2,3,2,6,7,7,5,5,5,0.8
-P0091,10091,AI-simplified,Sichuan Cancer,34,Male,Middle school or lower,0,0,1,0,0,0,0,0,1,0,0,1,1,1,6,6,6,6,7,7,1.6
-P0092,10092,AI-simplified,Sichuan Cancer,64,Female,Middle school or lower,0,0,0,1,0,0,0,1,0,0,0,3,3,3,7,6,6,5,5,4,1.5
-P0093,10093,AI-simplified,Integrative Medicine,50,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,4,2,5,5,5,6,6,6,2.0
-P0094,10094,AI-simplified,Liangshan,28,Male,High school or vocational school,0,1,1,0,0,0,0,0,0,0,0,2,1,2,6,7,7,7,6,6,3.1
-P0095,10095,AI-simplified,Integrative Medicine,42,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,1,1,2,7,7,6,7,6,6,3.0
-P0096,10096,AI-simplified,Liangshan,57,Male,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,1,2,1,4,6,5,6,6,6,3.9
-P0097,10097,AI-simplified,Integrative Medicine,37,Female,Associate degree,1,1,0,0,0,1,0,0,0,0,0,1,2,1,5,6,6,6,6,6,2.8
-P0098,10098,AI-simplified,Sichuan Cancer,44,Female,High school or vocational school,0,0,0,0,0,0,1,0,0,0,0,2,3,2,7,7,6,6,7,6,2.3
-P0099,10099,AI-simplified,Liangshan,23,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,2,1,1,6,7,7,5,5,5,3.1
-P0100,10100,AI-simplified,Liangshan,17,Male,Associate degree,1,1,0,0,0,1,0,0,0,0,0,2,1,1,7,7,7,7,6,7,0.7
-P0101,10101,AI-simplified,Liangshan,61,Male,Associate degree,1,0,1,0,0,0,0,0,0,0,0,1,1,1,6,5,6,4,5,5,1.2
-P0102,10102,AI-simplified,Integrative Medicine,42,Male,Associate degree,1,0,1,0,0,1,1,0,0,0,0,2,1,1,5,6,6,5,5,6,2.0
-P0103,10103,AI-simplified,Sichuan Cancer,29,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,2,2,1,5,6,6,6,7,6,1.8
-P0104,10104,AI-simplified,Liangshan,43,Female,High school or vocational school,0,0,0,1,0,1,0,0,0,0,1,3,3,4,5,6,6,6,5,7,2.9
-P0105,10105,AI-simplified,Sichuan Cancer,37,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,3,3,2,7,7,7,6,6,6,1.6
-P0106,10106,AI-simplified,Liangshan,23,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,2,3,2,6,7,7,5,6,6,1.7
-P0107,10107,AI-simplified,Sichuan Cancer,23,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,1,1,1,5,6,5,6,6,5,1.4
-P0108,10108,AI-simplified,Sichuan Cancer,59,Male,High school or vocational school,0,0,0,0,0,0,0,0,1,0,0,2,2,2,6,6,6,4,4,4,2.3
-P0109,10109,AI-simplified,Liangshan,34,Male,Associate degree,1,0,0,0,0,1,0,0,0,0,0,2,2,2,7,7,7,6,6,6,1.2
-P0110,10110,AI-simplified,Liangshan,10,Female,High school or vocational school,0,0,0,0,0,1,0,0,0,0,0,1,1,1,5,4,5,5,6,6,0.7
-P0111,10111,AI-simplified,Sichuan Cancer,36,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,1,1,1,6,6,5,5,4,5,3.2
-P0112,10112,AI-simplified,Liangshan,58,Female,Associate degree,1,0,0,0,0,0,1,0,0,0,0,2,2,3,5,5,5,7,6,7,1.1
-P0113,10113,AI-simplified,Sichuan Cancer,22,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,1,1,1,5,6,5,6,6,6,1.3
-P0114,10114,AI-simplified,Integrative Medicine,40,Female,Associate degree,1,0,0,0,0,1,0,0,0,0,0,1,1,2,6,7,6,6,7,7,2.0
-P0115,10115,AI-simplified,Integrative Medicine,40,Female,Middle school or lower,0,0,1,0,0,0,1,0,0,0,0,1,2,1,7,7,6,7,7,7,2.9
-P0116,10116,AI-simplified,Sichuan Cancer,38,Female,Bachelor's degree,1,0,0,0,0,0,1,0,0,0,0,2,2,3,4,4,6,6,6,6,1.7
-P0117,10117,AI-simplified,Integrative Medicine,39,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,2,1,2,6,6,6,5,5,5,3.3
-P0118,10118,AI-simplified,Liangshan,49,Male,Bachelor's degree,1,0,0,0,0,1,1,0,0,0,0,1,1,1,6,5,5,7,6,6,4.0
-P0119,10119,AI-simplified,Sichuan Cancer,53,Male,Middle school or lower,0,1,0,1,0,1,0,0,0,0,0,1,1,1,6,6,6,6,6,6,1.8
-P0120,10120,AI-simplified,Sichuan Cancer,36,Female,Middle school or lower,0,0,0,0,0,0,1,0,0,0,0,1,1,1,7,7,7,6,6,6,0.7
-P0121,10121,AI-simplified,Liangshan,28,Male,Middle school or lower,0,1,0,1,0,0,0,0,0,0,0,2,2,3,6,6,7,5,6,6,2.6
-P0122,10122,AI-simplified,Integrative Medicine,44,Female,Associate degree,1,1,0,1,0,1,0,0,0,0,0,1,1,1,5,6,7,7,7,7,1.4
-P0123,10123,AI-simplified,Liangshan,57,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,1,1,1,7,6,6,5,5,6,1.6
-P0124,10124,AI-simplified,Sichuan Cancer,28,Male,Associate degree,1,0,0,0,0,1,0,0,0,0,0,1,1,1,6,5,6,7,6,7,1.8
-P0125,10125,AI-simplified,Liangshan,23,Female,Master's degree or higher,1,0,0,0,0,0,0,0,1,0,0,2,2,3,6,7,6,6,6,5,3.4
-P0126,10126,AI-simplified,Liangshan,57,Female,Middle school or lower,0,0,0,0,0,0,1,1,0,0,0,3,3,3,7,7,6,6,5,4,2.4
-P0127,10127,AI-simplified,Liangshan,49,Female,High school or vocational school,0,1,0,0,0,0,0,1,0,0,0,2,3,3,7,6,6,5,5,5,3.4
-P0128,10128,AI-simplified,Liangshan,50,Male,Bachelor's degree,1,0,0,0,0,1,1,0,0,0,0,3,2,2,7,7,7,6,5,7,1.2
-P0129,10129,AI-simplified,Sichuan Cancer,45,Male,Associate degree,1,0,1,1,0,0,0,0,0,0,0,3,2,3,6,5,6,7,7,7,3.2
-P0130,10130,AI-simplified,Sichuan Cancer,49,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,1,1,1,6,7,6,6,6,7,1.5
-P0131,10131,AI-simplified,Liangshan,47,Female,Master's degree or higher,1,1,0,1,0,1,0,0,0,0,0,1,1,1,6,6,6,6,6,6,3.0
-P0132,10132,AI-simplified,Liangshan,64,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,2,2,2,4,5,5,6,4,5,3.0
-P0133,10133,AI-simplified,Sichuan Cancer,46,Female,High school or vocational school,0,0,0,0,0,0,1,0,1,0,0,3,2,2,6,6,6,7,7,7,2.1
-P0134,10134,AI-simplified,Integrative Medicine,49,Male,Middle school or lower,0,1,1,0,0,0,0,0,0,0,0,1,1,2,7,7,7,7,7,7,1.5
-P0135,10135,AI-simplified,Sichuan Cancer,51,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,2,2,2,5,6,5,6,6,6,2.1
-P0136,10136,AI-simplified,Integrative Medicine,47,Male,Bachelor's degree,1,0,0,0,0,1,1,0,0,0,0,2,1,2,6,5,6,7,7,7,1.6
-P0137,10137,AI-simplified,Integrative Medicine,48,Female,Bachelor's degree,1,1,0,0,0,1,0,1,0,0,0,1,2,1,7,6,6,7,7,7,3.4
-P0138,10138,AI-simplified,Sichuan Cancer,48,Female,Associate degree,1,0,1,0,0,0,0,0,0,0,0,3,2,2,6,6,7,6,6,5,0.6
-P0139,10139,AI-simplified,Integrative Medicine,48,Female,Bachelor's degree,1,0,0,0,0,1,0,0,1,0,0,2,2,2,4,4,4,4,4,4,2.6
-P0140,10140,AI-simplified,Integrative Medicine,62,Female,Associate degree,1,0,0,1,0,1,0,0,0,0,0,3,3,2,7,7,7,7,6,6,3.9
-P0141,10141,AI-simplified,Liangshan,36,Female,Middle school or lower,0,0,0,0,0,1,0,0,0,0,0,4,4,4,6,6,7,7,7,7,1.4
-P0142,10142,AI-simplified,Integrative Medicine,43,Male,Middle school or lower,0,0,0,0,0,1,1,0,0,0,0,3,2,3,5,4,6,6,6,5,2.8
-P0143,10143,AI-simplified,Sichuan Cancer,51,Female,High school or vocational school,0,0,0,1,0,1,0,0,0,0,0,2,2,3,7,7,7,6,7,6,2.7
-P0144,10144,AI-simplified,Sichuan Cancer,41,Female,Associate degree,1,1,1,1,0,0,1,0,0,0,0,3,3,2,6,6,7,6,6,6,4.0
-P0145,10145,AI-simplified,Liangshan,29,Female,Associate degree,1,0,1,0,0,0,1,0,1,0,0,2,1,1,5,5,5,7,7,7,2.5
-P0146,10146,AI-simplified,Sichuan Cancer,55,Female,Associate degree,1,0,0,0,0,1,0,1,0,0,0,1,1,1,7,7,7,6,7,7,2.2
-P0147,10147,AI-simplified,Liangshan,43,Male,Middle school or lower,0,1,0,0,0,1,1,0,0,0,0,2,2,2,6,7,7,6,6,5,2.8
-P0148,10148,AI-simplified,Liangshan,31,Female,Master's degree or higher,1,0,0,0,0,0,1,0,0,0,0,3,3,2,7,7,7,7,7,6,2.3
-P0149,10149,AI-simplified,Integrative Medicine,31,Female,Bachelor's degree,1,0,0,1,0,0,1,1,0,0,1,2,2,2,6,5,5,6,5,7,2.7
-P0150,10150,AI-simplified,Sichuan Cancer,60,Female,Bachelor's degree,1,0,0,0,0,0,1,0,0,0,0,2,2,3,6,6,5,5,6,6,1.9
-P0151,10151,AI-simplified,Integrative Medicine,25,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,1,1,2,6,6,7,5,5,5,2.6
-P0152,10152,AI-simplified,Liangshan,31,Female,High school or vocational school,0,0,1,0,0,0,0,0,0,0,0,2,2,1,6,6,6,5,6,6,2.3
-P0153,10153,AI-simplified,Sichuan Cancer,43,Male,Middle school or lower,0,0,0,1,0,0,0,1,0,0,1,2,2,2,6,6,6,6,7,6,2.9
-P0154,10154,AI-simplified,Liangshan,45,Female,High school or vocational school,0,0,1,1,0,0,0,0,1,0,0,2,2,2,7,7,7,5,6,6,2.0
-P0155,10155,AI-simplified,Sichuan Cancer,28,Female,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,2,2,3,5,5,5,7,6,7,1.2
-P0156,10156,AI-simplified,Sichuan Cancer,32,Female,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,2,1,1,5,6,5,6,7,7,1.9
-P0157,10157,AI-simplified,Sichuan Cancer,38,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,2,2,1,6,6,6,4,4,5,0.5
-P0158,10158,AI-simplified,Liangshan,60,Male,Middle school or lower,0,1,0,0,0,1,0,1,0,0,0,2,3,3,6,6,6,6,6,7,2.8
-P0159,10159,AI-simplified,Sichuan Cancer,46,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,1,3,1,7,7,6,5,6,6,2.0
-P0160,10160,AI-simplified,Integrative Medicine,42,Female,Middle school or lower,0,0,0,0,0,1,1,0,0,0,0,4,3,3,6,7,7,7,7,7,3.5
-P0161,10161,AI-simplified,Liangshan,47,Male,Bachelor's degree,1,0,0,0,0,0,0,1,0,0,0,2,1,2,7,7,7,6,7,6,2.7
-P0162,10162,AI-simplified,Integrative Medicine,39,Male,High school or vocational school,0,0,1,0,0,0,0,1,0,1,0,2,2,3,7,7,7,6,5,5,2.7
-P0163,10163,AI-simplified,Integrative Medicine,39,Male,High school or vocational school,0,1,1,0,0,0,0,0,0,0,0,2,1,2,7,7,7,6,6,5,1.5
-P0164,10164,AI-simplified,Sichuan Cancer,42,Female,Bachelor's degree,1,0,0,1,0,0,1,0,0,0,0,2,1,1,6,6,7,7,7,7,2.3
-P0165,10165,AI-simplified,Liangshan,51,Female,High school or vocational school,0,0,0,0,0,1,0,0,0,0,0,1,1,1,7,6,6,5,5,4,1.5
-P0166,10166,AI-simplified,Integrative Medicine,51,Male,Master's degree or higher,1,0,0,1,0,0,0,0,0,0,0,3,2,2,6,6,6,6,6,6,1.8
-P0167,10167,AI-simplified,Liangshan,25,Male,Middle school or lower,0,0,1,0,0,0,0,0,0,0,0,3,2,2,7,7,7,7,7,7,2.2
-P0168,10168,AI-simplified,Liangshan,41,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,1,2,2,7,7,7,6,7,7,1.5
-P0169,10169,AI-simplified,Sichuan Cancer,48,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,1,1,1,6,6,6,6,5,6,2.8
-P0170,10170,AI-simplified,Liangshan,33,Female,Associate degree,1,0,0,0,0,1,0,0,0,0,0,3,2,2,7,7,7,4,4,5,3.1
-P0171,10171,AI-simplified,Liangshan,10,Male,Associate degree,1,0,1,0,0,0,0,0,0,0,0,3,3,3,7,7,7,7,7,7,1.0
-P0172,10172,AI-simplified,Liangshan,32,Male,Associate degree,1,0,0,1,0,1,0,0,0,0,0,3,4,3,6,7,7,6,6,6,3.1
-P0173,10173,AI-simplified,Sichuan Cancer,56,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,2,1,1,6,4,5,7,7,6,2.8
-P0174,10174,AI-simplified,Integrative Medicine,17,Female,Associate degree,1,0,0,0,0,0,0,1,0,0,0,2,3,3,6,6,7,6,5,5,1.4
-P0175,10175,AI-simplified,Liangshan,52,Male,Associate degree,1,1,0,0,0,0,0,0,0,0,1,2,1,1,5,6,5,7,6,6,1.7
-P0176,10176,AI-simplified,Sichuan Cancer,71,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,2,2,2,6,7,6,6,7,5,4.1
-P0177,10177,AI-simplified,Liangshan,58,Female,Middle school or lower,0,0,0,0,0,0,1,1,0,0,0,1,2,2,6,6,6,6,5,6,2.7
-P0178,10178,AI-simplified,Integrative Medicine,57,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,2,1,2,5,5,6,4,5,6,2.0
-P0179,10179,AI-simplified,Sichuan Cancer,49,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,1,1,1,4,4,4,6,5,6,2.3
-P0180,10180,AI-simplified,Sichuan Cancer,44,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,2,1,2,7,7,7,7,7,7,1.2
-P0181,10181,AI-simplified,Liangshan,36,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,1,1,2,2,6,5,5,7,6,6,3.6
-P0182,10182,AI-simplified,Liangshan,28,Male,Associate degree,1,0,0,0,0,1,0,0,0,0,0,1,1,3,5,5,6,7,6,7,2.9
-P0183,10183,AI-simplified,Liangshan,51,Female,High school or vocational school,0,0,0,1,0,0,1,0,0,0,0,2,2,1,6,6,6,5,6,6,1.3
-P0184,10184,AI-simplified,Sichuan Cancer,44,Male,High school or vocational school,0,1,0,0,0,1,0,0,0,0,0,1,2,3,5,6,6,7,7,7,1.3
-P0185,10185,AI-simplified,Integrative Medicine,59,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,1,1,1,6,5,6,5,7,6,2.2
-P0186,10186,AI-simplified,Integrative Medicine,31,Male,High school or vocational school,0,1,1,1,0,0,0,0,0,0,0,2,1,3,6,6,6,5,5,6,3.0
-P0187,10187,AI-simplified,Sichuan Cancer,10,Female,Associate degree,1,1,0,0,0,0,0,0,0,0,0,2,1,2,6,6,6,5,6,6,3.2
-P0188,10188,AI-simplified,Liangshan,67,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,2,3,3,7,6,6,7,7,6,0.7
-P0189,10189,AI-simplified,Sichuan Cancer,25,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,2,2,2,7,7,6,6,6,6,2.8
-P0190,10190,AI-simplified,Integrative Medicine,37,Male,Master's degree or higher,1,0,0,1,0,0,0,0,0,0,0,2,3,3,6,6,6,6,6,5,1.8
-P0191,10191,AI-simplified,Liangshan,28,Female,Middle school or lower,0,1,0,0,0,0,0,1,0,0,0,1,1,1,7,6,7,6,6,6,1.1
-P0192,10192,AI-simplified,Liangshan,32,Female,Associate degree,1,1,1,0,0,0,0,0,0,0,0,1,1,1,5,6,7,7,7,7,1.6
-P0193,10193,AI-simplified,Sichuan Cancer,27,Female,Master's degree or higher,1,0,0,0,0,0,1,0,0,0,0,2,3,2,7,6,7,6,6,6,2.4
-P0194,10194,AI-simplified,Integrative Medicine,32,Female,Middle school or lower,0,0,0,0,0,0,0,1,0,0,0,3,3,3,6,6,6,7,7,7,2.5
-P0195,10195,AI-simplified,Integrative Medicine,45,Male,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,1,1,1,5,6,6,6,6,6,3.4
-P0196,10196,AI-simplified,Sichuan Cancer,47,Female,Associate degree,1,0,0,0,0,0,1,1,0,0,0,2,2,2,7,7,6,7,7,7,2.1
-P0197,10197,AI-simplified,Integrative Medicine,50,Male,High school or vocational school,0,0,1,0,0,0,0,0,0,0,0,3,2,1,7,7,7,6,6,6,0.5
-P0198,10198,AI-simplified,Sichuan Cancer,48,Male,Associate degree,1,0,0,1,0,1,1,0,0,0,0,2,2,2,5,6,5,6,6,6,3.2
-P0199,10199,AI-simplified,Liangshan,63,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,3,2,3,6,5,5,6,7,6,1.8
-P0200,10200,AI-simplified,Liangshan,65,Female,Associate degree,1,0,0,0,0,0,0,1,0,0,0,2,3,3,7,7,7,7,7,7,2.6
-P0201,10201,AI-simplified,Sichuan Cancer,42,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,2,3,2,7,7,6,7,7,7,2.2
-P0202,10202,AI-simplified,Liangshan,51,Female,Middle school or lower,0,0,0,1,0,0,1,0,0,0,0,1,1,2,7,6,6,6,6,6,4.4
-P0203,10203,AI-simplified,Liangshan,53,Male,Associate degree,1,0,0,1,0,0,0,0,1,0,0,1,2,2,7,7,7,7,7,7,1.4
-P0204,10204,AI-simplified,Integrative Medicine,43,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,1,2,2,7,6,7,7,7,7,1.7
-P0205,10205,AI-simplified,Liangshan,29,Male,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,1,1,1,7,7,7,6,6,6,2.3
-P0206,10206,AI-simplified,Liangshan,33,Female,Middle school or lower,0,1,0,0,0,1,0,0,0,0,0,3,2,3,5,5,5,5,5,5,1.7
-P0207,10207,AI-simplified,Liangshan,60,Female,Bachelor's degree,1,0,0,0,0,1,0,1,0,0,0,3,2,2,6,6,6,5,6,5,2.0
-P0208,10208,AI-simplified,Liangshan,61,Female,High school or vocational school,0,0,0,0,0,0,1,0,0,0,0,3,3,3,6,6,6,7,7,7,2.8
-P0209,10209,AI-simplified,Sichuan Cancer,63,Female,Associate degree,1,0,0,0,0,0,1,0,0,0,0,3,3,3,5,5,6,7,7,7,2.7
-P0210,10210,AI-simplified,Liangshan,26,Male,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,1,1,2,7,7,7,5,5,4,3.1
-P0211,10211,AI-simplified,Sichuan Cancer,28,Female,Middle school or lower,0,1,0,0,0,0,1,0,0,0,0,1,1,1,6,6,6,7,6,6,0.7
-P0212,10212,AI-simplified,Integrative Medicine,72,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,2,2,1,4,4,4,5,6,5,2.1
-P0213,10213,AI-simplified,Sichuan Cancer,41,Female,Associate degree,1,1,1,0,0,0,0,0,0,0,0,2,2,1,7,5,7,5,6,6,1.9
-P0214,10214,AI-simplified,Sichuan Cancer,40,Female,Bachelor's degree,1,1,0,1,0,1,0,0,0,0,0,1,2,2,6,6,5,6,5,6,2.1
-P0215,10215,AI-simplified,Liangshan,29,Female,High school or vocational school,0,0,1,0,0,1,0,0,0,0,0,2,2,2,5,5,5,7,7,7,2.9
-P0216,10216,AI-simplified,Sichuan Cancer,37,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,1,2,1,6,6,6,5,6,5,3.1
-P0217,10217,AI-simplified,Liangshan,35,Female,Master's degree or higher,1,1,0,1,0,0,0,0,0,0,0,2,2,1,6,6,6,6,6,6,2.1
-P0218,10218,AI-simplified,Integrative Medicine,45,Female,Bachelor's degree,1,1,0,0,0,0,0,0,0,0,0,2,2,2,7,7,6,5,5,5,2.2
-P0219,10219,AI-simplified,Liangshan,16,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,3,4,2,6,6,5,5,5,5,1.5
-P0220,10220,AI-simplified,Liangshan,49,Female,Middle school or lower,0,0,1,0,0,0,0,0,0,0,0,3,2,4,5,5,5,6,7,6,2.8
-P0221,10221,AI-simplified,Liangshan,49,Male,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,3,3,3,6,6,6,6,6,6,1.2
-P0222,10222,AI-simplified,Sichuan Cancer,69,Female,Bachelor's degree,1,0,0,0,0,1,1,1,0,0,0,1,1,1,6,6,6,6,7,6,2.7
-P0223,10223,AI-simplified,Integrative Medicine,73,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,2,3,2,6,7,6,6,6,6,2.1
-P0224,10224,AI-simplified,Sichuan Cancer,18,Female,Bachelor's degree,1,1,0,1,0,0,0,0,0,0,0,2,2,2,6,6,6,6,5,5,3.0
-P0225,10225,AI-simplified,Sichuan Cancer,34,Female,Master's degree or higher,1,0,0,0,0,0,0,0,0,0,0,2,2,2,6,6,6,7,7,7,2.0
-P0226,10226,AI-simplified,Liangshan,32,Male,Associate degree,1,0,0,1,0,0,0,0,0,0,0,1,1,1,5,5,6,4,5,4,2.4
-P0227,10227,AI-simplified,Integrative Medicine,28,Male,Bachelor's degree,1,0,0,0,0,0,1,0,0,0,0,2,2,2,6,6,6,7,7,7,1.9
-P0228,10228,AI-simplified,Liangshan,26,Male,Bachelor's degree,1,0,0,0,0,0,1,0,0,0,0,2,2,2,7,6,6,6,5,5,2.0
-P0229,10229,AI-simplified,Sichuan Cancer,40,Female,Middle school or lower,0,1,0,1,0,0,0,0,0,0,0,1,1,2,5,4,5,7,6,6,2.5
-P0230,10230,AI-simplified,Liangshan,43,Male,Middle school or lower,0,0,0,0,0,0,1,0,0,0,0,2,2,1,7,7,7,7,7,7,2.9
-P0231,10231,AI-simplified,Integrative Medicine,50,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,2,1,2,7,5,6,6,7,6,3.7
-P0232,10232,AI-simplified,Integrative Medicine,38,Female,Bachelor's degree,1,0,0,0,0,1,0,1,0,0,0,1,1,1,6,6,6,6,5,6,2.1
-P0233,10233,AI-simplified,Liangshan,67,Female,Master's degree or higher,1,0,0,0,0,0,0,0,0,0,0,1,1,3,7,6,6,5,6,5,1.3
-P0234,10234,AI-simplified,Liangshan,46,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,3,2,2,7,7,7,5,6,5,2.3
-P0235,10235,AI-simplified,Liangshan,40,Male,High school or vocational school,0,0,0,0,0,0,0,1,0,0,0,2,2,2,5,6,5,4,5,5,2.7
-P0236,10236,AI-simplified,Liangshan,48,Female,High school or vocational school,0,1,0,1,0,0,0,0,0,0,0,3,3,3,5,5,5,6,4,6,1.6
-P0237,10237,AI-simplified,Liangshan,48,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,1,1,1,5,6,6,6,6,6,2.4
-P0238,10238,AI-simplified,Integrative Medicine,45,Male,Bachelor's degree,1,1,0,0,0,0,0,0,0,0,0,1,1,1,6,6,6,5,5,5,2.5
-P0239,10239,AI-simplified,Liangshan,63,Female,Associate degree,1,1,0,0,0,0,0,0,0,0,0,2,2,3,7,6,7,6,6,5,3.9
-P0240,10240,AI-simplified,Liangshan,47,Male,Associate degree,1,0,0,1,0,0,0,0,0,0,0,2,3,2,4,4,4,5,5,6,2.6
-P0241,10241,AI-simplified,Integrative Medicine,39,Male,Associate degree,1,1,1,1,0,0,0,0,0,0,0,3,3,3,7,6,6,6,5,6,3.0
-P0242,10242,AI-simplified,Sichuan Cancer,63,Female,High school or vocational school,0,1,1,0,0,0,1,0,0,0,1,3,3,2,6,7,7,6,7,6,5.0
-P0243,10243,AI-simplified,Liangshan,47,Male,Associate degree,1,0,1,0,0,1,0,0,0,0,0,1,1,1,5,5,6,6,6,6,3.0
-P0244,10244,AI-simplified,Integrative Medicine,37,Female,Bachelor's degree,1,0,1,0,0,0,0,0,0,0,0,1,2,2,7,7,7,5,7,6,4.3
-P0245,10245,AI-simplified,Liangshan,45,Female,Associate degree,1,0,1,0,0,0,0,0,0,0,0,3,4,4,6,5,7,6,6,7,2.5
-P0246,10246,AI-simplified,Integrative Medicine,57,Male,Associate degree,1,0,1,1,0,0,0,0,0,0,0,3,2,2,7,7,7,6,6,6,1.8
-P0247,10247,AI-simplified,Integrative Medicine,64,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,3,3,2,6,6,7,7,7,7,1.0
-P0248,10248,AI-simplified,Liangshan,36,Female,Middle school or lower,0,0,0,1,0,0,1,0,0,0,0,2,2,2,7,7,7,6,5,7,3.7
-P0249,10249,AI-simplified,Integrative Medicine,48,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,1,1,1,1,6,6,6,6,5,6,2.7
-P0250,10250,AI-simplified,Liangshan,61,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,1,1,1,5,6,6,5,6,5,3.4
-P0251,10251,AI-simplified,Liangshan,20,Female,High school or vocational school,0,0,0,1,0,0,1,0,0,0,0,3,3,3,7,7,7,6,6,5,2.7
-P0252,10252,AI-simplified,Liangshan,31,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,3,3,3,5,4,4,5,5,5,1.0
-P0253,10253,AI-simplified,Integrative Medicine,44,Male,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,2,3,3,7,7,7,7,7,7,3.6
-P0254,10254,AI-simplified,Integrative Medicine,40,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,1,0,1,1,1,6,6,6,5,5,5,1.7
-P0255,10255,AI-simplified,Sichuan Cancer,54,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,2,2,5,6,7,7,7,7,2.1
-P0256,10256,AI-simplified,Liangshan,45,Female,Bachelor's degree,1,1,0,0,0,0,0,0,1,0,0,1,1,1,7,7,7,6,7,6,1.7
-P0257,10257,AI-simplified,Sichuan Cancer,52,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,3,2,3,4,3,4,6,6,6,1.9
-P0258,10258,AI-simplified,Liangshan,41,Male,Associate degree,1,1,0,1,0,1,0,1,0,0,0,3,1,2,7,5,7,6,7,6,2.6
-P0259,10259,AI-simplified,Integrative Medicine,45,Male,High school or vocational school,0,0,0,0,0,0,1,0,0,0,0,4,3,5,7,6,6,7,7,7,1.0
-P0260,10260,AI-simplified,Liangshan,30,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,1,1,1,7,7,7,7,6,6,3.1
-P0261,10261,AI-simplified,Sichuan Cancer,57,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,1,1,2,2,6,6,5,6,5,5,2.3
-P0262,10262,AI-simplified,Integrative Medicine,57,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,1,1,2,2,5,5,5,6,6,5,1.7
-P0263,10263,AI-simplified,Sichuan Cancer,32,Female,Associate degree,1,1,1,0,0,0,0,0,0,0,0,2,1,2,6,6,6,6,6,6,2.4
-P0264,10264,AI-simplified,Liangshan,61,Female,High school or vocational school,0,1,0,1,0,0,0,0,0,0,0,2,1,1,4,5,4,6,6,6,2.5
-P0265,10265,AI-simplified,Integrative Medicine,40,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,2,2,1,6,7,6,7,7,7,2.0
-P0266,10266,AI-simplified,Integrative Medicine,43,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,3,2,2,5,6,6,6,7,7,2.0
-P0267,10267,AI-simplified,Sichuan Cancer,66,Female,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,1,2,2,6,5,5,5,7,7,2.7
-P0268,10268,AI-simplified,Liangshan,21,Male,Bachelor's degree,1,0,1,0,0,0,0,0,0,0,0,3,2,2,6,6,7,7,6,6,2.5
-P0269,10269,AI-simplified,Sichuan Cancer,45,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,1,1,1,6,5,5,6,6,6,2.4
-P0270,10270,AI-simplified,Integrative Medicine,39,Female,Associate degree,1,0,0,0,0,0,1,0,1,0,0,1,1,1,4,5,4,7,6,7,2.3
-P0271,10271,AI-simplified,Sichuan Cancer,46,Female,Middle school or lower,0,0,0,0,0,0,1,0,1,0,0,1,1,1,5,5,5,6,6,6,0.5
-P0272,10272,AI-simplified,Liangshan,43,Female,Master's degree or higher,1,0,0,0,0,0,0,0,0,0,1,1,2,2,6,6,6,7,7,6,1.5
-P0273,10273,AI-simplified,Liangshan,26,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,2,2,3,6,6,6,5,6,6,1.3
-P0274,10274,AI-simplified,Integrative Medicine,55,Female,Bachelor's degree,1,0,1,1,0,0,0,0,0,0,0,2,1,2,5,5,5,6,7,7,1.7
-P0275,10275,AI-simplified,Integrative Medicine,26,Female,Middle school or lower,0,0,0,0,0,0,0,0,1,0,0,3,3,4,7,7,7,3,3,3,3.0
-P0276,10276,AI-simplified,Sichuan Cancer,38,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,2,2,3,6,5,7,7,5,6,1.3
-P0277,10277,AI-simplified,Integrative Medicine,46,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,3,2,2,7,7,6,7,7,7,3.3
-P0278,10278,AI-simplified,Liangshan,32,Male,Middle school or lower,0,0,0,0,0,0,1,0,0,0,0,3,2,2,5,5,6,7,7,7,2.1
-P0279,10279,AI-simplified,Liangshan,42,Male,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,2,2,2,7,7,7,6,6,5,3.6
-P0280,10280,AI-simplified,Integrative Medicine,38,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,1,1,2,1,7,7,7,4,4,5,3.3
-P0281,10281,AI-simplified,Sichuan Cancer,49,Female,Bachelor's degree,1,0,1,0,0,0,0,0,0,0,0,3,3,2,7,6,6,6,7,7,1.2
-P0282,10282,AI-simplified,Liangshan,49,Male,Master's degree or higher,1,0,0,0,0,0,0,0,0,0,0,1,1,1,5,5,6,7,7,6,2.4
-P0283,10283,AI-simplified,Liangshan,33,Male,Bachelor's degree,1,0,0,0,0,1,1,0,0,0,0,1,1,1,6,6,6,6,7,7,2.4
-P0284,10284,AI-simplified,Integrative Medicine,10,Male,Associate degree,1,0,0,0,0,0,0,1,0,0,0,3,4,3,7,6,6,6,5,5,0.9
-P0285,10285,AI-simplified,Liangshan,75,Female,Associate degree,1,1,0,1,0,0,1,0,0,0,0,2,2,2,6,7,6,5,6,5,3.3
-P0286,10286,AI-simplified,Sichuan Cancer,56,Male,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,3,3,3,5,5,4,7,7,7,1.6
-P0287,10287,AI-simplified,Sichuan Cancer,39,Female,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,1,2,2,6,6,5,7,7,7,2.4
-P0288,10288,AI-simplified,Sichuan Cancer,35,Female,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,2,1,3,6,4,5,6,5,5,3.2
-P0289,10289,AI-simplified,Integrative Medicine,56,Female,High school or vocational school,0,1,0,0,0,0,1,0,0,0,0,3,2,2,7,6,7,6,5,4,2.1
-P0290,10290,AI-simplified,Liangshan,44,Female,High school or vocational school,0,0,0,0,0,1,0,0,0,0,0,2,2,2,4,5,4,7,6,6,1.8
-P0291,10291,AI-simplified,Integrative Medicine,53,Male,Middle school or lower,0,0,0,1,0,0,0,1,0,0,0,1,1,2,7,7,7,7,7,6,2.5
-P0292,10292,AI-simplified,Liangshan,48,Female,High school or vocational school,0,1,0,0,0,0,1,0,0,0,0,1,1,1,6,5,6,7,7,6,2.3
-P0293,10293,AI-simplified,Sichuan Cancer,43,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,3,4,3,6,6,6,6,7,6,3.0
-P0294,10294,AI-simplified,Sichuan Cancer,49,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,2,3,4,7,6,6,6,5,7,3.0
-P0295,10295,AI-simplified,Sichuan Cancer,69,Female,High school or vocational school,0,0,1,1,0,0,0,0,0,0,0,3,2,2,5,5,5,7,6,6,2.5
-P0296,10296,AI-simplified,Liangshan,65,Female,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,1,1,1,7,6,7,7,7,7,2.6
-P0297,10297,AI-simplified,Integrative Medicine,46,Female,High school or vocational school,0,1,0,1,0,1,0,0,0,0,0,2,3,4,7,7,7,6,6,6,2.8
-P0298,10298,AI-simplified,Integrative Medicine,48,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,3,2,2,6,6,5,7,7,7,2.2
-P0299,10299,AI-simplified,Integrative Medicine,35,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,1,1,1,6,6,5,6,6,6,1.9
-P0300,10300,AI-simplified,Liangshan,49,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,2,2,2,5,6,4,3,4,4,2.5
-P0301,10301,AI-simplified,Liangshan,12,Male,Bachelor's degree,1,0,1,1,0,0,1,0,0,0,0,2,2,2,6,7,7,7,6,6,2.6
-P0302,10302,AI-simplified,Sichuan Cancer,42,Male,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,1,2,1,6,5,5,7,7,7,1.9
-P0303,10303,AI-simplified,Integrative Medicine,37,Male,Bachelor's degree,1,1,0,0,0,1,0,0,0,0,0,2,1,1,6,6,6,5,6,6,2.0
-P0304,10304,AI-simplified,Liangshan,47,Female,Master's degree or higher,1,0,0,1,0,0,0,0,0,0,0,1,2,1,7,7,7,5,6,6,1.6
-P0305,10305,AI-simplified,Integrative Medicine,25,Female,Bachelor's degree,1,0,0,0,0,0,1,0,0,0,0,1,1,1,6,5,6,6,6,6,1.2
-P0306,10306,AI-simplified,Liangshan,54,Male,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,3,3,2,7,6,5,6,6,7,3.0
-P0307,10307,AI-simplified,Sichuan Cancer,67,Female,Master's degree or higher,1,0,1,0,0,0,0,1,0,0,0,3,3,3,6,5,6,6,5,5,1.4
-P0308,10308,AI-simplified,Liangshan,52,Male,High school or vocational school,0,0,0,0,0,1,0,0,0,0,0,1,1,1,6,5,5,5,5,6,1.8
-P0309,10309,AI-simplified,Liangshan,41,Female,Associate degree,1,0,0,1,0,1,0,1,0,1,0,2,2,3,6,5,6,6,6,7,1.7
-P0310,10310,AI-simplified,Integrative Medicine,40,Female,Bachelor's degree,1,0,1,0,0,0,0,0,0,0,0,1,2,1,7,7,6,7,6,5,1.7
-P0311,10311,AI-simplified,Sichuan Cancer,44,Female,Master's degree or higher,1,0,0,1,0,0,1,0,0,0,0,2,2,2,6,7,6,6,6,7,2.2
-P0312,10312,AI-simplified,Sichuan Cancer,23,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,1,1,1,6,6,7,6,7,6,2.4
-P0313,10313,AI-simplified,Sichuan Cancer,34,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,3,3,3,6,6,6,6,6,6,4.0
-P0314,10314,AI-simplified,Liangshan,36,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,3,3,2,7,7,7,6,6,6,1.2
-P0315,10315,AI-simplified,Sichuan Cancer,43,Male,Bachelor's degree,1,0,1,0,0,1,0,0,0,0,0,1,1,1,7,7,7,7,7,7,1.2
-P0316,10316,AI-simplified,Sichuan Cancer,57,Female,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,3,2,2,7,6,7,7,7,7,1.4
-P0317,10317,AI-simplified,Sichuan Cancer,53,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,2,2,2,6,5,5,4,4,3,2.0
-P0318,10318,AI-simplified,Liangshan,53,Male,High school or vocational school,0,0,1,0,0,0,0,1,0,0,0,3,2,2,6,5,6,7,7,7,1.6
-P0319,10319,AI-simplified,Sichuan Cancer,47,Female,Middle school or lower,0,1,0,0,0,1,0,0,0,0,0,2,1,1,4,5,4,6,6,7,1.6
-P0320,10320,AI-simplified,Liangshan,44,Female,High school or vocational school,0,0,0,0,0,0,0,1,0,0,1,2,2,3,5,5,6,5,5,4,3.0
-P0321,10321,AI-simplified,Liangshan,37,Female,Associate degree,1,0,1,1,0,0,0,0,0,0,1,3,3,3,6,7,6,5,7,5,1.1
-P0322,10322,AI-simplified,Liangshan,43,Male,Associate degree,1,0,0,1,0,0,1,0,0,0,0,3,3,3,5,7,6,5,6,5,3.4
-P0323,10323,AI-simplified,Sichuan Cancer,29,Female,Associate degree,1,1,0,0,0,1,1,0,0,0,0,2,2,2,6,6,6,7,6,6,0.9
-P0324,10324,AI-simplified,Liangshan,35,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,1,3,2,3,6,5,6,4,5,5,2.1
-P0325,10325,AI-simplified,Integrative Medicine,33,Female,Middle school or lower,0,0,1,0,0,0,0,0,0,0,0,1,1,1,7,7,7,4,4,5,1.3
-P0326,10326,AI-simplified,Liangshan,58,Female,Middle school or lower,0,1,1,0,0,1,0,0,0,0,0,1,1,1,6,6,6,7,6,6,2.4
-P0327,10327,AI-simplified,Integrative Medicine,55,Female,Associate degree,1,1,0,0,0,0,1,0,0,0,0,2,2,2,4,3,4,7,7,7,2.7
-P0328,10328,AI-simplified,Liangshan,27,Female,Associate degree,1,1,0,0,0,1,1,0,0,0,0,1,2,2,6,5,6,6,6,5,1.1
-P0329,10329,AI-simplified,Liangshan,55,Female,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,2,2,2,5,5,5,5,5,5,1.5
-P0330,10330,AI-simplified,Sichuan Cancer,70,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,1,1,1,5,7,6,5,6,5,1.5
-P0331,10331,AI-simplified,Sichuan Cancer,55,Female,Associate degree,1,0,1,0,0,1,1,0,0,0,0,1,1,1,7,7,7,7,7,6,2.8
-P0332,10332,AI-simplified,Integrative Medicine,54,Male,Middle school or lower,0,0,1,0,0,0,1,0,0,0,0,2,2,2,7,7,7,6,6,6,3.1
-P0333,10333,AI-simplified,Integrative Medicine,39,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,2,2,1,7,6,6,6,5,6,3.6
-P0334,10334,AI-simplified,Integrative Medicine,52,Male,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,3,2,2,7,7,6,6,6,6,1.7
-P0335,10335,AI-simplified,Sichuan Cancer,27,Female,Associate degree,1,0,1,1,0,0,0,0,0,0,0,2,2,2,6,6,7,6,6,6,2.7
-P0336,10336,Standard,Liangshan,55,Female,Associate degree,1,1,0,0,0,0,0,0,0,0,0,6,5,6,2,3,2,4,3,3,3.2
-P0337,10337,Standard,Integrative Medicine,46,Male,Associate degree,1,0,1,0,0,0,1,0,0,0,0,3,4,3,2,3,3,4,2,3,0.6
-P0338,10338,Standard,Liangshan,48,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,5,5,5,4,5,2,1,1,1.5
-P0339,10339,Standard,Liangshan,40,Female,Bachelor's degree,1,1,0,0,0,0,1,0,0,0,0,6,6,6,4,4,4,3,3,2,3.2
-P0340,10340,Standard,Integrative Medicine,4,Male,Bachelor's degree,1,1,1,0,0,1,0,0,0,0,1,5,4,4,4,4,4,4,5,4,1.7
-P0341,10341,Standard,Liangshan,59,Male,Middle school or lower,0,0,0,1,0,0,0,1,0,0,0,4,5,4,4,5,5,3,3,3,1.1
-P0342,10342,Standard,Integrative Medicine,73,Female,Associate degree,1,0,1,0,0,0,1,0,0,0,0,5,4,5,4,3,3,4,5,4,1.8
-P0343,10343,Standard,Sichuan Cancer,23,Female,Bachelor's degree,1,0,0,0,0,0,0,1,0,0,0,3,3,3,4,4,4,2,2,3,3.4
-P0344,10344,Standard,Liangshan,57,Male,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,5,5,5,3,3,2,6,5,5,1.7
-P0345,10345,Standard,Liangshan,43,Male,Associate degree,1,0,0,1,0,0,0,0,1,0,0,5,5,6,3,3,4,3,4,3,1.6
-P0346,10346,Standard,Liangshan,42,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,4,4,5,4,3,3,3,2,2,2.1
-P0347,10347,Standard,Integrative Medicine,47,Male,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,5,6,6,4,4,4,5,5,5,1.2
-P0348,10348,Standard,Integrative Medicine,30,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,4,3,3,3,3,5,3,4,2.3
-P0349,10349,Standard,Liangshan,50,Female,Middle school or lower,0,0,0,0,0,1,0,0,0,0,0,5,5,4,4,3,4,2,3,3,0.6
-P0350,10350,Standard,Integrative Medicine,29,Male,Middle school or lower,0,1,1,0,0,1,1,0,0,0,0,5,5,6,4,3,3,5,5,4,2.1
-P0351,10351,Standard,Integrative Medicine,35,Male,High school or vocational school,0,0,0,0,0,0,0,1,0,0,0,4,4,4,4,4,3,3,4,3,0.5
-P0352,10352,Standard,Integrative Medicine,37,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,4,3,5,3,4,4,2,3,3,2.8
-P0353,10353,Standard,Integrative Medicine,35,Female,Middle school or lower,0,0,0,0,0,1,0,0,0,0,0,5,6,5,5,4,4,3,3,4,2.6
-P0354,10354,Standard,Liangshan,56,Female,Master's degree or higher,1,0,1,0,0,0,1,0,0,0,1,6,6,6,3,4,4,4,4,4,2.4
-P0355,10355,Standard,Integrative Medicine,54,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,6,6,5,4,5,5,4,5,5,3.3
-P0356,10356,Standard,Liangshan,26,Female,Associate degree,1,1,0,0,0,0,0,0,1,0,1,2,3,3,4,4,4,4,4,4,3.7
-P0357,10357,Standard,Integrative Medicine,42,Female,Associate degree,1,1,0,0,0,1,0,0,0,0,0,3,3,3,4,5,5,3,3,3,2.0
-P0358,10358,Standard,Liangshan,37,Female,Bachelor's degree,1,0,0,0,0,1,0,1,0,0,0,6,6,7,4,5,4,4,4,4,0.6
-P0359,10359,Standard,Sichuan Cancer,19,Female,Associate degree,1,1,0,1,0,1,0,0,0,0,0,5,5,5,2,3,2,5,6,5,1.1
-P0360,10360,Standard,Liangshan,41,Male,High school or vocational school,0,0,0,1,0,1,0,0,0,0,0,5,5,5,4,4,4,4,4,4,2.7
-P0361,10361,Standard,Sichuan Cancer,47,Male,High school or vocational school,0,1,0,1,0,0,0,0,0,0,0,4,5,4,2,3,3,4,4,4,2.0
-P0362,10362,Standard,Integrative Medicine,35,Female,Associate degree,1,1,0,1,0,1,0,0,0,0,0,5,6,5,4,5,4,3,3,2,1.1
-P0363,10363,Standard,Sichuan Cancer,20,Male,Associate degree,1,0,1,0,0,0,0,0,0,0,0,5,4,5,5,5,5,3,3,3,3.2
-P0364,10364,Standard,Sichuan Cancer,39,Female,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,5,4,4,3,4,2,2,2,1,2.3
-P0365,10365,Standard,Integrative Medicine,59,Female,Associate degree,1,0,0,0,0,1,0,0,0,0,0,4,4,4,5,4,4,3,4,4,0.8
-P0366,10366,Standard,Sichuan Cancer,41,Female,High school or vocational school,0,0,1,0,0,0,0,0,0,0,0,5,5,5,3,2,3,3,2,2,2.9
-P0367,10367,Standard,Sichuan Cancer,48,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,5,5,5,4,2,4,2,2,2,1.3
-P0368,10368,Standard,Integrative Medicine,33,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,6,5,5,3,4,2,4,4,4,2.4
-P0369,10369,Standard,Integrative Medicine,43,Female,Bachelor's degree,1,0,1,0,0,0,0,0,0,0,0,5,6,6,2,2,2,5,4,5,3.3
-P0370,10370,Standard,Integrative Medicine,49,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,6,6,6,3,5,5,3,3,3,3.0
-P0371,10371,Standard,Liangshan,41,Male,Middle school or lower,0,1,0,1,0,0,0,0,0,0,0,6,6,6,4,3,4,3,4,4,2.5
-P0372,10372,Standard,Liangshan,57,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,5,5,3,2,2,3,4,3,1.0
-P0373,10373,Standard,Sichuan Cancer,59,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,5,4,5,1,2,1,5,4,3,2.3
-P0374,10374,Standard,Integrative Medicine,48,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,6,5,6,4,3,3,3,3,3,2.4
-P0375,10375,Standard,Sichuan Cancer,62,Female,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,5,5,4,3,3,4,5,4,5,2.2
-P0376,10376,Standard,Integrative Medicine,38,Male,Middle school or lower,0,0,0,0,0,0,1,0,1,0,0,4,3,4,3,3,3,4,4,4,2.0
-P0377,10377,Standard,Liangshan,32,Male,Middle school or lower,0,0,0,1,0,1,1,0,1,0,0,3,4,4,4,4,3,2,2,2,2.8
-P0378,10378,Standard,Sichuan Cancer,44,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,6,6,6,4,4,4,3,4,4,1.8
-P0379,10379,Standard,Integrative Medicine,46,Male,Master's degree or higher,1,0,0,1,0,0,0,0,0,0,0,5,5,5,2,3,3,3,2,2,2.1
-P0380,10380,Standard,Liangshan,36,Male,High school or vocational school,0,0,0,0,0,0,1,0,0,0,0,6,6,6,2,2,3,2,2,2,1.3
-P0381,10381,Standard,Liangshan,60,Female,Associate degree,1,0,0,1,0,1,0,0,0,0,0,4,4,5,3,2,3,2,2,2,1.6
-P0382,10382,Standard,Liangshan,39,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,6,5,5,4,3,4,3,3,4,3.5
-P0383,10383,Standard,Sichuan Cancer,44,Female,Middle school or lower,0,0,0,0,1,0,0,0,0,0,0,5,5,4,4,4,3,4,4,4,2.0
-P0384,10384,Standard,Integrative Medicine,45,Female,Associate degree,1,0,0,0,0,1,0,0,0,0,0,6,5,4,4,4,4,4,3,3,3.7
-P0385,10385,Standard,Integrative Medicine,50,Female,Middle school or lower,0,0,0,0,0,0,0,1,0,0,0,7,5,6,4,4,4,3,4,4,1.8
-P0386,10386,Standard,Liangshan,40,Female,Middle school or lower,0,0,0,0,0,1,0,0,0,0,0,5,4,5,4,4,4,2,3,3,1.8
-P0387,10387,Standard,Sichuan Cancer,34,Male,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,5,4,5,4,4,4,4,5,4,2.3
-P0388,10388,Standard,Liangshan,42,Female,High school or vocational school,0,0,1,0,0,0,1,0,0,0,0,4,4,4,5,4,5,3,4,4,2.1
-P0389,10389,Standard,Liangshan,50,Female,High school or vocational school,0,1,1,0,1,0,0,0,0,0,0,5,5,4,5,5,5,4,4,3,2.8
-P0390,10390,Standard,Sichuan Cancer,32,Female,Master's degree or higher,1,0,0,0,0,0,0,0,0,0,0,5,4,5,3,2,3,4,5,3,2.8
-P0391,10391,Standard,Liangshan,47,Male,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,7,5,6,4,3,3,4,4,3,2.1
-P0392,10392,Standard,Liangshan,32,Male,Middle school or lower,0,0,0,0,0,1,0,0,0,0,0,4,4,4,4,4,3,3,3,3,2.6
-P0393,10393,Standard,Integrative Medicine,37,Male,Associate degree,1,0,0,0,0,1,1,1,0,0,0,5,6,6,3,3,4,4,4,4,2.5
-P0394,10394,Standard,Sichuan Cancer,43,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,3,3,3,3,4,2,5,4,4,2.3
-P0395,10395,Standard,Liangshan,59,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,6,7,5,3,4,3,4,6,4,2.1
-P0396,10396,Standard,Sichuan Cancer,56,Male,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,5,5,6,3,4,5,4,2,2,2.5
-P0397,10397,Standard,Sichuan Cancer,42,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,6,5,7,3,4,4,4,3,3,3.7
-P0398,10398,Standard,Sichuan Cancer,34,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,4,5,5,6,5,2,2,2,2.5
-P0399,10399,Standard,Liangshan,45,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,5,5,5,6,6,3,4,3,1.7
-P0400,10400,Standard,Sichuan Cancer,36,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,3,3,3,4,5,3,3,3,2.8
-P0401,10401,Standard,Liangshan,43,Male,Middle school or lower,0,0,0,1,0,0,1,0,0,1,0,6,5,5,4,4,5,4,3,3,2.7
-P0402,10402,Standard,Sichuan Cancer,40,Female,Associate degree,1,0,0,1,0,0,0,0,1,0,0,5,5,5,4,3,4,5,5,4,1.8
-P0403,10403,Standard,Liangshan,23,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,5,5,2,2,2,5,4,4,2.3
-P0404,10404,Standard,Integrative Medicine,43,Male,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,5,4,4,3,3,2,5,5,5,2.5
-P0405,10405,Standard,Liangshan,64,Male,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,5,5,5,2,2,2,5,5,5,2.5
-P0406,10406,Standard,Liangshan,31,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,3,5,2,3,3,2,2,3,1.0
-P0407,10407,Standard,Liangshan,19,Female,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,4,4,4,4,4,6,2,3,3,1.0
-P0408,10408,Standard,Liangshan,24,Male,Associate degree,1,1,1,0,0,1,0,0,0,0,0,5,5,6,4,5,4,2,2,2,2.7
-P0409,10409,Standard,Sichuan Cancer,69,Female,Associate degree,1,0,0,0,0,0,1,0,0,0,0,5,5,4,4,4,4,3,2,2,3.3
-P0410,10410,Standard,Integrative Medicine,58,Female,Middle school or lower,0,0,0,0,0,1,0,0,0,0,0,4,5,4,3,4,3,3,4,4,2.6
-P0411,10411,Standard,Sichuan Cancer,53,Female,Middle school or lower,0,0,1,0,0,1,0,0,0,0,0,6,5,6,4,5,4,3,3,3,2.9
-P0412,10412,Standard,Liangshan,49,Female,Bachelor's degree,1,1,0,0,0,1,0,0,0,0,0,5,5,5,4,3,3,5,4,4,0.5
-P0413,10413,Standard,Liangshan,25,Female,Middle school or lower,0,0,1,1,0,1,0,0,0,0,0,4,4,4,4,4,4,4,5,5,2.0
-P0414,10414,Standard,Liangshan,52,Female,Bachelor's degree,1,1,0,1,0,1,0,0,0,0,0,6,6,5,3,4,4,3,2,2,0.5
-P0415,10415,Standard,Liangshan,50,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,4,4,4,1,2,2,3,4,4,2.7
-P0416,10416,Standard,Integrative Medicine,48,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,4,5,4,4,5,1,2,2,0.5
-P0417,10417,Standard,Integrative Medicine,39,Female,Bachelor's degree,1,0,0,1,0,0,1,0,0,0,0,5,5,4,4,4,3,2,3,2,0.7
-P0418,10418,Standard,Liangshan,50,Female,Middle school or lower,0,0,0,0,0,0,1,0,0,0,0,5,5,5,3,2,2,3,3,3,1.6
-P0419,10419,Standard,Liangshan,28,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,4,4,3,3,2,3,1.7
-P0420,10420,Standard,Integrative Medicine,47,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,7,7,5,4,5,4,4,4,3,1.4
-P0421,10421,Standard,Sichuan Cancer,62,Female,Middle school or lower,0,1,1,0,0,0,1,0,0,0,0,5,4,4,3,3,3,4,5,4,1.0
-P0422,10422,Standard,Sichuan Cancer,20,Male,High school or vocational school,0,0,0,1,0,0,1,0,0,0,0,4,5,4,5,4,5,4,4,4,3.1
-P0423,10423,Standard,Sichuan Cancer,56,Male,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,6,5,6,4,4,4,2,2,1,2.0
-P0424,10424,Standard,Sichuan Cancer,48,Male,Middle school or lower,0,1,0,0,0,1,1,0,0,0,0,4,4,4,6,6,6,4,4,4,2.0
-P0425,10425,Standard,Liangshan,31,Male,Bachelor's degree,1,1,0,1,0,1,0,0,0,0,0,4,4,4,3,3,2,4,4,3,1.7
-P0426,10426,Standard,Liangshan,22,Female,Bachelor's degree,1,1,0,0,0,0,0,0,0,0,0,3,4,4,3,5,4,3,4,3,1.3
-P0427,10427,Standard,Sichuan Cancer,43,Female,Master's degree or higher,1,0,0,0,0,1,0,0,0,0,0,4,4,4,5,4,4,5,5,4,1.5
-P0428,10428,Standard,Integrative Medicine,24,Female,Middle school or lower,0,1,0,0,0,1,0,0,1,0,0,3,3,3,3,3,3,3,3,2,2.8
-P0429,10429,Standard,Sichuan Cancer,45,Male,High school or vocational school,0,0,0,0,0,1,0,0,1,0,0,4,4,4,3,3,3,4,4,5,2.7
-P0430,10430,Standard,Integrative Medicine,64,Female,Associate degree,1,0,0,0,0,0,0,1,0,0,0,6,6,6,4,4,4,2,2,2,1.2
-P0431,10431,Standard,Liangshan,44,Female,High school or vocational school,0,0,0,0,0,0,1,0,0,0,0,5,5,5,3,4,3,5,5,4,3.0
-P0432,10432,Standard,Sichuan Cancer,48,Female,Middle school or lower,0,1,1,1,0,0,0,0,0,0,0,6,6,5,4,3,3,3,3,3,1.9
-P0433,10433,Standard,Integrative Medicine,50,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,6,6,6,1,2,3,3,4,2,1.1
-P0434,10434,Standard,Sichuan Cancer,38,Male,Associate degree,1,1,0,0,0,0,0,0,0,0,0,6,7,6,4,5,5,5,5,5,2.9
-P0435,10435,Standard,Sichuan Cancer,54,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,4,4,3,2,3,3,3,2,2.3
-P0436,10436,Standard,Liangshan,53,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,3,4,4,4,5,5,1,1,1,2.0
-P0437,10437,Standard,Sichuan Cancer,38,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,4,4,4,4,4,4,4,3,0.6
-P0438,10438,Standard,Integrative Medicine,29,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,6,6,5,3,4,4,4,4,4,2.2
-P0439,10439,Standard,Integrative Medicine,54,Female,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,2,2,3,4,3,2,3,4,4,1.5
-P0440,10440,Standard,Integrative Medicine,47,Male,Associate degree,1,1,1,0,0,0,1,0,0,0,0,6,6,5,5,5,3,3,3,4,2.0
-P0441,10441,Standard,Integrative Medicine,60,Female,Middle school or lower,0,0,1,0,0,0,1,0,0,0,0,4,3,4,4,3,4,4,4,3,2.8
-P0442,10442,Standard,Sichuan Cancer,49,Male,Master's degree or higher,1,0,0,1,0,0,0,0,0,0,0,4,4,4,5,4,6,2,2,2,3.4
-P0443,10443,Standard,Liangshan,44,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,3,4,5,4,5,4,4,2,0.8
-P0444,10444,Standard,Liangshan,49,Male,High school or vocational school,0,1,0,0,0,1,0,0,0,0,0,4,5,4,4,4,4,4,4,5,1.7
-P0445,10445,Standard,Liangshan,32,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,5,5,6,4,3,3,3,3,3,2.8
-P0446,10446,Standard,Sichuan Cancer,58,Male,Master's degree or higher,1,0,0,1,0,0,0,0,0,0,0,5,5,6,5,6,4,4,3,4,2.6
-P0447,10447,Standard,Integrative Medicine,50,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,6,6,5,5,4,5,5,5,4,1.5
-P0448,10448,Standard,Sichuan Cancer,31,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,6,5,6,4,3,3,4,4,5,3.2
-P0449,10449,Standard,Integrative Medicine,47,Male,Middle school or lower,0,0,0,0,0,1,0,1,0,0,1,4,5,4,3,4,3,3,3,3,1.0
-P0450,10450,Standard,Sichuan Cancer,37,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,5,4,5,4,3,3,4,5,4,2.5
-P0451,10451,Standard,Sichuan Cancer,36,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,5,5,5,4,4,3,4,4,3,3.2
-P0452,10452,Standard,Sichuan Cancer,44,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,4,4,4,4,4,4,4,4,4,1.8
-P0453,10453,Standard,Integrative Medicine,50,Male,Middle school or lower,0,0,0,0,0,0,0,1,0,0,1,5,6,5,5,4,4,3,4,4,1.9
-P0454,10454,Standard,Sichuan Cancer,53,Female,Middle school or lower,0,1,0,0,0,0,1,0,0,0,0,4,4,4,4,3,4,1,3,3,1.6
-P0455,10455,Standard,Liangshan,22,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,5,5,3,3,3,3,3,4,2.0
-P0456,10456,Standard,Integrative Medicine,38,Male,Associate degree,1,0,0,0,0,1,0,0,0,0,0,4,4,4,3,3,3,4,4,3,0.7
-P0457,10457,Standard,Integrative Medicine,47,Male,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,5,5,4,3,2,3,3,3,3,1.7
-P0458,10458,Standard,Integrative Medicine,34,Female,Middle school or lower,0,0,0,0,0,0,1,0,1,0,0,4,5,5,3,4,3,2,3,1,1.6
-P0459,10459,Standard,Integrative Medicine,73,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,6,5,3,4,3,1,2,1,3.1
-P0460,10460,Standard,Sichuan Cancer,58,Male,Bachelor's degree,1,1,0,0,0,0,0,0,1,0,0,4,4,3,3,3,2,3,3,4,3.0
-P0461,10461,Standard,Sichuan Cancer,51,Female,Associate degree,1,0,1,1,0,0,0,1,0,0,0,4,5,5,5,4,4,6,6,5,3.7
-P0462,10462,Standard,Sichuan Cancer,54,Male,Middle school or lower,0,0,1,0,0,0,0,0,0,0,0,4,5,4,5,4,4,3,4,4,2.5
-P0463,10463,Standard,Integrative Medicine,29,Female,Associate degree,1,0,0,0,0,0,1,0,0,0,0,3,4,4,4,3,3,3,3,3,2.4
-P0464,10464,Standard,Sichuan Cancer,44,Male,High school or vocational school,0,1,0,0,0,0,1,1,0,0,0,6,6,6,3,3,3,2,3,2,2.7
-P0465,10465,Standard,Liangshan,43,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,5,6,5,2,2,2,2,3,3,1.8
-P0466,10466,Standard,Integrative Medicine,43,Female,Associate degree,1,0,0,0,0,0,1,0,0,0,0,5,5,5,3,3,2,4,4,4,2.9
-P0467,10467,Standard,Integrative Medicine,42,Female,Middle school or lower,0,1,0,1,0,0,0,0,0,0,0,5,6,5,3,3,3,4,4,4,2.4
-P0468,10468,Standard,Integrative Medicine,37,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,6,5,5,4,5,4,5,6,5,2.1
-P0469,10469,Standard,Sichuan Cancer,71,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,3,4,3,5,5,5,3,3,3,2.3
-P0470,10470,Standard,Liangshan,37,Female,Bachelor's degree,1,0,1,1,0,0,0,0,0,0,0,6,6,6,5,4,4,2,2,3,1.0
-P0471,10471,Standard,Liangshan,42,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,6,5,6,3,3,4,2,3,1,2.3
-P0472,10472,Standard,Liangshan,30,Female,Bachelor's degree,1,1,1,0,0,0,0,0,0,0,0,5,5,5,2,3,3,3,3,4,3.0
-P0473,10473,Standard,Sichuan Cancer,40,Female,Bachelor's degree,1,0,0,0,0,0,0,1,0,0,0,4,4,4,6,6,6,3,3,3,2.2
-P0474,10474,Standard,Liangshan,46,Female,Middle school or lower,0,0,0,0,0,0,1,0,0,0,0,5,5,5,3,3,3,2,3,3,2.2
-P0475,10475,Standard,Liangshan,67,Female,Associate degree,1,1,0,0,1,0,0,0,1,0,0,5,5,5,1,3,3,3,3,4,1.7
-P0476,10476,Standard,Sichuan Cancer,45,Female,Bachelor's degree,1,0,0,0,0,0,0,1,0,0,0,5,7,5,5,4,4,4,3,4,2.9
-P0477,10477,Standard,Liangshan,51,Male,Master's degree or higher,1,0,0,1,0,0,0,0,0,0,0,4,4,5,2,2,2,4,4,4,1.9
-P0478,10478,Standard,Liangshan,28,Female,Master's degree or higher,1,0,0,1,0,0,0,0,0,0,0,5,5,4,3,4,3,2,2,2,4.0
-P0479,10479,Standard,Liangshan,41,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,5,5,3,4,4,4,3,4,2.6
-P0480,10480,Standard,Integrative Medicine,31,Male,High school or vocational school,0,0,0,0,0,1,0,0,0,0,0,6,5,5,3,3,4,3,3,3,3.3
-P0481,10481,Standard,Liangshan,32,Female,Associate degree,1,1,1,0,0,0,0,0,0,0,0,5,5,5,5,5,6,4,6,5,1.4
-P0482,10482,Standard,Liangshan,55,Female,Associate degree,1,0,0,1,0,0,1,0,0,0,0,5,5,5,3,3,2,4,3,4,3.4
-P0483,10483,Standard,Liangshan,64,Male,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,5,6,5,4,5,5,4,4,3,2.6
-P0484,10484,Standard,Liangshan,49,Male,Middle school or lower,0,1,0,0,0,1,0,0,0,0,0,5,5,4,3,3,3,5,5,5,2.5
-P0485,10485,Standard,Integrative Medicine,29,Female,Bachelor's degree,1,0,1,1,0,0,0,0,0,0,0,4,4,5,4,4,3,4,4,5,0.5
-P0486,10486,Standard,Integrative Medicine,44,Female,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,5,5,5,4,3,3,2,3,3,1.8
-P0487,10487,Standard,Liangshan,22,Female,Middle school or lower,0,0,0,1,0,0,1,0,0,0,0,6,5,5,3,3,3,3,4,4,3.1
-P0488,10488,Standard,Integrative Medicine,39,Female,Middle school or lower,0,0,0,0,0,1,0,0,0,0,0,4,4,5,3,3,3,5,5,4,1.5
-P0489,10489,Standard,Sichuan Cancer,37,Female,High school or vocational school,0,1,0,0,0,0,0,0,1,0,0,5,5,5,5,5,5,3,3,2,2.8
-P0490,10490,Standard,Liangshan,45,Male,Associate degree,1,0,1,0,0,0,1,0,0,0,0,5,5,5,4,4,3,4,3,3,3.7
-P0491,10491,Standard,Integrative Medicine,36,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,5,3,2,2,4,4,3,2.6
-P0492,10492,Standard,Liangshan,45,Male,Bachelor's degree,1,0,0,1,0,0,1,0,0,0,0,3,3,3,5,4,5,4,3,4,1.9
-P0493,10493,Standard,Liangshan,41,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,5,5,5,4,3,3,3,3,2,1.9
-P0494,10494,Standard,Integrative Medicine,55,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,3,3,3,3,3,3,3,3,2,1.1
-P0495,10495,Standard,Integrative Medicine,49,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,6,5,6,3,4,4,4,3,4,2.1
-P0496,10496,Standard,Sichuan Cancer,18,Female,Bachelor's degree,1,0,0,0,0,0,0,1,0,0,0,6,6,5,4,5,4,3,3,3,3.5
-P0497,10497,Standard,Liangshan,40,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,4,4,4,5,4,3,3,4,3.1
-P0498,10498,Standard,Liangshan,38,Female,Associate degree,1,1,0,0,0,0,0,0,0,0,0,6,5,6,1,1,1,3,3,3,1.1
-P0499,10499,Standard,Sichuan Cancer,56,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,4,4,3,4,4,4,4,4,3.0
-P0500,10500,Standard,Liangshan,44,Male,Associate degree,1,0,0,0,0,0,0,1,0,0,0,5,5,4,4,5,4,3,4,3,3.5
-P0501,10501,Standard,Liangshan,51,Male,High school or vocational school,0,1,0,1,0,0,0,0,0,0,0,5,5,5,3,3,3,3,4,3,1.3
-P0502,10502,Standard,Liangshan,50,Female,Middle school or lower,0,0,0,0,0,1,1,0,0,0,0,6,5,5,1,1,1,2,1,2,1.4
-P0503,10503,Standard,Liangshan,55,Male,Middle school or lower,0,0,1,1,0,0,0,0,0,0,0,5,5,6,3,2,3,3,3,2,1.7
-P0504,10504,Standard,Liangshan,36,Male,Associate degree,1,0,0,1,0,0,0,0,0,0,0,6,6,6,3,4,3,3,4,3,1.9
-P0505,10505,Standard,Sichuan Cancer,35,Male,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,5,5,5,4,3,3,2,3,3,2.4
-P0506,10506,Standard,Liangshan,43,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,7,7,7,4,4,4,3,3,4,1.6
-P0507,10507,Standard,Liangshan,46,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,6,6,5,4,3,4,3,3,3,1.5
-P0508,10508,Standard,Integrative Medicine,46,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,4,4,2,2,4,3,3,4,1.5
-P0509,10509,Standard,Integrative Medicine,40,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,5,4,3,3,3,3,3,3,3.3
-P0510,10510,Standard,Integrative Medicine,52,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,4,5,4,3,3,3,2.6
-P0511,10511,Standard,Liangshan,52,Male,Middle school or lower,0,0,0,0,0,0,1,0,0,0,0,3,4,4,3,4,4,4,4,4,3.2
-P0512,10512,Standard,Sichuan Cancer,30,Female,Associate degree,1,1,0,0,0,0,0,0,0,1,0,6,6,5,4,4,4,4,4,5,1.8
-P0513,10513,Standard,Sichuan Cancer,44,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,5,6,6,3,3,2,3,2,3,0.6
-P0514,10514,Standard,Liangshan,31,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,5,5,3,2,3,4,4,3,1.3
-P0515,10515,Standard,Integrative Medicine,11,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,5,4,3,3,3,3,3,2,3.2
-P0516,10516,Standard,Liangshan,45,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,7,7,7,4,5,4,6,5,5,3.2
-P0517,10517,Standard,Liangshan,55,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,5,4,3,3,3,5,4,4,2.5
-P0518,10518,Standard,Sichuan Cancer,34,Male,High school or vocational school,0,0,0,0,0,0,1,0,0,0,0,4,4,4,3,3,2,4,4,4,2.2
-P0519,10519,Standard,Sichuan Cancer,31,Female,Middle school or lower,0,0,1,0,0,0,1,0,0,0,0,6,4,5,3,3,4,4,3,4,1.3
-P0520,10520,Standard,Sichuan Cancer,45,Male,High school or vocational school,0,0,0,0,0,1,0,0,0,0,0,5,5,6,4,2,3,2,2,2,2.5
-P0521,10521,Standard,Liangshan,51,Male,High school or vocational school,0,0,0,0,0,0,0,1,0,0,0,5,4,5,4,4,5,5,4,5,2.5
-P0522,10522,Standard,Liangshan,40,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,4,4,3,3,3,3,3,3,1.4
-P0523,10523,Standard,Liangshan,42,Male,Middle school or lower,0,0,0,1,0,1,0,0,0,0,0,5,5,5,3,3,4,4,5,4,2.3
-P0524,10524,Standard,Integrative Medicine,19,Male,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,5,5,5,3,3,3,3,3,3,3.6
-P0525,10525,Standard,Liangshan,56,Male,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,4,4,5,5,5,3,3,3,4,1.9
-P0526,10526,Standard,Integrative Medicine,62,Female,Master's degree or higher,1,0,0,0,0,0,0,0,0,0,0,6,5,6,4,4,3,4,4,4,3.3
-P0527,10527,Standard,Liangshan,36,Male,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,4,5,5,3,4,4,4,4,4,3.0
-P0528,10528,Standard,Liangshan,55,Female,Bachelor's degree,1,0,0,1,0,1,1,0,0,0,0,5,5,4,3,2,3,3,4,4,2.0
-P0529,10529,Standard,Sichuan Cancer,41,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,6,6,5,3,4,3,3,3,3,0.5
-P0530,10530,Standard,Sichuan Cancer,37,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,5,5,5,5,5,5,4,3,3,2.6
-P0531,10531,Standard,Sichuan Cancer,39,Female,High school or vocational school,0,0,0,1,0,1,0,0,0,0,0,3,3,4,2,2,3,3,3,4,3.2
-P0532,10532,Standard,Integrative Medicine,52,Female,High school or vocational school,0,0,1,0,0,0,1,0,0,0,0,6,6,6,4,3,3,6,4,4,3.9
-P0533,10533,Standard,Liangshan,44,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,3,3,3,4,5,4,4,5,4,4.1
-P0534,10534,Standard,Sichuan Cancer,32,Male,Middle school or lower,0,0,1,0,0,1,0,0,0,0,0,4,4,4,1,2,2,5,6,5,1.1
-P0535,10535,Standard,Integrative Medicine,57,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,6,5,6,2,3,3,3,3,4,1.8
-P0536,10536,Standard,Integrative Medicine,24,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,7,6,6,2,3,3,3,3,3,2.2
-P0537,10537,Standard,Liangshan,52,Male,Master's degree or higher,1,0,0,0,0,0,0,1,0,0,0,3,3,3,3,4,4,4,3,2,0.8
-P0538,10538,Standard,Integrative Medicine,47,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,4,5,5,4,4,4,4,3,2.5
-P0539,10539,Standard,Liangshan,33,Male,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,4,5,5,3,2,2,3,4,3,1.7
-P0540,10540,Standard,Liangshan,56,Female,Middle school or lower,0,0,1,0,0,0,0,0,0,0,0,4,4,5,4,3,4,4,4,5,1.4
-P0541,10541,Standard,Liangshan,27,Female,Associate degree,1,0,0,0,0,1,0,0,0,0,0,6,6,7,2,2,3,3,2,2,2.0
-P0542,10542,Standard,Integrative Medicine,50,Male,Middle school or lower,0,0,0,0,0,1,0,1,0,0,0,4,3,4,3,4,3,3,3,3,1.6
-P0543,10543,Standard,Liangshan,3,Male,Associate degree,1,0,0,0,0,1,0,0,0,0,0,4,4,4,4,4,3,4,2,3,2.4
-P0544,10544,Standard,Liangshan,30,Female,High school or vocational school,0,0,0,0,0,0,1,0,0,0,0,5,6,5,3,3,3,2,2,2,1.2
-P0545,10545,Standard,Liangshan,65,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,5,4,2,3,3,4,3,4,1.2
-P0546,10546,Standard,Integrative Medicine,38,Female,Associate degree,1,1,0,1,0,1,0,0,0,0,0,7,5,6,4,4,4,5,5,5,2.3
-P0547,10547,Standard,Liangshan,59,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,5,4,4,4,4,5,4,4,1.5
-P0548,10548,Standard,Integrative Medicine,50,Female,Middle school or lower,0,0,0,0,0,0,1,0,0,0,0,4,4,5,3,4,4,3,3,3,2.8
-P0549,10549,Standard,Liangshan,49,Male,Bachelor's degree,1,0,0,0,0,0,1,0,0,0,0,6,5,5,3,2,3,4,5,4,3.2
-P0550,10550,Standard,Sichuan Cancer,58,Male,Middle school or lower,0,0,0,0,0,0,0,1,0,0,0,4,4,4,4,4,4,4,4,4,2.0
-P0551,10551,Standard,Integrative Medicine,31,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,5,4,5,2,2,1,3,4,3,1.7
-P0552,10552,Standard,Sichuan Cancer,32,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,5,5,4,5,5,2,2,2,1.5
-P0553,10553,Standard,Integrative Medicine,21,Female,Associate degree,1,0,0,0,0,1,0,1,0,0,1,5,6,5,2,2,2,3,3,2,2.2
-P0554,10554,Standard,Sichuan Cancer,16,Female,Master's degree or higher,1,0,0,0,0,1,0,0,0,0,0,4,4,5,4,4,4,3,4,4,1.2
-P0555,10555,Standard,Liangshan,69,Male,Middle school or lower,0,0,1,0,0,1,0,0,0,0,0,5,5,5,3,3,3,5,6,5,2.4
-P0556,10556,Standard,Integrative Medicine,40,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,5,5,4,3,2,2,2,2,2,2.4
-P0557,10557,Standard,Sichuan Cancer,47,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,3,3,3,4,4,5,0.6
-P0558,10558,Standard,Sichuan Cancer,33,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,4,4,5,4,4,2,3,3,1.7
-P0559,10559,Standard,Sichuan Cancer,37,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,5,4,5,5,5,5,3,3,3,1.4
-P0560,10560,Standard,Liangshan,31,Female,Associate degree,1,1,0,0,0,0,0,0,0,0,0,5,4,5,4,4,4,3,4,4,2.2
-P0561,10561,Standard,Liangshan,40,Female,Associate degree,1,0,0,0,0,1,0,0,0,0,0,3,4,5,4,3,5,4,4,4,2.4
-P0562,10562,Standard,Sichuan Cancer,61,Female,Bachelor's degree,1,1,0,1,0,0,0,0,0,0,0,5,5,5,3,3,2,5,4,5,1.1
-P0563,10563,Standard,Integrative Medicine,54,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,5,5,2,2,1,3,2,2,1.8
-P0564,10564,Standard,Sichuan Cancer,38,Female,High school or vocational school,0,0,1,0,0,0,0,0,0,0,0,5,4,4,1,1,1,3,3,4,2.1
-P0565,10565,Standard,Sichuan Cancer,28,Female,Associate degree,1,1,0,0,0,0,0,0,0,0,0,4,3,4,3,2,2,4,3,3,1.5
-P0566,10566,Standard,Integrative Medicine,66,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,5,4,4,4,4,4,4,4,3,1.0
-P0567,10567,Standard,Sichuan Cancer,57,Female,Bachelor's degree,1,1,1,0,0,0,0,0,1,0,0,4,4,5,4,4,3,3,3,3,0.7
-P0568,10568,Standard,Integrative Medicine,37,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,5,4,5,4,4,5,4,3,4,2.0
-P0569,10569,Standard,Sichuan Cancer,43,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,5,5,5,4,5,3,3,4,3,2.0
-P0570,10570,Standard,Integrative Medicine,48,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,5,5,1,1,1,4,4,5,1.7
-P0571,10571,Standard,Sichuan Cancer,36,Male,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,6,5,6,4,4,3,3,2,3,4.2
-P0572,10572,Standard,Liangshan,54,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,5,4,3,4,4,4,3,5,4,0.5
-P0573,10573,Standard,Liangshan,59,Male,Associate degree,1,0,0,1,0,0,0,1,0,0,0,5,5,5,4,5,5,1,2,2,2.3
-P0574,10574,Standard,Integrative Medicine,27,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,4,4,4,4,3,3,2.2
-P0575,10575,Standard,Liangshan,41,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,5,5,4,4,4,1,2,2,2.9
-P0576,10576,Standard,Integrative Medicine,39,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,1,6,5,5,4,3,4,3,4,3,1.5
-P0577,10577,Standard,Sichuan Cancer,46,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,5,5,5,4,4,4,2,3,2,3.4
-P0578,10578,Standard,Sichuan Cancer,56,Female,Middle school or lower,0,0,1,1,0,1,0,0,1,0,1,5,5,5,3,4,4,4,4,4,2.3
-P0579,10579,Standard,Liangshan,22,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,6,6,6,4,4,4,3,3,4,1.2
-P0580,10580,Standard,Integrative Medicine,45,Female,Middle school or lower,0,0,0,0,0,0,0,1,0,0,0,5,5,5,4,5,4,5,4,5,0.9
-P0581,10581,Standard,Integrative Medicine,46,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,5,4,3,3,3,2,4,3,3,3.5
-P0582,10582,Standard,Integrative Medicine,55,Female,High school or vocational school,0,0,0,0,0,1,0,0,0,0,0,6,6,6,3,2,2,4,3,3,1.4
-P0583,10583,Standard,Integrative Medicine,8,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,5,4,3,4,4,3,3,4,3,1.4
-P0584,10584,Standard,Liangshan,33,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,6,5,5,4,3,4,6,4,5,1.1
-P0585,10585,Standard,Liangshan,41,Male,High school or vocational school,0,1,0,1,0,0,0,0,0,0,0,4,5,4,2,3,2,3,3,4,2.0
-P0586,10586,Standard,Liangshan,42,Female,Associate degree,1,0,0,0,0,0,1,0,0,0,0,5,4,5,5,5,4,3,3,3,2.0
-P0587,10587,Standard,Liangshan,35,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,4,3,3,3,3,3,3,3,2.6
-P0588,10588,Standard,Sichuan Cancer,22,Female,High school or vocational school,0,1,1,0,0,0,1,0,0,0,0,4,3,4,2,2,2,5,5,5,2.2
-P0589,10589,Standard,Integrative Medicine,41,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,5,5,4,4,4,2,3,3,3.9
-P0590,10590,Standard,Liangshan,52,Female,Associate degree,1,1,0,0,0,0,0,0,0,0,0,5,6,6,5,4,4,3,5,4,2.1
-P0591,10591,Standard,Liangshan,48,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,6,6,6,4,5,5,5,4,4,2.2
-P0592,10592,Standard,Liangshan,44,Male,Middle school or lower,0,0,0,0,0,1,0,0,0,0,0,4,5,4,5,5,5,2,4,3,1.0
-P0593,10593,Standard,Liangshan,28,Female,Bachelor's degree,1,0,0,1,0,1,0,0,0,0,0,4,4,4,3,4,4,3,3,3,3.4
-P0594,10594,Standard,Sichuan Cancer,31,Male,Associate degree,1,0,1,0,0,1,0,0,0,0,0,6,7,6,4,4,4,5,4,4,3.0
-P0595,10595,Standard,Liangshan,32,Female,Middle school or lower,0,0,0,1,0,1,0,0,0,0,0,5,5,5,4,5,5,3,3,3,2.6
-P0596,10596,Standard,Liangshan,8,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,5,5,5,2,2,3,5,4,4,2.9
-P0597,10597,Standard,Liangshan,29,Female,High school or vocational school,0,0,0,0,0,0,0,1,0,0,1,5,6,5,4,4,3,3,3,3,1.2
-P0598,10598,Standard,Liangshan,28,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,3,4,4,5,4,4,4,4,0.5
-P0599,10599,Standard,Liangshan,37,Male,Associate degree,1,0,0,1,0,0,0,0,0,0,0,5,5,5,3,3,3,4,3,4,2.4
-P0600,10600,Standard,Liangshan,31,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,6,6,6,5,5,5,3,4,4,0.5
-P0601,10601,Standard,Sichuan Cancer,41,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,4,5,3,3,3,3,3,2,1.7
-P0602,10602,Standard,Sichuan Cancer,51,Female,Master's degree or higher,1,0,1,0,0,1,0,0,0,0,0,4,4,5,2,1,2,4,4,4,2.0
-P0603,10603,Standard,Sichuan Cancer,28,Female,Middle school or lower,0,1,0,0,0,1,0,0,0,0,0,4,5,5,4,3,4,2,2,2,0.8
-P0604,10604,Standard,Integrative Medicine,33,Male,Associate degree,1,1,0,1,0,0,0,0,0,0,0,5,6,6,3,3,3,4,4,3,1.5
-P0605,10605,Standard,Sichuan Cancer,50,Female,High school or vocational school,0,1,0,0,0,1,0,0,0,0,0,5,4,5,2,3,3,3,4,3,3.1
-P0606,10606,Standard,Integrative Medicine,49,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,4,5,5,4,3,3,4,4,5,2.0
-P0607,10607,Standard,Liangshan,29,Female,Associate degree,1,0,1,0,0,0,0,0,0,0,0,4,4,4,4,4,3,3,3,3,1.2
-P0608,10608,Standard,Sichuan Cancer,48,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,5,6,5,3,2,3,3,4,3,2.1
-P0609,10609,Standard,Integrative Medicine,36,Female,Middle school or lower,0,0,0,1,0,0,0,1,0,0,0,7,6,6,4,3,3,1,2,2,2.1
-P0610,10610,Standard,Liangshan,42,Male,Bachelor's degree,1,0,1,1,0,0,0,0,0,0,0,6,6,6,2,3,3,1,1,1,2.6
-P0611,10611,Standard,Sichuan Cancer,52,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,5,4,5,4,4,4,2,3,3,1.3
-P0612,10612,Standard,Sichuan Cancer,33,Female,Middle school or lower,0,0,0,0,0,1,0,0,0,0,0,4,5,5,3,4,4,5,3,4,1.1
-P0613,10613,Standard,Sichuan Cancer,55,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,3,4,3,4,3,2,4,2,1.3
-P0614,10614,Standard,Integrative Medicine,26,Male,Middle school or lower,0,0,0,0,0,1,1,0,0,0,1,5,5,5,3,3,3,4,5,4,2.5
-P0615,10615,Standard,Integrative Medicine,57,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,5,4,4,3,4,3,3,2,2.7
-P0616,10616,Standard,Sichuan Cancer,53,Male,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,6,7,6,2,3,3,4,4,4,0.5
-P0617,10617,Standard,Liangshan,34,Female,Middle school or lower,0,0,0,0,0,0,0,1,0,0,0,6,6,6,4,3,3,3,4,4,1.5
-P0618,10618,Standard,Liangshan,62,Female,Middle school or lower,0,0,1,0,0,0,1,0,0,0,0,5,5,5,4,5,5,5,4,3,2.7
-P0619,10619,Standard,Liangshan,43,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,5,4,3,2,3,4,4,4,1.7
-P0620,10620,Standard,Liangshan,44,Female,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,4,4,4,3,3,3,4,3,3,1.4
+P0001,10000,AI-simplified,Centre B,31,Female,Middle school or lower,0,0,1,0,0,0,0,0,0,0,1,4,4,4,5,5,5,5,5,6,2.3
+P0002,10001,AI-simplified,Centre B,29,Female,Middle school or lower,0,0,1,0,1,0,0,0,0,0,0,4,4,4,4,5,5,4,4,5,2.9
+P0003,10002,AI-simplified,Centre B,45,Male,Bachelor's degree,1,0,1,0,0,0,0,0,0,0,0,2,2,2,6,6,6,7,7,7,2.3
+P0004,10003,AI-simplified,Centre B,65,Female,Master's degree or higher,1,0,0,0,0,0,0,0,0,0,0,3,4,3,6,5,6,5,4,4,3.1
+P0005,10004,AI-simplified,Centre C,49,Female,Associate degree,1,0,0,1,0,0,0,1,0,0,0,5,4,4,6,6,6,6,5,6,2.7
+P0006,10005,AI-simplified,Centre B,36,Male,Associate degree,1,0,0,1,0,0,1,0,0,0,0,2,1,1,5,5,6,4,4,3,3.7
+P0007,10006,AI-simplified,Centre C,49,Male,High school or vocational school,0,0,0,0,0,1,0,0,0,0,0,3,3,3,5,5,5,5,5,6,2.6
+P0008,10007,AI-simplified,Centre A,50,Male,Bachelor's degree,1,1,0,1,0,1,1,0,0,0,0,4,4,4,6,5,5,2,2,2,0.8
+P0009,10008,AI-simplified,Centre A,54,Male,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,5,5,6,5,5,6,5,5,5,3.8
+P0010,10009,AI-simplified,Centre B,52,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,4,5,4,5,6,5,6,6,6,2.0
+P0011,10010,AI-simplified,Centre A,24,Male,Middle school or lower,0,1,0,1,0,0,0,0,0,0,0,3,3,3,3,4,3,4,3,3,2.1
+P0012,10011,AI-simplified,Centre B,26,Female,Associate degree,1,0,0,1,0,1,0,0,0,0,0,1,2,2,3,3,4,6,6,6,2.1
+P0013,10012,AI-simplified,Centre B,44,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,5,5,5,5,4,5,1.3
+P0014,10013,AI-simplified,Centre C,48,Female,High school or vocational school,0,0,1,0,0,0,0,0,0,0,0,4,3,3,6,6,6,4,5,4,1.0
+P0015,10014,AI-simplified,Centre C,25,Female,Middle school or lower,0,0,0,1,0,0,0,1,0,0,0,3,3,2,4,5,4,3,4,4,1.2
+P0016,10015,AI-simplified,Centre C,31,Male,Bachelor's degree,1,1,0,0,1,0,0,0,1,0,0,3,4,3,5,4,5,5,5,4,1.5
+P0017,10016,AI-simplified,Centre C,38,Male,Associate degree,1,1,1,0,0,0,0,0,0,0,0,3,4,3,5,5,4,4,4,4,4.0
+P0018,10017,AI-simplified,Centre C,18,Male,Bachelor's degree,1,1,0,0,0,1,0,0,0,0,0,3,3,3,6,6,6,4,5,5,0.8
+P0019,10018,AI-simplified,Centre B,61,Female,Middle school or lower,0,0,0,0,0,1,0,1,0,0,1,4,4,4,5,5,5,4,5,5,2.6
+P0020,10019,AI-simplified,Centre A,41,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,1,2,3,5,4,4,0.6
+P0021,10020,AI-simplified,Centre B,18,Female,High school or vocational school,0,0,0,1,0,0,0,0,0,0,0,4,3,3,5,5,5,5,5,6,2.2
+P0022,10021,AI-simplified,Centre A,27,Female,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,5,5,5,4,5,5,5,5,5,2.5
+P0023,10022,AI-simplified,Centre B,52,Female,Associate degree,1,1,0,1,0,0,0,1,0,0,0,3,3,3,4,4,4,3,3,3,2.3
+P0024,10023,AI-simplified,Centre A,39,Male,Bachelor's degree,1,0,0,1,0,0,0,0,1,0,0,4,4,4,5,5,6,5,5,4,1.1
+P0025,10024,AI-simplified,Centre C,62,Female,Bachelor's degree,1,1,0,0,0,0,0,0,0,0,0,3,3,2,6,5,5,4,4,4,2.8
+P0026,10025,AI-simplified,Centre C,49,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,5,5,5,5,4,5,2.1
+P0027,10026,AI-simplified,Centre B,61,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,1,3,3,3,4,4,4,5,5,5,2.3
+P0028,10027,AI-simplified,Centre C,66,Female,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,5,4,5,6,6,5,3,4,4,1.9
+P0029,10028,AI-simplified,Centre A,35,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,4,4,3,4,3,3,6,6,6,3.9
+P0030,10029,AI-simplified,Centre A,18,Female,High school or vocational school,0,0,0,1,0,0,0,1,0,0,0,6,5,5,6,6,5,4,4,4,2.6
+P0031,10030,AI-simplified,Centre A,36,Female,Associate degree,1,0,0,0,0,1,0,0,0,0,0,5,4,5,4,4,4,4,5,4,3.6
+P0032,10031,AI-simplified,Centre C,43,Female,Associate degree,1,0,1,0,0,0,0,0,0,0,0,3,3,4,4,5,5,6,6,6,2.0
+P0033,10032,AI-simplified,Centre C,44,Male,Bachelor's degree,1,0,0,1,0,1,0,0,1,0,1,3,4,4,4,4,4,5,5,4,1.5
+P0034,10033,AI-simplified,Centre B,58,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,4,4,4,6,5,5,4,4,3,2.9
+P0035,10034,AI-simplified,Centre A,34,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,1,4,4,3,7,7,7,3,4,3,0.5
+P0036,10035,AI-simplified,Centre B,41,Female,Master's degree or higher,1,1,0,0,0,0,0,0,0,0,0,5,5,5,3,4,3,5,5,5,3.0
+P0037,10036,AI-simplified,Centre A,24,Female,Associate degree,1,1,1,0,0,1,0,0,0,1,0,5,5,5,5,5,5,3,4,4,1.9
+P0038,10037,AI-simplified,Centre A,18,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,3,4,4,5,5,5,5,6,5,1.2
+P0039,10038,AI-simplified,Centre B,50,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,1,1,2,2,5,6,6,4,4,5,3.8
+P0040,10039,AI-simplified,Centre A,80,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,5,6,5,5,5,3,3,3,1.7
+P0041,10040,AI-simplified,Centre C,29,Male,High school or vocational school,0,0,0,1,0,0,1,0,0,0,0,3,3,3,6,6,6,4,4,3,3.4
+P0042,10041,AI-simplified,Centre B,46,Female,Associate degree,1,0,0,0,0,0,1,0,0,0,1,4,4,5,4,4,4,5,5,6,2.0
+P0043,10042,AI-simplified,Centre C,41,Female,Middle school or lower,0,0,0,0,0,1,0,0,0,0,1,3,4,3,6,6,6,5,6,6,3.6
+P0044,10043,AI-simplified,Centre B,54,Male,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,3,3,3,4,5,4,5,4,4,2.9
+P0045,10044,AI-simplified,Centre C,39,Male,Middle school or lower,0,1,0,1,0,0,0,0,0,0,1,5,6,5,5,5,5,5,5,5,2.8
+P0046,10045,AI-simplified,Centre B,56,Female,High school or vocational school,0,0,0,1,0,0,1,0,0,0,0,2,2,3,5,5,4,5,5,5,3.2
+P0047,10046,AI-simplified,Centre A,27,Male,High school or vocational school,0,0,0,1,0,1,0,0,0,0,0,4,3,3,5,5,5,6,6,6,3.6
+P0048,10047,AI-simplified,Centre C,19,Female,Middle school or lower,0,0,0,1,0,0,0,0,1,0,0,4,4,4,4,4,5,5,5,5,1.7
+P0049,10048,AI-simplified,Centre C,69,Female,Middle school or lower,0,0,1,0,0,0,0,1,0,0,0,3,4,4,3,3,3,5,5,5,2.7
+P0050,10049,AI-simplified,Centre B,33,Female,Bachelor's degree,1,0,0,1,0,0,0,1,1,0,0,4,4,4,4,3,3,3,4,4,1.6
+P0051,10050,AI-simplified,Centre B,41,Male,Middle school or lower,0,1,0,0,0,1,1,0,0,0,0,1,1,1,5,5,5,3,4,3,2.8
+P0052,10051,AI-simplified,Centre B,48,Female,High school or vocational school,0,1,0,1,0,1,0,0,0,0,0,5,5,4,3,4,3,6,5,6,3.0
+P0053,10052,AI-simplified,Centre B,44,Male,Associate degree,1,0,0,0,0,0,1,0,0,0,0,4,4,4,6,6,6,6,5,6,1.9
+P0054,10053,AI-simplified,Centre B,57,Female,Bachelor's degree,1,1,0,1,0,0,0,0,0,0,0,5,5,5,5,4,4,4,4,3,2.1
+P0055,10054,AI-simplified,Centre A,52,Female,Bachelor's degree,1,0,0,0,0,0,0,1,0,0,0,4,4,3,7,7,6,7,6,6,1.2
+P0056,10055,AI-simplified,Centre C,45,Female,Middle school or lower,0,0,0,0,0,1,0,0,0,0,0,4,3,3,5,4,5,2,3,3,1.5
+P0057,10056,AI-simplified,Centre C,37,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,1,1,1,5,4,4,4,3,4,1.2
+P0058,10057,AI-simplified,Centre C,30,Female,Bachelor's degree,1,1,0,0,0,0,0,0,0,0,0,5,5,5,5,5,6,5,5,5,3.2
+P0059,10058,AI-simplified,Centre B,32,Male,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,3,3,3,7,6,6,5,5,4,3.4
+P0060,10059,AI-simplified,Centre A,80,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,5,4,4,3,3,4,4,5,4,4.0
+P0061,10060,AI-simplified,Centre C,53,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,5,6,5,3,4,4,4,4,5,3.7
+P0062,10061,AI-simplified,Centre B,53,Female,Middle school or lower,0,1,0,0,0,1,1,0,0,0,0,2,1,2,3,3,3,2,3,3,1.9
+P0063,10062,AI-simplified,Centre A,63,Male,Middle school or lower,0,0,0,0,0,0,0,1,0,0,0,5,5,5,6,5,5,4,4,4,1.8
+P0064,10063,AI-simplified,Centre B,56,Male,Middle school or lower,0,0,1,1,0,0,0,0,0,0,0,4,6,5,3,3,3,6,5,5,1.8
+P0065,10064,AI-simplified,Centre B,28,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,3,3,3,7,7,7,5,5,5,3.1
+P0066,10065,AI-simplified,Centre B,58,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,1,2,2,5,4,4,5,4,5,2.7
+P0067,10066,AI-simplified,Centre A,38,Female,Middle school or lower,0,1,0,1,0,0,0,0,0,0,0,3,3,3,6,5,5,4,5,5,0.9
+P0068,10067,AI-simplified,Centre C,43,Male,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,4,4,4,5,6,6,3,3,4,1.0
+P0069,10068,AI-simplified,Centre A,29,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,4,4,4,4,3,3,4,4,4,1.8
+P0070,10069,AI-simplified,Centre A,51,Male,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,4,3,4,5,4,5,5,5,6,4.1
+P0071,10070,AI-simplified,Centre C,45,Male,Middle school or lower,0,0,0,0,0,1,0,1,0,0,0,3,3,3,5,6,5,5,5,5,1.8
+P0072,10071,AI-simplified,Centre C,44,Female,Associate degree,1,0,0,1,0,0,1,0,0,0,0,4,3,3,4,5,5,6,6,6,2.0
+P0073,10072,AI-simplified,Centre A,34,Male,Middle school or lower,0,1,0,1,0,1,0,0,0,0,0,5,6,6,5,5,4,5,5,5,0.6
+P0074,10073,AI-simplified,Centre C,27,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,4,4,4,3,3,3,4,3,4,2.8
+P0075,10074,AI-simplified,Centre B,52,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,5,5,5,4,4,3,3.3
+P0076,10075,AI-simplified,Centre C,51,Female,Bachelor's degree,1,0,1,0,0,1,0,0,0,0,0,5,5,4,3,3,3,3,4,4,5.1
+P0077,10076,AI-simplified,Centre B,58,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,5,4,6,6,7,4,3,3,3.0
+P0078,10077,AI-simplified,Centre A,40,Male,Middle school or lower,0,0,0,1,0,0,1,0,0,0,0,4,3,3,6,4,5,6,7,6,1.3
+P0079,10078,AI-simplified,Centre A,34,Female,Middle school or lower,0,0,0,0,0,0,1,1,0,0,0,3,4,4,5,5,5,6,7,6,1.4
+P0080,10079,AI-simplified,Centre A,56,Male,Middle school or lower,0,1,0,0,0,0,0,0,1,0,0,3,3,3,5,5,5,5,5,6,4.3
+P0081,10080,AI-simplified,Centre C,56,Male,Middle school or lower,0,0,1,0,0,0,1,0,0,0,0,2,2,2,5,5,4,5,5,4,3.3
+P0082,10081,AI-simplified,Centre A,23,Female,Bachelor's degree,1,0,0,1,0,0,1,0,0,0,0,4,5,5,4,4,5,4,4,3,3.7
+P0083,10082,AI-simplified,Centre A,65,Male,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,4,5,4,5,5,5,2,2,3,2.5
+P0084,10083,AI-simplified,Centre C,56,Female,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,4,3,4,4,4,4,6,6,5,3.2
+P0085,10084,AI-simplified,Centre A,23,Male,Associate degree,1,0,0,0,0,0,1,0,0,1,0,2,2,2,5,5,5,5,4,4,1.1
+P0086,10085,AI-simplified,Centre B,29,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,3,3,4,4,4,4,5,5,5,2.2
+P0087,10086,AI-simplified,Centre C,40,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,4,4,5,4,4,5,5,5,3.7
+P0088,10087,AI-simplified,Centre B,50,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,5,4,5,5,6,5,5,5,5,1.1
+P0089,10088,AI-simplified,Centre C,40,Male,Associate degree,1,0,0,0,0,0,1,1,0,0,0,4,4,3,5,5,5,4,3,3,2.3
+P0090,10089,AI-simplified,Centre B,28,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,4,4,5,4,5,4,4,4,1.6
+P0091,10090,AI-simplified,Centre B,45,Female,Middle school or lower,0,0,1,1,0,0,1,0,0,0,0,2,3,3,4,4,4,5,6,5,2.3
+P0092,10091,AI-simplified,Centre A,48,Female,Bachelor's degree,1,0,0,0,0,0,0,0,1,0,0,4,4,4,6,6,6,6,5,6,4.4
+P0093,10092,AI-simplified,Centre C,44,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,3,3,3,6,6,7,5,4,5,4.1
+P0094,10093,AI-simplified,Centre B,38,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,3,3,3,6,5,5,5,5,5,2.9
+P0095,10094,AI-simplified,Centre C,67,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,3,3,3,5,5,5,6,6,6,2.5
+P0096,10095,AI-simplified,Centre B,70,Male,Associate degree,1,1,0,0,0,0,0,0,0,0,0,3,4,3,6,5,5,3,3,2,3.2
+P0097,10096,AI-simplified,Centre B,68,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,1,2,3,3,5,4,5,4,4,4,3.4
+P0098,10097,AI-simplified,Centre A,34,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,3,4,3,5,6,4,3,4,3,2.2
+P0099,10098,AI-simplified,Centre B,38,Male,Associate degree,1,0,0,0,0,0,1,0,0,0,0,5,4,4,4,4,5,5,5,5,2.7
+P0100,10099,AI-simplified,Centre B,33,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,4,5,5,5,5,5,5,4,1.2
+P0101,10100,Standard,Centre C,58,Male,Associate degree,1,0,0,0,0,0,1,0,0,0,0,3,3,4,6,6,6,5,4,4,2.2
+P0102,10101,Standard,Centre C,71,Female,Middle school or lower,0,0,0,1,0,0,0,0,1,0,0,5,5,4,4,3,2,5,4,4,2.4
+P0103,10102,Standard,Centre B,51,Female,Middle school or lower,0,1,0,1,0,1,0,0,0,0,0,3,3,3,4,4,4,3,4,4,1.9
+P0104,10103,Standard,Centre B,46,Female,Associate degree,1,1,0,0,0,1,0,0,0,0,1,4,5,4,5,5,6,4,4,4,2.7
+P0105,10104,Standard,Centre B,33,Female,High school or vocational school,0,0,0,1,0,1,0,0,0,0,0,3,4,4,5,5,6,4,3,3,0.7
+P0106,10105,Standard,Centre A,55,Female,Associate degree,1,0,0,1,0,0,1,0,0,0,0,4,4,5,6,5,5,4,4,4,2.3
+P0107,10106,Standard,Centre B,61,Male,Associate degree,1,0,0,1,0,1,1,0,1,0,0,4,3,4,5,5,5,7,6,6,1.2
+P0108,10107,Standard,Centre B,55,Female,High school or vocational school,0,1,1,0,0,0,0,1,0,0,0,4,5,4,4,4,4,3,3,3,3.0
+P0109,10108,Standard,Centre C,27,Male,Middle school or lower,0,0,0,0,0,1,0,0,0,0,0,3,3,3,5,5,6,5,6,5,2.6
+P0110,10109,Standard,Centre A,56,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,5,5,4,3,4,3,3,3,2.0
+P0111,10110,Standard,Centre C,65,Male,High school or vocational school,0,0,1,0,0,0,0,1,0,0,0,5,4,5,3,3,4,1,2,1,2.4
+P0112,10111,Standard,Centre A,58,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,5,5,5,3,3,3,2,2,3,1.9
+P0113,10112,Standard,Centre A,18,Female,Bachelor's degree,1,0,0,0,0,0,0,0,0,1,0,4,3,3,5,5,4,5,5,6,3.1
+P0114,10113,Standard,Centre B,62,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,5,5,5,7,6,6,5,5,4,2.4
+P0115,10114,Standard,Centre A,25,Female,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,4,4,4,4,4,5,4,4,5,2.5
+P0116,10115,Standard,Centre B,41,Male,Associate degree,1,0,0,0,0,1,1,1,0,0,0,3,4,3,5,5,5,4,5,4,4.0
+P0117,10116,Standard,Centre A,21,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,5,5,5,3,3,4,3,3,3,3.7
+P0118,10117,Standard,Centre A,41,Male,Bachelor's degree,1,1,0,0,0,0,0,0,0,0,0,1,1,1,4,5,5,5,4,4,1.5
+P0119,10118,Standard,Centre A,51,Male,Middle school or lower,0,0,1,0,0,0,0,0,0,0,0,2,2,2,6,5,6,6,5,5,2.0
+P0120,10119,Standard,Centre A,32,Male,Middle school or lower,0,0,1,0,0,0,1,0,0,0,0,3,3,3,5,6,6,4,4,5,1.9
+P0121,10120,Standard,Centre A,67,Male,Bachelor's degree,1,0,0,0,0,1,0,1,0,0,0,5,6,5,6,5,5,5,5,5,2.0
+P0122,10121,Standard,Centre B,53,Female,Bachelor's degree,1,0,0,0,0,1,0,0,0,0,0,4,4,4,3,4,4,5,4,5,1.3
+P0123,10122,Standard,Centre C,49,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,3,4,5,5,5,3,3,3,2.6
+P0124,10123,Standard,Centre B,50,Female,Middle school or lower,0,0,1,1,0,0,0,0,0,0,0,4,4,4,3,3,2,5,5,6,3.0
+P0125,10124,Standard,Centre B,57,Female,High school or vocational school,0,1,0,0,0,1,1,0,0,0,0,3,3,3,5,4,5,4,4,4,1.7
+P0126,10125,Standard,Centre C,49,Female,Associate degree,1,0,1,1,0,0,1,0,0,0,0,4,4,4,4,4,4,4,4,4,1.6
+P0127,10126,Standard,Centre C,33,Female,Middle school or lower,0,0,1,1,0,1,0,0,0,0,0,6,6,5,4,4,3,3,3,3,1.9
+P0128,10127,Standard,Centre A,47,Female,Associate degree,1,0,1,1,0,0,0,1,0,0,0,5,5,4,4,4,4,3,3,3,0.5
+P0129,10128,Standard,Centre C,39,Male,Bachelor's degree,1,1,1,0,0,0,1,0,0,0,0,4,3,4,4,3,3,4,3,3,2.7
+P0130,10129,Standard,Centre A,47,Female,Bachelor's degree,1,0,1,0,0,1,1,0,0,0,0,4,4,4,4,4,3,6,5,5,2.2
+P0131,10130,Standard,Centre B,34,Female,Associate degree,1,1,1,0,0,0,0,0,0,0,0,4,4,5,5,4,5,5,5,6,2.7
+P0132,10131,Standard,Centre C,34,Female,Bachelor's degree,1,0,0,0,0,1,0,1,0,0,0,3,3,4,4,4,5,4,4,5,0.6
+P0133,10132,Standard,Centre C,39,Female,Bachelor's degree,1,0,0,0,0,0,1,0,0,0,0,2,2,2,3,4,3,3,2,3,3.0
+P0134,10133,Standard,Centre A,46,Female,High school or vocational school,0,1,0,0,0,0,0,0,0,0,0,5,5,5,4,4,4,6,6,6,2.0
+P0135,10134,Standard,Centre A,44,Male,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,4,4,3,6,5,5,3,4,4,2.8
+P0136,10135,Standard,Centre B,59,Female,Middle school or lower,0,0,0,0,0,0,1,0,1,0,0,4,4,4,4,3,4,5,5,5,1.7
+P0137,10136,Standard,Centre A,25,Female,High school or vocational school,0,1,1,1,0,0,0,0,0,0,0,4,4,4,3,4,4,6,6,6,1.5
+P0138,10137,Standard,Centre B,51,Female,Associate degree,1,0,0,0,0,0,1,0,0,0,0,1,2,2,5,6,5,3,4,4,2.3
+P0139,10138,Standard,Centre B,71,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,6,5,3,3,3,3,4,3,3.0
+P0140,10139,Standard,Centre B,68,Female,Middle school or lower,0,1,1,0,0,1,0,0,0,0,0,4,3,3,4,5,5,3,4,3,3.6
+P0141,10140,Standard,Centre B,47,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,5,5,5,3,3,3,5,5,5,0.5
+P0142,10141,Standard,Centre B,71,Male,Associate degree,1,1,1,0,0,0,0,0,0,0,0,4,4,4,6,5,6,3,2,3,3.1
+P0143,10142,Standard,Centre C,70,Male,Associate degree,1,0,0,0,0,1,1,0,1,0,0,3,4,4,5,6,5,5,5,5,1.4
+P0144,10143,Standard,Centre C,43,Female,Associate degree,1,1,0,0,0,0,0,0,0,0,0,5,5,5,4,3,4,4,5,5,4.7
+P0145,10144,Standard,Centre C,48,Female,Middle school or lower,0,0,0,0,0,0,0,0,1,0,0,3,2,3,4,3,4,3,3,4,4.1
+P0146,10145,Standard,Centre A,44,Male,Associate degree,1,0,0,1,0,1,0,0,0,0,0,5,4,4,4,5,4,7,7,7,1.9
+P0147,10146,Standard,Centre A,41,Female,High school or vocational school,0,0,0,1,0,1,0,0,0,0,0,4,4,4,1,2,1,4,4,4,2.6
+P0148,10147,Standard,Centre B,30,Male,Associate degree,1,0,1,0,0,0,1,0,0,0,0,5,5,5,5,6,6,3,3,3,3.3
+P0149,10148,Standard,Centre C,58,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,2,3,3,3,3,3,5,4,5,2.8
+P0150,10149,Standard,Centre A,42,Female,Associate degree,1,0,0,0,1,0,0,0,0,0,0,5,5,5,3,4,3,6,6,6,2.5
+P0151,10150,Standard,Centre C,42,Female,Bachelor's degree,1,0,0,0,0,0,1,0,0,0,0,3,4,3,4,4,4,5,4,4,4.2
+P0152,10151,Standard,Centre A,64,Male,Bachelor's degree,1,0,1,1,0,0,1,0,0,0,1,6,5,6,4,5,4,5,5,5,1.6
+P0153,10152,Standard,Centre B,36,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,3,3,3,4,4,5,4,4,4,3.3
+P0154,10153,Standard,Centre B,53,Male,Middle school or lower,0,0,1,1,0,0,0,0,0,0,0,2,3,3,4,4,3,3,3,3,1.0
+P0155,10154,Standard,Centre B,41,Female,Middle school or lower,0,0,1,0,0,1,0,0,0,0,0,3,3,2,5,5,5,4,4,4,2.0
+P0156,10155,Standard,Centre A,50,Female,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,4,4,5,4,5,5,5,6,2.0
+P0157,10156,Standard,Centre B,39,Female,High school or vocational school,0,1,0,1,0,0,0,1,0,0,0,3,3,3,3,3,2,4,4,5,0.8
+P0158,10157,Standard,Centre B,62,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,5,4,5,3,3,3,2.4
+P0159,10158,Standard,Centre C,48,Female,Master's degree or higher,1,0,0,0,0,0,0,0,0,0,0,3,3,3,5,5,4,4,3,3,2.0
+P0160,10159,Standard,Centre B,47,Male,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,5,6,5,4,5,5,4,4,4,3.4
+P0161,10160,Standard,Centre A,39,Female,Bachelor's degree,1,0,0,0,0,0,1,0,1,0,0,2,3,2,5,5,4,7,5,6,2.0
+P0162,10161,Standard,Centre B,70,Male,High school or vocational school,0,0,1,1,0,0,0,0,0,0,0,4,4,4,3,4,4,5,5,5,2.7
+P0163,10162,Standard,Centre C,54,Male,Middle school or lower,0,1,0,1,0,0,0,0,0,0,0,3,3,3,5,4,4,4,4,4,2.7
+P0164,10163,Standard,Centre A,31,Male,Middle school or lower,0,0,1,1,0,0,0,0,0,0,0,5,6,6,3,4,4,5,5,6,0.7
+P0165,10164,Standard,Centre C,50,Female,Bachelor's degree,1,1,0,1,0,0,0,0,0,0,0,3,3,4,5,6,6,2,2,2,0.5
+P0166,10165,Standard,Centre C,29,Female,Master's degree or higher,1,1,0,0,0,0,0,0,0,0,0,4,5,5,3,4,3,3,3,4,1.0
+P0167,10166,Standard,Centre B,60,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,5,4,3,3,2,6,5,6,3.3
+P0168,10167,Standard,Centre C,57,Male,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,5,5,5,4,4,4,5,5,5,3.3
+P0169,10168,Standard,Centre A,55,Male,Bachelor's degree,1,0,0,1,0,1,0,0,0,0,0,6,6,6,4,5,4,6,6,5,1.1
+P0170,10169,Standard,Centre C,63,Female,High school or vocational school,0,0,0,0,0,0,1,0,0,0,0,3,2,3,4,5,5,4,3,4,4.3
+P0171,10170,Standard,Centre A,29,Female,Associate degree,1,0,1,1,0,0,0,0,0,0,0,4,4,4,6,5,6,5,3,4,3.1
+P0172,10171,Standard,Centre A,56,Female,High school or vocational school,0,1,0,0,0,1,0,0,0,0,0,3,4,3,5,5,5,4,5,5,1.6
+P0173,10172,Standard,Centre B,35,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,0,4,4,4,4,4,5,5,5,5,2.5
+P0174,10173,Standard,Centre B,51,Female,Associate degree,1,1,0,1,0,0,0,0,0,0,0,5,5,4,3,4,3,4,4,3,2.7
+P0175,10174,Standard,Centre C,30,Male,Bachelor's degree,1,0,1,1,0,0,0,0,0,0,0,4,4,4,5,5,6,3,4,3,1.9
+P0176,10175,Standard,Centre B,41,Male,High school or vocational school,0,0,0,0,0,0,0,0,0,0,0,4,4,4,5,4,4,4,5,5,3.1
+P0177,10176,Standard,Centre C,41,Female,Bachelor's degree,1,0,0,1,0,0,0,0,0,0,0,5,4,4,3,3,3,5,4,4,2.5
+P0178,10177,Standard,Centre C,45,Male,Middle school or lower,0,0,0,1,0,1,0,0,0,0,0,3,4,4,3,4,3,5,5,6,3.1
+P0179,10178,Standard,Centre B,28,Female,Associate degree,1,0,0,0,0,0,0,1,0,0,0,2,3,3,5,4,4,5,5,6,1.1
+P0180,10179,Standard,Centre C,18,Male,Bachelor's degree,1,0,0,0,0,0,0,0,0,0,0,6,6,6,4,4,4,4,4,4,3.9
+P0181,10180,Standard,Centre A,30,Male,Middle school or lower,0,0,0,0,0,1,1,0,0,0,0,4,4,4,3,3,3,4,4,6,3.2
+P0182,10181,Standard,Centre A,52,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,2,2,2,5,6,5,4,4,4,2.2
+P0183,10182,Standard,Centre C,44,Female,Middle school or lower,0,0,0,1,0,0,0,0,0,0,1,4,4,4,4,4,5,4,3,2,0.8
+P0184,10183,Standard,Centre B,54,Female,Middle school or lower,0,0,0,0,0,0,0,0,0,0,0,5,5,4,4,3,3,3,3,4,3.4
+P0185,10184,Standard,Centre B,18,Male,Associate degree,1,0,0,0,0,0,1,0,0,0,0,5,4,4,6,6,5,3,3,3,4.9
+P0186,10185,Standard,Centre B,49,Male,Middle school or lower,0,1,0,0,0,0,0,0,0,0,0,3,4,4,3,3,3,4,4,3,2.2
+P0187,10186,Standard,Centre A,37,Female,High school or vocational school,0,0,0,1,0,1,0,1,0,0,0,4,4,3,3,3,4,5,5,4,0.7
+P0188,10187,Standard,Centre C,72,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,4,5,4,6,7,7,1.6
+P0189,10188,Standard,Centre B,39,Male,Middle school or lower,0,0,0,0,0,0,0,1,1,0,0,3,3,3,4,3,3,2,3,3,1.8
+P0190,10189,Standard,Centre B,26,Female,Middle school or lower,0,0,0,0,0,0,0,1,0,0,0,4,4,4,2,3,2,4,5,5,3.3
+P0191,10190,Standard,Centre C,61,Male,Associate degree,1,0,0,0,0,0,0,0,0,0,0,2,2,2,5,5,5,5,4,5,2.1
+P0192,10191,Standard,Centre B,42,Male,Middle school or lower,0,0,1,0,0,0,0,0,0,0,0,3,2,3,6,6,5,4,4,3,3.6
+P0193,10192,Standard,Centre C,57,Male,Associate degree,1,1,0,0,0,1,0,1,0,0,0,5,5,4,5,5,5,4,4,4,3.6
+P0194,10193,Standard,Centre A,22,Female,Associate degree,1,0,0,0,0,0,0,0,0,0,0,4,4,4,6,6,5,3,3,3,4.1
+P0195,10194,Standard,Centre A,65,Female,Associate degree,1,0,1,1,0,0,0,0,1,0,0,5,6,5,4,4,4,5,6,5,2.0
+P0196,10195,Standard,Centre A,54,Female,Middle school or lower,0,0,1,1,0,0,0,1,0,0,0,6,6,5,5,5,5,4,4,4,3.4
+P0197,10196,Standard,Centre A,61,Female,Associate degree,1,1,1,1,0,0,0,0,0,0,0,3,3,2,6,7,5,4,4,4,1.9
+P0198,10197,Standard,Centre C,58,Male,High school or vocational school,0,0,0,1,0,0,1,0,0,0,0,4,4,4,3,3,3,4,5,5,3.2
+P0199,10198,Standard,Centre B,45,Female,Associate degree,1,0,0,1,0,0,0,0,0,0,0,3,4,4,2,2,2,5,6,6,3.6
+P0200,10199,Standard,Centre C,43,Male,Associate degree,1,1,0,0,0,0,0,0,0,0,0,2,1,2,6,6,6,6,6,6,1.7

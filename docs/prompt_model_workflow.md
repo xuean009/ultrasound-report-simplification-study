@@ -37,6 +37,4 @@
 
 ## Random allocation workflow
 
-The local AI allocation software was `Ai报告分析.html`. The software itself is not included in this public repository. Only the randomization logic extracted from that software is documented here and in `randomization_logic_from_ai_software.md`.
-
-The questionnaire workflow used JavaScript `Math.random()` at a 1:1 threshold. Values greater than 0.5 assigned the AI-simplified arm; values of 0.5 or lower assigned the standard-report arm. No blocking, stratification or other restrictions were used.
+Only the randomization-relevant logic is documented in this public repository; the local allocation interface itself is not included. See `randomization_logic_from_ai_software.md` for the extracted 1:1 JavaScript allocation rule. No blocking, stratification or other restrictions were used.

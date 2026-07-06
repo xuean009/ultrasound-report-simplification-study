@@ -1,38 +1,19 @@
-# Randomization logic extracted from the local AI allocation software
+# Randomization logic
 
-The local AI allocation software was `Ai报告分析.html`. The software itself is **not** included in this public repository.
-
-This document records only the randomization-relevant logic from that software.
+The local allocation interface itself is **not** included in this public repository. This document records only the randomization-relevant JavaScript logic.
 
 ## Allocation rule
 
-The software generated a random value with JavaScript `Math.random()` for each imported report.
+The allocation workflow generated a random value with JavaScript `Math.random()` for each imported report.
 
 ```javascript
 const isAiGroup = Math.random() > 0.5;
 ```
 
-Allocation mapping:
-
-- `isAiGroup === true`: AI-simplified report arm.
-- `isAiGroup === false`: standard-report or control arm.
-
-The stored group label was:
-
-```javascript
-group: isAiGroup ? 'AI' : 'Control'
-```
-
-## Report code generation
-
-The same local software generated a five-digit report code using JavaScript `Math.random()`:
-
-```javascript
-Math.floor(10000 + Math.random() * 90000).toString()
-```
+Allocation mapping: values greater than 0.5 assigned the AI-simplified report arm; values of 0.5 or lower assigned the standard-report arm.
 
 ## Notes for reproducibility
 
 - The randomization was simple 1:1 allocation.
-- No blocking, stratification, or minimization was implemented in the local software.
-- The public repository does not contain the software interface, API key handling code, local storage code, or any real report text.
+- No blocking, stratification, or minimization was implemented.
+- The public repository does not contain the software interface, API key handling code, local storage code, report-code generation logic, or any real report text.

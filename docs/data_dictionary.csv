@@ -2,8 +2,8 @@ variable,type,description,values_or_range
 record_id,string,Synthetic row identifier.,Example: P0001
 report_code,string,Synthetic report code.,Five-digit string
 group,categorical,Assigned report format.,AI-simplified; Standard
-center,categorical,Participating centre label used for adjustment.,Sichuan Cancer; Integrative Medicine; Liangshan
-age,numeric,Participant age in years.,3-83 in simulated data
+center,categorical,Generic centre label used for adjustment in public simulated data.,Centre A; Centre B; Centre C
+age,numeric,Participant age in years.,18-80 in simulated data
 sex,categorical,Participant sex.,Female; Male
 education,categorical,Highest education category.,Middle school or lower; High school or vocational school; Associate degree; Bachelor's degree; Master's degree or higher
 higher_education,binary,Indicator for associate degree or higher.,0; 1
