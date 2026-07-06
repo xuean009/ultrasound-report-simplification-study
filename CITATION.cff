@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the archived Zenodo release."
+title: "Expert-reviewed AI simplification of ultrasound reports: public analysis materials"
+version: "1.0.0"
+date-released: "2026-07-06"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Zhenqi
+  - family-names: Yin
+    given-names: Li
+  - family-names: Qi
+    given-names: Yihan
+  - family-names: Wang
+    given-names: Lu
+  - family-names: Wu
+    given-names: Minggang
+repository-code: "https://github.com/xuean009/ultrasound-report-simplification-study"
+license: MIT
+keywords:
+  - artificial intelligence
+  - ultrasound
+  - health literacy
+  - patient communication
+  - CONSORT-AI

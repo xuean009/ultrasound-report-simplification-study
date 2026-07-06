@@ -1,0 +1,39 @@
+variable,type,description,values_or_range
+record_id,string,Synthetic row identifier.,Example: P0001
+report_code,string,Synthetic report code.,Five-digit string
+group,categorical,Assigned report format.,AI-simplified; Standard
+center,categorical,Participating centre label used for adjustment.,Sichuan Cancer; Integrative Medicine; Liangshan
+age,numeric,Participant age in years.,3-83 in simulated data
+sex,categorical,Participant sex.,Female; Male
+education,categorical,Highest education category.,Middle school or lower; High school or vocational school; Associate degree; Bachelor's degree; Master's degree or higher
+higher_education,binary,Indicator for associate degree or higher.,0; 1
+head_neck,binary,Head and neck ultrasound site selected.,0; 1
+chest,binary,Chest ultrasound site selected.,0; 1
+upper_abdomen,binary,Upper abdomen ultrasound site selected.,0; 1
+gastrointestinal,binary,Gastrointestinal ultrasound site selected.,0; 1
+urinary,binary,Urinary ultrasound site selected.,0; 1
+gynecologic,binary,Gynecologic ultrasound site selected.,0; 1
+cardiac,binary,Cardiac ultrasound site selected.,0; 1
+vascular,binary,Vascular ultrasound site selected.,0; 1
+musculoskeletal,binary,Musculoskeletal ultrasound site selected.,0; 1
+other_site,binary,Other ultrasound site selected.,0; 1
+mental_demand,integer,"Workload item, lower is better.",1-7
+frustration,integer,"Workload item, lower is better.",1-7
+effort,integer,"Workload item, lower is better.",1-7
+clarity,integer,"Comprehension item, higher is better.",1-7
+readability,integer,"Comprehension item, higher is better.",1-7
+comprehensibility,integer,"Comprehension item, higher is better.",1-7
+helpfulness,integer,"Perception item, higher is better.",1-7
+informativeness,integer,"Perception item, higher is better.",1-7
+trust,integer,"Perception item, higher is better.",1-7
+reading_time_min,numeric,Self-reported reading time in minutes.,Positive number
+workload,numeric,"Mean of mental_demand, frustration, effort.",1-7
+comprehension,numeric,"Mean of clarity, readability, comprehensibility.",1-7
+perception,numeric,"Mean of helpfulness, informativeness, trust.",1-7
+expert_report_id,string,Synthetic generated-report identifier for expert data.,Example: E0001
+factual_error_severity,integer,Expert consensus severity for factual errors.,"0 none, 1 minor, 2 moderate, 3 severe"
+omission_severity,integer,Expert consensus severity for omissions.,"0 none, 1 minor, 2 moderate, 3 severe"
+unsupported_addition_severity,integer,Expert consensus severity for unsupported additions.,"0 none, 1 minor, 2 moderate, 3 severe"
+terminology_simplification,integer,Expert consensus terminology simplification score.,1-7
+clinical_usefulness,integer,Expert consensus usefulness score.,1-5
+overall_quality,integer,Expert consensus overall quality score.,1-5

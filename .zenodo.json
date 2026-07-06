@@ -1,0 +1,38 @@
+{
+  "title": "Expert-reviewed AI simplification of ultrasound reports: public analysis materials",
+  "upload_type": "software",
+  "description": "Public code, blank instruments, prompt/model workflow documentation, data dictionary, software requirements, and simulated data for a randomized multicentre evaluation of expert-reviewed AI-simplified ultrasound reports.",
+  "creators": [
+    {
+      "name": "Zhang, Zhenqi"
+    },
+    {
+      "name": "Yin, Li"
+    },
+    {
+      "name": "Qi, Yihan"
+    },
+    {
+      "name": "Wang, Lu"
+    },
+    {
+      "name": "Wu, Minggang"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "artificial intelligence",
+    "ultrasound",
+    "health literacy",
+    "patient communication",
+    "CONSORT-AI",
+    "large language models"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://clinicaltrials.gov/study/NCT07647536",
+      "scheme": "url"
+    }
+  ]
+}
